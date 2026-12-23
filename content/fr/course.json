@@ -77,6 +77,13 @@
           "summary": "The friendly word for “you”, for friends and family. Learn “me” and “you” before a verb, with “help” and “call”, so you can ask “can you help me?” and say “I'd like to talk to you”.",
           "minutes": 23,
           "file": "u1l6.json"
+        },
+        {
+          "id": "u1l7",
+          "title": "I work, I live",
+          "summary": "Say what you do, not only what you can or want to do: “I work”, “I live”, “I'm looking for”. Add “in” with a city, say which languages you speak, and ask a friend or a stranger the same.",
+          "minutes": 23,
+          "file": "u1l7.json"
         }
       ]
     }
