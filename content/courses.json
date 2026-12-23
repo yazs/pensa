@@ -1,0 +1,8 @@
+{
+  "voices": { "teacher": "en-US-Chirp3-HD-Achernar" },
+  "courses": [
+    { "id": "pensa-fr", "title": "French", "url": "fr/course.json" },
+    { "id": "pensa-sv", "title": "Swedish", "url": "sv/course.json" },
+    { "id": "pensa-ca", "title": "Catalan", "url": "ca/course.json" }
+  ]
+}

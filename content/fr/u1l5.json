@@ -1,0 +1,1646 @@
+{
+  "id": "u1l5",
+  "title": "I have to, and “it”",
+  "steps": [
+    {
+      "id": "u1l5.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l5.e01.1",
+          "text": "Welcome back to lesson five. Today is about getting things done, and saying “it” so you don't repeat yourself.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e01.2",
+          "text": "First, a few from last time. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p01.q",
+        "text": "How would you say “I'd like to speak with you, but not now”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p01.a",
+        "text": "Je voudrais parler avec vous, mais pas maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p02.q",
+        "text": "“Can you confirm the reservation now, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p02.a",
+        "text": "Vous pouvez confirmer la réservation maintenant, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v01",
+      "type": "review",
+      "ref": "u1l4.p41"
+    },
+    {
+      "id": "u1l5.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p03.q",
+        "text": "“I can't accept, because it's not a practical option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p03.a",
+        "text": "Je ne peux pas accepter, parce que ce n'est pas une option pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p04.q",
+        "text": "Here's one you haven't heard yet, but you know the family. “The presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p04.a",
+        "text": "La présentation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v02",
+      "type": "review",
+      "ref": "u1l3.p47"
+    },
+    {
+      "id": "u1l5.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p05.q",
+        "text": "“Do you want to prepare the presentation with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p05.a",
+        "text": "Vous voulez préparer la présentation avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.e02",
+      "type": "explain",
+      "introduces": [
+        "je dois"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e02.1",
+          "text": "Good. Now, “I have to”, or “I must”, is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e02.2",
+          "text": "je dois",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e02.3",
+          "text": "It rhymes with the French word for “me”, and the s is silent.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e02.4",
+          "text": "Your verb follows straight after, as with “I can”. “I have to confirm”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e02.5",
+          "text": "je dois confirmer",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r01.t",
+        "text": "je dois confirmer",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p06.q",
+        "text": "How would you say “I have to accept”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p06.a",
+        "text": "Je dois accepter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p07.q",
+        "text": "“I have to prepare the presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p07.a",
+        "text": "Je dois préparer la présentation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p08.q",
+        "text": "“I have to speak French here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p08.a",
+        "text": "Je dois parler français ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p09.q",
+        "text": "“I can't now, because I have to organize an activity.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p09.a",
+        "text": "Je ne peux pas maintenant, parce que je dois organiser une activité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v03",
+      "type": "review",
+      "ref": "u1l5.p04"
+    },
+    {
+      "id": "u1l5.e03",
+      "type": "explain",
+      "introduces": [
+        "vous devez"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e03.1",
+          "text": "“You have to” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e03.2",
+          "text": "vous devez",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e03.3",
+          "text": "It ends in the same ay sound as “you can” and “you want”. Let your voice rise, and it's a question. “Do you have to confirm?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e03.4",
+          "text": "vous devez confirmer ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r02.t",
+        "text": "vous devez",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p10.q",
+        "text": "How would you say “you have to accept the reality”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p10.a",
+        "text": "Vous devez accepter la réalité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p11.q",
+        "text": "“You have to reserve a table.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p11.a",
+        "text": "Vous devez réserver une table.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p11.s",
+          "text": "Vous pouvez réserver une table.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l5.p11.f1",
+            "text": "Careful, that's “you can”. We wanted “you have to”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p12.q",
+        "text": "“Do you have to confirm now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p12.a",
+        "text": "Vous devez confirmer maintenant ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p13.q",
+        "text": "“Do you think I have to accept?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p13.a",
+        "text": "Vous pensez que je dois accepter ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v04",
+      "type": "review",
+      "ref": "u1l5.p07"
+    },
+    {
+      "id": "u1l5.e04",
+      "type": "explain",
+      "introduces": [
+        "comprendre",
+        "prendre"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e04.1",
+          "text": "Now two verbs with a different ending. “To understand” looks like our word “comprehend”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e04.2",
+          "text": "comprendre",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e04.3",
+          "text": "Take off the first part, and you have “to take”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e04.4",
+          "text": "prendre",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e04.5",
+          "text": "Both finish very lightly, almost in a whisper.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r03.1",
+          "text": "Say the first one after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r03.t",
+        "text": "comprendre",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p14.q",
+        "text": "How would you say “I'd like to understand”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p14.a",
+        "text": "Je voudrais comprendre.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p15.q",
+        "text": "“I want to understand the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p15.a",
+        "text": "Je veux comprendre la situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p16.q",
+        "text": "“I'd like to understand why.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p16.a",
+        "text": "Je voudrais comprendre pourquoi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p17.q",
+        "text": "In French, you take a decision, and decision belongs with situation. So how would you say “I have to make a decision”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p17.a",
+        "text": "Je dois prendre une décision.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v05",
+      "type": "review",
+      "ref": "u1l5.p12"
+    },
+    {
+      "id": "u1l5.e05",
+      "type": "explain",
+      "introduces": [
+        "le train",
+        "une photo"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e05.1",
+          "text": "Here are two more things you can take. “The train” ends through the nose, and you don't hear the n:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e05.2",
+          "text": "le train",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e05.3",
+          "text": "And “a photo”, which belongs with situation and solution:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e05.4",
+          "text": "une photo",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r04.1",
+          "text": "Here's “to take the train”. Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r04.t",
+        "text": "prendre le train",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p18.q",
+        "text": "How would you say “I have to take the train”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p18.a",
+        "text": "Je dois prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p19.q",
+        "text": "“I don't want to take the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p19.a",
+        "text": "Je ne veux pas prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p20.q",
+        "text": "“Can I take a photo here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p20.a",
+        "text": "Je peux prendre une photo ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l5.p20.n1",
+          "text": "A good one to ask in a museum.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.v06",
+      "type": "review",
+      "ref": "u1l5.p15"
+    },
+    {
+      "id": "u1l5.e06",
+      "type": "explain",
+      "introduces": [
+        "voir"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e06.1",
+          "text": "Next, “to see”. It's the first word in “to see the monument”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e06.2",
+          "text": "voir le monument",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e06.3",
+          "text": "The vowel is the one from “I have to”. And this time, you do hear the r at the end.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r05.t",
+        "text": "voir le monument",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p21.q",
+        "text": "How would you say “I'd like to see the monument”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p21.a",
+        "text": "Je voudrais voir le monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p22.q",
+        "text": "“Can I see the document, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p22.a",
+        "text": "Je peux voir le document, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p23.q",
+        "text": "“Do you want to see the photo?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p23.a",
+        "text": "Vous voulez voir la photo ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v07",
+      "type": "review",
+      "ref": "u1l5.p17"
+    },
+    {
+      "id": "u1l5.e07",
+      "type": "explain",
+      "introduces": [
+        "faire"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e07.1",
+          "text": "In French, “to do” and “to make” are the same verb. It's the first word in “to make a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e07.2",
+          "text": "faire une réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e07.3",
+          "text": "You hear the r in this one too.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r06.t",
+        "text": "faire une réservation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p24.q",
+        "text": "How would you say “I'd like to make a reservation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p24.a",
+        "text": "Je voudrais faire une réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p25.q",
+        "text": "“I have to do a presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p25.a",
+        "text": "Je dois faire une présentation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p26.q",
+        "text": "“You have to make a decision now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p26.a",
+        "text": "Vous devez prendre une décision maintenant.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p26.s",
+          "text": "Vous devez faire une décision maintenant.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l5.p26.f1",
+            "text": "A sensible guess, but remember, in French you take a decision.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.v08",
+      "type": "review",
+      "ref": "u1l5.p18"
+    },
+    {
+      "id": "u1l5.v09",
+      "type": "review",
+      "ref": "u1l5.p22"
+    },
+    {
+      "id": "u1l5.e08",
+      "type": "explain",
+      "introduces": [
+        "le voir"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e08.1",
+          "text": "Now, the word “it”. For words like document and moment, “it” is exactly the same as their word for “the”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e08.2",
+          "text": "The surprise is where it goes: between the two verbs, just before the second one. Talking about the document, “I'd like to see it” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e08.3",
+          "text": "je voudrais le voir",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e08.4",
+          "text": "Word for word, “I'd like it to see”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r07.t",
+        "text": "je voudrais le voir",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p27.q",
+        "text": "Talking about the document, how would you say “can I see it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p27.a",
+        "text": "Je peux le voir ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p28.q",
+        "text": "The document. “I have to prepare it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p28.a",
+        "text": "Je dois le préparer.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p28.s",
+          "text": "Je dois préparer le.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l5.p28.f1",
+            "text": "Nearly. “It” goes before the verb, not after it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p29.q",
+        "text": "The monument. “I'd like to visit it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p29.a",
+        "text": "Je voudrais le visiter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p30.q",
+        "text": "The train. “You have to take it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p30.a",
+        "text": "Vous devez le prendre.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v10",
+      "type": "review",
+      "ref": "u1l5.p24"
+    },
+    {
+      "id": "u1l5.e09",
+      "type": "explain",
+      "introduces": [
+        "la confirmer"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e09.1",
+          "text": "For words like situation, “it” is their own word for “the”. Talking about the reservation, “I have to confirm it”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e09.2",
+          "text": "je dois la confirmer",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p31.q",
+        "text": "Talking about the table, how would you say “I'd like to reserve it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p31.a",
+        "text": "Je voudrais la réserver.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p32.q",
+        "text": "The photo. “Do you want to see it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p32.a",
+        "text": "Vous voulez la voir ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p32.s",
+          "text": "Vous voulez le voir ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l5.p32.f1",
+            "text": "Close. Photo belongs with situation, so it needs the other word for “it”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p33.q",
+        "text": "The decision. “You have to make it now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p33.a",
+        "text": "Vous devez la prendre maintenant.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l5.p33.h",
+        "text": "Remember, in French you take a decision.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l5.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p34.q",
+        "text": "The document. “Can you prepare it for me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p34.a",
+        "text": "Vous pouvez le préparer pour moi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p35.q",
+        "text": "The situation. “I'd like to understand it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p35.a",
+        "text": "Je voudrais la comprendre.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v11",
+      "type": "review",
+      "ref": "u1l5.p27"
+    },
+    {
+      "id": "u1l5.e10",
+      "type": "explain",
+      "introduces": [
+        "l'accepter"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e10.1",
+          "text": "When the verb starts with a vowel sound, “it” shrinks and joins on, just like “the”. Talking about the solution, “I can accept it”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e10.2",
+          "text": "je peux l'accepter",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e10.3",
+          "text": "And here, both families of words sound the same.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p36.q",
+        "text": "The activity. How would you say “I have to organize it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p36.a",
+        "text": "Je dois l'organiser.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p37.q",
+        "text": "The compliment. “You have to accept it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p37.a",
+        "text": "Vous devez l'accepter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v12",
+      "type": "review",
+      "ref": "u1l5.p31"
+    },
+    {
+      "id": "u1l5.v13",
+      "type": "review",
+      "ref": "u1l5.p30"
+    },
+    {
+      "id": "u1l5.e11",
+      "type": "explain",
+      "introduces": [
+        "le faire"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e11.1",
+          "text": "Sometimes “it” isn't one particular thing, just whatever needs doing. Then use the same “it” as for document. “I can do it”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e11.2",
+          "text": "je peux le faire",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.r08",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l5.r08.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l5.r08.t",
+        "text": "je peux le faire",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p38.q",
+        "text": "How would you say “I have to do it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p38.a",
+        "text": "Je dois le faire.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p39.q",
+        "text": "“Can you do it for me, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p39.a",
+        "text": "Vous pouvez le faire pour moi, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p39.s",
+          "text": "Vous pouvez le faire pour moi, s'il vous plaît ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l5.p39.f1",
+            "text": "Lovely. That one will get you a lot of help.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p40.q",
+        "text": "“Why do you want to do it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p40.a",
+        "text": "Pourquoi vous voulez le faire ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p41.q",
+        "text": "“I'd like to do it with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p41.a",
+        "text": "Je voudrais le faire avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v14",
+      "type": "review",
+      "ref": "u1l5.p36"
+    },
+    {
+      "id": "u1l5.e12",
+      "type": "explain",
+      "introduces": [
+        "je ne peux pas le faire"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e12.1",
+          "text": "To say you can't do it, wrap the two little words around “can”, as before. “It” waits outside, next to its own verb:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e12.2",
+          "text": "je ne peux pas le faire",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p42.q",
+        "text": "How would you say “I don't want to do it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p42.a",
+        "text": "Je ne veux pas le faire.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p42.s",
+          "text": "Je ne le veux pas faire.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l5.p42.f1",
+            "text": "Almost. “It” belongs with “do”, so keep those two together at the end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p43.q",
+        "text": "The reservation. “I can't confirm it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p43.a",
+        "text": "Je ne peux pas la confirmer.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p44.q",
+        "text": "The situation. “You can't accept it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p44.a",
+        "text": "Vous ne pouvez pas l'accepter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p45.q",
+        "text": "“I don't want to do it, but I have to do it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p45.a",
+        "text": "Je ne veux pas le faire, mais je dois le faire.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v15",
+      "type": "review",
+      "ref": "u1l5.p39"
+    },
+    {
+      "id": "u1l5.e13",
+      "type": "explain",
+      "introduces": [
+        "je ne dois pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l5.e13.1",
+          "text": "One last thing. Wrap those two little words around “I have to”, and you get “I mustn't”. “I mustn't accept”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e13.2",
+          "text": "je ne dois pas accepter",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l5.e13.3",
+          "text": "It's a firm no. It isn't how you say “I don't have to”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p46.q",
+        "text": "How would you say “I mustn't do it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p46.a",
+        "text": "Je ne dois pas le faire.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p47.q",
+        "text": "“You mustn't accept the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p47.a",
+        "text": "Vous ne devez pas accepter la situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p48.q",
+        "text": "The train. “You mustn't take it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p48.a",
+        "text": "Vous ne devez pas le prendre.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v16",
+      "type": "review",
+      "ref": "u1l5.p42"
+    },
+    {
+      "id": "u1l5.v17",
+      "type": "review",
+      "ref": "u1l5.p35"
+    },
+    {
+      "id": "u1l5.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l5.e14.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p49.q",
+        "text": "“Can I see the reservation? I have to confirm it now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p49.a",
+        "text": "Je peux voir la réservation ? Je dois la confirmer maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p50.q",
+        "text": "“I can't speak now, because I have to take the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p50.a",
+        "text": "Je ne peux pas parler maintenant, parce que je dois prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l5.p50.s",
+          "text": "Je ne peux pas parler maintenant, parce que je dois prendre le train.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l5.p50.f1",
+            "text": "That's it. A perfect way to end a phone call.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l5.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p51.q",
+        "text": "“I'd like to understand the situation, because I have to make a decision.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p51.a",
+        "text": "Je voudrais comprendre la situation, parce que je dois prendre une décision.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l5.p51.h",
+        "text": "Take it in two halves. First: “I'd like to understand the situation”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l5.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p52.q",
+        "text": "“I have to do it now, but I can't.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p52.a",
+        "text": "Je dois le faire maintenant, mais je ne peux pas.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.v18",
+      "type": "review",
+      "ref": "u1l5.p20"
+    },
+    {
+      "id": "u1l5.v19",
+      "type": "review",
+      "ref": "u1l5.p43"
+    },
+    {
+      "id": "u1l5.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l5.e15.1",
+          "text": "Look at what you can do now. You can say what you have to do, ask someone to do it for you, and say why you can't.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l5.e15.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l5.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l5.p53.q",
+        "text": "“Do you think you can do it? Yes, but I have to understand why it's important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l5.p53.a",
+        "text": "Vous pensez que vous pouvez le faire ? Oui, mais je dois comprendre pourquoi c'est important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l5.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l5.e16.1",
+          "text": "That's the end of lesson five. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson six.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

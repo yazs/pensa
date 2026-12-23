@@ -1,0 +1,1892 @@
+{
+  "id": "u1l1",
+  "title": "Words you already know",
+  "steps": [
+    {
+      "id": "u1l1.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e01.1",
+          "text": "Hello, and welcome to Pensa. I'm going to teach you Swedish one small piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.2",
+          "text": "Here's how it works. I'll explain something, then ask you to say a sentence in Swedish. Take your time, work it out, and say it out loud. Then you'll hear the answer.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.3",
+          "text": "Please don't try to memorize anything. If you understand each piece, it will stay with you. And mistakes are completely normal. They're how you learn.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.4",
+          "text": "Now and then you'll also hear another student answer. Sometimes they get it right, sometimes not. Just like the rest of us.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.5",
+          "text": "Swedish is a close cousin of English, so you already know more than you think. Let's start there.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.e02",
+      "type": "explain",
+      "introduces": [
+        "-tion",
+        "situation",
+        "station"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e02.1",
+          "text": "Lots of English words end with the same sound as station, situation and information. Most of them are Swedish words too, spelled the same way and meaning the same thing. Only the sound changes.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.2",
+          "text": "Listen to the Swedish word for situation.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.3",
+          "text": "situation",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e02.4",
+          "text": "And station.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.5",
+          "text": "station",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e02.6",
+          "text": "The ending sounds a bit like “shoon”, and it carries the weight of the word. Don't worry about getting it perfect. Just get close.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r01.1",
+          "text": "Say it after the Swedish voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r01.t",
+        "text": "situation",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r02.1",
+          "text": "And this one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r02.t",
+        "text": "station",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p01.q",
+        "text": "So how do you think you'd say “information”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p01.a",
+        "text": "Information.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p02.q",
+        "text": "And “tradition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p02.a",
+        "text": "Tradition.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p03.q",
+        "text": "“Position”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p03.a",
+        "text": "Position.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e03",
+      "type": "explain",
+      "introduces": [
+        "en"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e03.1",
+          "text": "Now, the word for “a”. With all of these words, like situation and station, “a” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e03.2",
+          "text": "en",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e03.3",
+          "text": "So “a situation” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e03.4",
+          "text": "en situation",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p04.q",
+        "text": "How would you say “a station”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p04.a",
+        "text": "En station.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p05.q",
+        "text": "“A tradition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p05.a",
+        "text": "En tradition.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p06.q",
+        "text": "“A position”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p06.a",
+        "text": "En position.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p07.q",
+        "text": "“A presentation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p07.a",
+        "text": "En presentation.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e04",
+      "type": "explain",
+      "introduces": [
+        "-en"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e04.1",
+          "text": "Here's something Swedish does differently. For “the”, there's no separate word in front. Instead, that same little word goes on the end.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e04.2",
+          "text": "“The situation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e04.3",
+          "text": "situationen",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e04.4",
+          "text": "“The station”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e04.5",
+          "text": "stationen",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e04.6",
+          "text": "Hear it? The word for “a” has moved to the back, and now it means “the”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p08.q",
+        "text": "How would you say “the tradition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p08.a",
+        "text": "Traditionen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p09.q",
+        "text": "“The information”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p09.a",
+        "text": "Informationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p10.q",
+        "text": "“The position”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p10.a",
+        "text": "Positionen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p11.q",
+        "text": "“The presentation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p11.a",
+        "text": "Presentationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p12.q",
+        "text": "And “a presentation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p12.a",
+        "text": "En presentation.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p12.s",
+          "text": "Presentationen.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p12.f1",
+            "text": "Careful. That's “the presentation”. For “a”, the little word goes in front.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p13.q",
+        "text": "“The station”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p13.a",
+        "text": "Stationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v01",
+      "type": "review",
+      "ref": "u1l1.p04"
+    },
+    {
+      "id": "u1l1.e05",
+      "type": "explain",
+      "introduces": [
+        "det är"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e05.1",
+          "text": "Now a really useful one. To say “it is” or “that is”, Swedish says:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e05.2",
+          "text": "det är",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e05.3",
+          "text": "It covers “it is”, “it's”, “that is” and “that's”, all at once. So “it's a tradition” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e05.4",
+          "text": "det är en tradition",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p14.q",
+        "text": "How would you say “it's a tradition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p14.a",
+        "text": "Det är en tradition.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p15.q",
+        "text": "“That's the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p15.a",
+        "text": "Det är situationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p16.q",
+        "text": "“It's the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p16.a",
+        "text": "Det är informationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p17.q",
+        "text": "“That's a station.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p17.a",
+        "text": "Det är en station.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p18.q",
+        "text": "“It's the presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p18.a",
+        "text": "Det är presentationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v02",
+      "type": "review",
+      "ref": "u1l1.p08"
+    },
+    {
+      "id": "u1l1.e06",
+      "type": "explain",
+      "introduces": [
+        "-isk",
+        "fantastisk",
+        "praktisk",
+        "typisk"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e06.1",
+          "text": "Here's another big group you already know. English words that end like fantastic or practical usually have a Swedish twin ending in a short “isk” sound.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.2",
+          "text": "Fantastic:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.3",
+          "text": "fantastisk",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e06.4",
+          "text": "Practical:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.5",
+          "text": "praktisk",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e06.6",
+          "text": "Typical:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.7",
+          "text": "typisk",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r03.1",
+          "text": "Say it after the Swedish voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r03.t",
+        "text": "fantastisk",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e07",
+      "type": "explain",
+      "introduces": [
+        "-t"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e07.1",
+          "text": "When you use one of these words after “it is”, you add a t sound to the end. Listen to “it's fantastic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.2",
+          "text": "det är fantastiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e07.3",
+          "text": "And “it's practical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.4",
+          "text": "det är praktiskt",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p19.q",
+        "text": "How would you say “it's practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p19.a",
+        "text": "Det är praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p20.q",
+        "text": "“It's logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p20.a",
+        "text": "Det är logiskt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p20.s",
+          "text": "Det är logisk.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p20.f1",
+            "text": "Almost. After “it is”, add the t sound at the end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p21.q",
+        "text": "“That's typical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p21.a",
+        "text": "Det är typiskt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l1.p21.n1",
+          "text": "Swedes say that a lot, often just the last word on its own, when something goes exactly the way you'd expect.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p22.q",
+        "text": "“It's fantastic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p22.a",
+        "text": "Det är fantastiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p23.q",
+        "text": "“That's romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p23.a",
+        "text": "Det är romantiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p24.q",
+        "text": "“It's realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p24.a",
+        "text": "Det är realistiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p25.q",
+        "text": "“That's dramatic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p25.a",
+        "text": "Det är dramatiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v03",
+      "type": "review",
+      "ref": "u1l1.p14"
+    },
+    {
+      "id": "u1l1.v04",
+      "type": "review",
+      "ref": "u1l1.p09"
+    },
+    {
+      "id": "u1l1.e08",
+      "type": "explain",
+      "introduces": [
+        "inte"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e08.1",
+          "text": "Now let's say what something is not. In Swedish that's easy. You add one word, right after the verb:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e08.2",
+          "text": "inte",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e08.3",
+          "text": "So “it's not practical” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e08.4",
+          "text": "det är inte praktiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e08.5",
+          "text": "One word, always in the same spot.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p26.q",
+        "text": "How would you say “it's not logical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p26.a",
+        "text": "Det är inte logiskt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p26.s",
+          "text": "Det inte är logiskt.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p26.f1",
+            "text": "Not quite. The word for “not” comes right after the verb, not before it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p27.q",
+        "text": "“That's not typical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p27.a",
+        "text": "Det är inte typiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p28.q",
+        "text": "“It's not the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p28.a",
+        "text": "Det är inte situationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p29.q",
+        "text": "“It's not realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p29.a",
+        "text": "Det är inte realistiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p30.q",
+        "text": "“That's not the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p30.a",
+        "text": "Det är inte informationen.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p31.q",
+        "text": "“It's not fantastic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p31.a",
+        "text": "Det är inte fantastiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v05",
+      "type": "review",
+      "ref": "u1l1.p21"
+    },
+    {
+      "id": "u1l1.v06",
+      "type": "review",
+      "ref": "u1l1.p15"
+    },
+    {
+      "id": "u1l1.e09",
+      "type": "explain",
+      "introduces": [
+        "för",
+        "mig",
+        "dig"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e09.1",
+          "text": "Here's a word you'll use all the time. “For” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.2",
+          "text": "för",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e09.3",
+          "text": "“For me”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.4",
+          "text": "för mig",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e09.5",
+          "text": "And “for you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.6",
+          "text": "för dig",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e09.7",
+          "text": "The spelling ends in a g, but you hear something close to “may” and “day”. And they go at the end, like in English.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p32.q",
+        "text": "How would you say “for me”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p32.a",
+        "text": "För mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p33.q",
+        "text": "“For you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p33.a",
+        "text": "För dig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p34.q",
+        "text": "“It's practical for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p34.a",
+        "text": "Det är praktiskt för mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p35.q",
+        "text": "“It's not logical for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p35.a",
+        "text": "Det är inte logiskt för dig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p36.q",
+        "text": "“That's the information for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p36.a",
+        "text": "Det är informationen för dig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p37.q",
+        "text": "“It's not realistic for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p37.a",
+        "text": "Det är inte realistiskt för mig.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p37.s",
+          "text": "Det är inte realistiskt för mig.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l1.p37.f1",
+            "text": "Exactly right.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.v07",
+      "type": "review",
+      "ref": "u1l1.p26"
+    },
+    {
+      "id": "u1l1.v08",
+      "type": "review",
+      "ref": "u1l1.p19"
+    },
+    {
+      "id": "u1l1.e10",
+      "type": "explain",
+      "introduces": [
+        "är det"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e10.1",
+          "text": "Want to ask a question? In Swedish you simply swap the first two words. “It is” becomes “is it”, just like in English.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.2",
+          "text": "“It's practical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.3",
+          "text": "Det är praktiskt.",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e10.4",
+          "text": "“Is it practical?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.5",
+          "text": "Är det praktiskt?",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p38.q",
+        "text": "How would you say “is it logical?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p38.a",
+        "text": "Är det logiskt?",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p38.s",
+          "text": "Det är logiskt?",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p38.f1",
+            "text": "You might be understood, but a Swedish question normally swaps the first two words, so the verb comes first.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p39.q",
+        "text": "“Is that the situation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p39.a",
+        "text": "Är det situationen?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p40.q",
+        "text": "“Is it practical for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p40.a",
+        "text": "Är det praktiskt för dig?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p41.q",
+        "text": "“Is it a tradition?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p41.a",
+        "text": "Är det en tradition?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p42.q",
+        "text": "“Isn't it fantastic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p42.a",
+        "text": "Är det inte fantastiskt?",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l1.p42.h",
+        "text": "Start with “is it”, then add “not”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l1.v09",
+      "type": "review",
+      "ref": "u1l1.p34"
+    },
+    {
+      "id": "u1l1.e11",
+      "type": "explain",
+      "introduces": [
+        "mycket",
+        "intressant"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e11.1",
+          "text": "Two more words, and your sentences will get much richer. “Very” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.2",
+          "text": "mycket",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e11.3",
+          "text": "It goes right before the describing word, like in English. “It's very practical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.4",
+          "text": "det är mycket praktiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e11.5",
+          "text": "And here's a word that sounds a lot like interesting:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.6",
+          "text": "intressant",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e11.7",
+          "text": "It already ends in a t, so there's nothing to add.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p43.q",
+        "text": "How would you say “it's very practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p43.a",
+        "text": "Det är mycket praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p44.q",
+        "text": "“It's very interesting.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p44.a",
+        "text": "Det är mycket intressant.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p45.q",
+        "text": "“It's very logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p45.a",
+        "text": "Det är mycket logiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p46.q",
+        "text": "“It's very interesting for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p46.a",
+        "text": "Det är mycket intressant för mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p47.q",
+        "text": "“Is it very interesting?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p47.a",
+        "text": "Är det mycket intressant?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e12",
+      "type": "explain",
+      "introduces": [
+        "bra"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e12.1",
+          "text": "And here's one of the most useful words in Swedish. “Good” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e12.2",
+          "text": "bra",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e12.3",
+          "text": "It never changes. No extra t, ever. “It's good” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e12.4",
+          "text": "det är bra",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p48.q",
+        "text": "How would you say “it's good”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p48.a",
+        "text": "Det är bra.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p49.q",
+        "text": "“It's not good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p49.a",
+        "text": "Det är inte bra.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p50.q",
+        "text": "“Is it good for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p50.a",
+        "text": "Är det bra för dig?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p51.q",
+        "text": "“It's very good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p51.a",
+        "text": "Det är mycket bra.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p52.q",
+        "text": "“That's very good for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p52.a",
+        "text": "Det är mycket bra för mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v10",
+      "type": "review",
+      "ref": "u1l1.p38"
+    },
+    {
+      "id": "u1l1.v11",
+      "type": "review",
+      "ref": "u1l1.p29"
+    },
+    {
+      "id": "u1l1.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e13.1",
+          "text": "You can also put these describing words in front of a word like situation, just like in English. “A typical situation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e13.2",
+          "text": "en typisk situation",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e13.3",
+          "text": "Notice: no t this time. The t only shows up after “it is”. In front of a word like situation, the describing word stays as it is.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p53.q",
+        "text": "How would you say “a typical situation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p53.a",
+        "text": "En typisk situation.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p53.s",
+          "text": "En typiskt situation.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p53.f1",
+            "text": "Close. In front of a word like situation, there's no t.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p54.q",
+        "text": "“A fantastic presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p54.a",
+        "text": "En fantastisk presentation.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p55.q",
+        "text": "“It's a romantic tradition.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p55.a",
+        "text": "Det är en romantisk tradition.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p56.q",
+        "text": "“It's a realistic position.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p56.a",
+        "text": "Det är en realistisk position.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p57.q",
+        "text": "“Is it a typical situation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p57.a",
+        "text": "Är det en typisk situation?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p58",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p58.q",
+        "text": "“That's an interesting tradition.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p58.a",
+        "text": "Det är en intressant tradition.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v12",
+      "type": "review",
+      "ref": "u1l1.p48"
+    },
+    {
+      "id": "u1l1.v13",
+      "type": "review",
+      "ref": "u1l1.p43"
+    },
+    {
+      "id": "u1l1.e14",
+      "type": "explain",
+      "introduces": [
+        "men"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e14.1",
+          "text": "Last new piece for today. “But” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e14.2",
+          "text": "men",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e14.3",
+          "text": "With it, you can join two sentences together. Take them one half at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p59",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p59.q",
+        "text": "How would you say “it's logical, but it's not practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p59.a",
+        "text": "Det är logiskt, men det är inte praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p60",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p60.q",
+        "text": "“It's a typical situation, but it's not good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p60.a",
+        "text": "Det är en typisk situation, men det är inte bra.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p60.s",
+          "text": "Det är en typisk situation, men det är inte bra.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l1.p60.f1",
+            "text": "Perfect.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p61",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p61.q",
+        "text": "“It's not realistic, but it's very romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p61.a",
+        "text": "Det är inte realistiskt, men det är mycket romantiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p62",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p62.q",
+        "text": "“It's very interesting for me, but is it good for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p62.a",
+        "text": "Det är mycket intressant för mig, men är det bra för dig?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p63",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p63.q",
+        "text": "“It's a fantastic tradition, but it's not practical for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p63.a",
+        "text": "Det är en fantastisk tradition, men det är inte praktiskt för mig.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l1.p63.h",
+        "text": "Take it in two halves. First: “it's a fantastic tradition”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l1.v14",
+      "type": "review",
+      "ref": "u1l1.p53"
+    },
+    {
+      "id": "u1l1.v15",
+      "type": "review",
+      "ref": "u1l1.p50"
+    },
+    {
+      "id": "u1l1.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e15.1",
+          "text": "Look at what you just did. A few minutes ago you didn't have a single Swedish sentence. Now you're building long ones, asking questions too, and you worked out every one of them yourself.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e15.2",
+          "text": "Here's one last one to finish.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p64",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p64.q",
+        "text": "“Is it practical for you? It's very good for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p64.a",
+        "text": "Är det praktiskt för dig? Det är mycket bra för mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e16.1",
+          "text": "That's the end of lesson one. Here's what a Swede might say to you now:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e16.2",
+          "text": "Bra jobbat!",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e16.3",
+          "text": "Good job. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson two.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

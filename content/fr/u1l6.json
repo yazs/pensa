@@ -1,0 +1,1648 @@
+{
+  "id": "u1l6",
+  "title": "You, to a friend",
+  "steps": [
+    {
+      "id": "u1l6.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l6.e01.1",
+          "text": "Welcome back to lesson six. Today is about friends: how to talk to one, and how to ask one for help.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e01.2",
+          "text": "First, a few from last time. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p01.q",
+        "text": "How would you say “I have to understand the situation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p01.a",
+        "text": "Je dois comprendre la situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p02.q",
+        "text": "The document. “Can you prepare it now, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p02.a",
+        "text": "Vous pouvez le préparer maintenant, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v01",
+      "type": "review",
+      "ref": "u1l5.p42"
+    },
+    {
+      "id": "u1l6.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p03.q",
+        "text": "“You're very optimistic, and I'm a bit pessimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p03.a",
+        "text": "Vous êtes très optimiste, et je suis un peu pessimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v02",
+      "type": "review",
+      "ref": "u1l5.p20"
+    },
+    {
+      "id": "u1l6.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p04.q",
+        "text": "The monument. “I'd like to see it, but I can't now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p04.a",
+        "text": "Je voudrais le voir, mais je ne peux pas maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.e02",
+      "type": "explain",
+      "introduces": [
+        "tu es"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e02.1",
+          "text": "Good. The word for “you” that you know is the polite one. It's for people you don't know well, and for more than one person.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e02.2",
+          "text": "For a friend, someone in your family, or a child, French has another word. To a friend, “you are” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e02.3",
+          "text": "tu es",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e02.4",
+          "text": "The s is silent. And the first word has a sound English doesn't have. Say “ee”, keep your tongue exactly there, and round your lips tightly.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r01.1",
+          "text": "Try it in a short sentence, after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r01.t",
+        "text": "tu es avec moi",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p05.q",
+        "text": "To a friend. How would you say “you're optimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p05.a",
+        "text": "Tu es optimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p06.q",
+        "text": "To a friend. “You're very sociable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p06.a",
+        "text": "Tu es très sociable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p07.q",
+        "text": "To a friend. “Are you with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p07.a",
+        "text": "Tu es avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p08.q",
+        "text": "To a friend. “I think you're a bit romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p08.a",
+        "text": "Je pense que tu es un peu romantique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.e03",
+      "type": "explain",
+      "introduces": [
+        "tu / vous"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e03.1",
+          "text": "Let's put the two side by side. The polite one has the “oo” of “soup”. The friendly one is made further forward, with that rounded “ee”. Polite first, then friendly:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e03.2",
+          "text": "vous êtes ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e03.3",
+          "text": "tu es ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r02.1",
+          "text": "Now you. Say the friendly one after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r02.t",
+        "text": "tu es ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p09.q",
+        "text": "To a stranger. How would you say “you're very flexible”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p09.a",
+        "text": "Vous êtes très flexible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p10.q",
+        "text": "To a friend. “You're very flexible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p10.a",
+        "text": "Tu es très flexible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l6.p10.n1",
+          "text": "If you're not sure which one to use, start with the polite one. People will tell you when to switch.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.e04",
+      "type": "explain",
+      "introduces": [
+        "tu n'es pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e04.1",
+          "text": "For “you're not”, wrap the two little words around, as always. The first one shrinks, because a vowel comes next:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e04.2",
+          "text": "tu n'es pas pessimiste",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p11.q",
+        "text": "To a friend. How would you say “you're not realistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p11.a",
+        "text": "Tu n'es pas réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p12.q",
+        "text": "To a friend. “Why aren't you here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p12.a",
+        "text": "Pourquoi tu n'es pas ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p12.s",
+          "text": "Pourquoi vous n'êtes pas ici ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p12.f1",
+            "text": "Perfect for a stranger. But this is a friend, so use the friendly one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.v03",
+      "type": "review",
+      "ref": "u1l6.p06"
+    },
+    {
+      "id": "u1l6.e05",
+      "type": "explain",
+      "introduces": [
+        "toi"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e05.1",
+          "text": "You know how to say “with me” and “for me”. To a friend, “with you” rhymes with “with me”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e05.2",
+          "text": "avec toi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e05.3",
+          "text": "And “for you” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e05.4",
+          "text": "pour toi",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p13.q",
+        "text": "To a friend. How would you say “it's for you”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p13.a",
+        "text": "C'est pour toi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p14.q",
+        "text": "To a friend. “I'd like to visit the monument with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p14.a",
+        "text": "Je voudrais visiter le monument avec toi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p15.q",
+        "text": "To a friend. “I think it's important for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p15.a",
+        "text": "Je pense que c'est important pour toi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p15.s",
+          "text": "Je pense que c'est important pour tu.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p15.f1",
+            "text": "Close. After “for” and “with”, use the longer word, the one that rhymes with “me” in “for me”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p16.q",
+        "text": "To a friend. “I'm very optimistic. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p16.a",
+        "text": "Je suis très optimiste. Et toi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v04",
+      "type": "review",
+      "ref": "u1l6.p07"
+    },
+    {
+      "id": "u1l6.e06",
+      "type": "explain",
+      "introduces": [
+        "tu peux",
+        "tu veux"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e06.1",
+          "text": "Now “you can” and “you want”. To a friend, they sound exactly like “I can” and “I want”. Only the first word changes. “You can”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e06.2",
+          "text": "tu peux",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e06.3",
+          "text": "And “you want”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e06.4",
+          "text": "tu veux",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e06.5",
+          "text": "Let your voice rise, and it's a question, as before.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r03.1",
+          "text": "Here's “do you want to take a photo?” Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r03.t",
+        "text": "tu veux prendre une photo ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p17.q",
+        "text": "To a friend. How would you say “you can do it”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p17.a",
+        "text": "Tu peux le faire.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l6.p17.n1",
+          "text": "Just what a nervous friend needs to hear.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p18.q",
+        "text": "To a friend. “Can you reserve a table for me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p18.a",
+        "text": "Tu peux réserver une table pour moi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p18.s",
+          "text": "Tu pouvez réserver une table pour moi ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p18.f1",
+            "text": "That ending belongs with the polite “you”. With a friend, it sounds just like “I can”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p19.q",
+        "text": "To a friend. “Do you want to speak French with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p19.a",
+        "text": "Tu veux parler français avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p20.q",
+        "text": "To a friend. “Why don't you want to take the train?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p20.a",
+        "text": "Pourquoi tu ne veux pas prendre le train ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v05",
+      "type": "review",
+      "ref": "u1l6.p12"
+    },
+    {
+      "id": "u1l6.e07",
+      "type": "explain",
+      "introduces": [
+        "s'il te plaît"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e07.1",
+          "text": "“Please” changes too, because the word for “you” is hiding inside it. To a friend, it's:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e07.2",
+          "text": "s'il te plaît",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r04.t",
+        "text": "s'il te plaît",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p21.q",
+        "text": "To a friend. How would you say “the document, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p21.a",
+        "text": "Le document, s'il te plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p22.q",
+        "text": "To a friend. The photo. “Can I see it, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p22.a",
+        "text": "Je peux la voir, s'il te plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p23.q",
+        "text": "To a stranger. “Can you take a photo, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p23.a",
+        "text": "Vous pouvez prendre une photo, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p24.q",
+        "text": "To a friend. “Can you take a photo, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p24.a",
+        "text": "Tu peux prendre une photo, s'il te plaît ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p24.s",
+          "text": "Tu peux prendre une photo, s'il vous plaît ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p24.f1",
+            "text": "Nearly. You started with the friendly “you”, so finish with the friendly “please”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.v06",
+      "type": "review",
+      "ref": "u1l6.p14"
+    },
+    {
+      "id": "u1l6.e08",
+      "type": "explain",
+      "introduces": [
+        "tu dois"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e08.1",
+          "text": "“You have to” works in the same way. It sounds just like “I have to”. To a friend, “you have to understand”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e08.2",
+          "text": "tu dois comprendre",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p25.q",
+        "text": "To a friend. How would you say “you have to see the monument”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p25.a",
+        "text": "Tu dois voir le monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p26.q",
+        "text": "To a friend. “Do you have to make a decision now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p26.a",
+        "text": "Tu dois prendre une décision maintenant ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p27.q",
+        "text": "To a friend. “You mustn't accept.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p27.a",
+        "text": "Tu ne dois pas accepter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v07",
+      "type": "review",
+      "ref": "u1l6.p17"
+    },
+    {
+      "id": "u1l6.v08",
+      "type": "review",
+      "ref": "u1l6.p16"
+    },
+    {
+      "id": "u1l6.e09",
+      "type": "explain",
+      "introduces": [
+        "me voir",
+        "me parler"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e09.1",
+          "text": "Next, “me”, as in “see me”. When it goes with a verb, French uses a short word for it, and it stands where “it” stands: just before the second verb. To a friend, “do you want to see me?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e09.2",
+          "text": "tu veux me voir ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e09.3",
+          "text": "“To talk to me” works just the same. The “to” is already included:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e09.4",
+          "text": "tu peux me parler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r05.1",
+          "text": "Say that last one after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r05.t",
+        "text": "tu peux me parler",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p28.q",
+        "text": "To a friend. How would you say “do you want to talk to me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p28.a",
+        "text": "Tu veux me parler ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p29.q",
+        "text": "To a friend. “You have to understand me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p29.a",
+        "text": "Tu dois me comprendre.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p29.s",
+          "text": "Tu dois comprendre moi.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p29.f1",
+            "text": "Nearly. With a verb, use the short word for “me”, and put it before the verb.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p30.q",
+        "text": "To a friend. “Why do you want to see me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p30.a",
+        "text": "Pourquoi tu veux me voir ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v09",
+      "type": "review",
+      "ref": "u1l6.p22"
+    },
+    {
+      "id": "u1l6.e10",
+      "type": "explain",
+      "introduces": [
+        "aider",
+        "m'aider"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e10.1",
+          "text": "Now one of the most useful verbs of all. “To help” is a cousin of the English word “aid”. “I'd like to help”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e10.2",
+          "text": "je voudrais aider",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l6.e10.3",
+          "text": "It starts with a vowel sound, so “me” shrinks and joins on, just as “it” did. To a friend, “can you help me?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e10.4",
+          "text": "tu peux m'aider ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r06.t",
+        "text": "tu peux m'aider ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p31.q",
+        "text": "To a friend. How would you say “can you help me, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p31.a",
+        "text": "Tu peux m'aider, s'il te plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p32.q",
+        "text": "To a stranger. “Can you help me, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p32.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l6.p32.n1",
+          "text": "Keep that one ready. It works anywhere in France.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p33.q",
+        "text": "To a friend. “Why don't you want to help me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p33.a",
+        "text": "Pourquoi tu ne veux pas m'aider ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v10",
+      "type": "review",
+      "ref": "u1l6.p26"
+    },
+    {
+      "id": "u1l6.e11",
+      "type": "explain",
+      "introduces": [
+        "te parler",
+        "te voir"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e11.1",
+          "text": "“You” has a short word too, and you've already met it, inside “please”. It goes in the same place. To a friend, “I'd like to talk to you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e11.2",
+          "text": "je voudrais te parler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r07.t",
+        "text": "je voudrais te parler",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p34.q",
+        "text": "To a friend. How would you say “I'd like to see you”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p34.a",
+        "text": "Je voudrais te voir.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p35.q",
+        "text": "To a friend. “I want to understand you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p35.a",
+        "text": "Je veux te comprendre.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p35.s",
+          "text": "Je veux tu comprendre.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p35.f1",
+            "text": "Not quite. Before the second verb, “you” is the short word from “please”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p36.q",
+        "text": "To a friend. “I have to talk to you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p36.a",
+        "text": "Je dois te parler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v11",
+      "type": "review",
+      "ref": "u1l6.p30"
+    },
+    {
+      "id": "u1l6.e12",
+      "type": "explain",
+      "introduces": [
+        "t'aider"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e12.1",
+          "text": "Before a vowel sound, that word shrinks as well. To a friend, “I can help you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e12.2",
+          "text": "je peux t'aider",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p37.q",
+        "text": "To a friend. How would you say “can I help you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p37.a",
+        "text": "Je peux t'aider ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p38.q",
+        "text": "To a friend. “I'd like to help you, but I can't.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p38.a",
+        "text": "Je voudrais t'aider, mais je ne peux pas.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p39.q",
+        "text": "Here's a new one, but you know the family. To a friend. “I'd like to invite you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p39.a",
+        "text": "Je voudrais t'inviter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v12",
+      "type": "review",
+      "ref": "u1l6.p31"
+    },
+    {
+      "id": "u1l6.e13",
+      "type": "explain",
+      "introduces": [
+        "appeler",
+        "t'appeler"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e13.1",
+          "text": "One more verb: “to call”. It's related to the English word “appeal”, and the e in the middle disappears. To a friend, “I can call you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e13.2",
+          "text": "je peux t'appeler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.r08",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l6.r08.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l6.r08.t",
+        "text": "je peux t'appeler",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p40.q",
+        "text": "To a friend. How would you say “you can call me”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p40.a",
+        "text": "Tu peux m'appeler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p41.q",
+        "text": "To a friend. “Can I call you now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p41.a",
+        "text": "Je peux t'appeler maintenant ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p41.s",
+          "text": "Je peux t'appeler maintenant ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l6.p41.f1",
+            "text": "Very good. Short, clear and friendly.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p42.q",
+        "text": "To a friend. “Why do you have to call me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p42.a",
+        "text": "Pourquoi tu dois m'appeler ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v13",
+      "type": "review",
+      "ref": "u1l6.p34"
+    },
+    {
+      "id": "u1l6.e14",
+      "type": "explain",
+      "introduces": [
+        "je ne peux pas t'aider"
+      ],
+      "lines": [
+        {
+          "id": "u1l6.e14.1",
+          "text": "And when you can't, you already know what to do. Wrap the first verb, and leave the short word outside, next to its own verb. To a friend, “I can't help you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e14.2",
+          "text": "je ne peux pas t'aider",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p43.q",
+        "text": "To a friend. How would you say “I can't talk to you now”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p43.a",
+        "text": "Je ne peux pas te parler maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p44.q",
+        "text": "To a friend. “You can't understand me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p44.a",
+        "text": "Tu ne peux pas me comprendre.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p44.s",
+          "text": "Tu ne me peux pas comprendre.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l6.p44.f1",
+            "text": "Almost. Keep “me” right beside “understand”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p45.q",
+        "text": "To a friend. “You mustn't call me here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p45.a",
+        "text": "Tu ne dois pas m'appeler ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v14",
+      "type": "review",
+      "ref": "u1l6.p39"
+    },
+    {
+      "id": "u1l6.v15",
+      "type": "review",
+      "ref": "u1l6.p36"
+    },
+    {
+      "id": "u1l6.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l6.e15.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p46.q",
+        "text": "To a stranger. “Can you help me, please? I have to take the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p46.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ? Je dois prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p47.q",
+        "text": "To a friend. “I can't call you now, because I have to prepare a presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p47.a",
+        "text": "Je ne peux pas t'appeler maintenant, parce que je dois préparer une présentation.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l6.p47.h",
+        "text": "Take it in two halves. First: “I can't call you now”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l6.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p48.q",
+        "text": "To a friend. “I'd like to visit the monument with you. Do you want to see it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p48.a",
+        "text": "Je voudrais visiter le monument avec toi. Tu veux le voir ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l6.p48.s",
+          "text": "Je voudrais visiter le monument avec toi. Tu veux le voir ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l6.p48.f1",
+            "text": "Lovely. And “it” landed in exactly the right place.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l6.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p49.q",
+        "text": "To a friend. “I think you can do it, but you have to talk to me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p49.a",
+        "text": "Je pense que tu peux le faire, mais tu dois me parler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p50.q",
+        "text": "To a friend. “Can you help me? I'd like to talk to you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p50.a",
+        "text": "Tu peux m'aider ? Je voudrais te parler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.v16",
+      "type": "review",
+      "ref": "u1l6.p45"
+    },
+    {
+      "id": "u1l6.v17",
+      "type": "review",
+      "ref": "u1l6.p43"
+    },
+    {
+      "id": "u1l6.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l6.e16.1",
+          "text": "Look at what you can do now. You can talk to a friend, ask for help, offer it, and say you'll have to talk another time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l6.e16.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l6.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l6.p51.q",
+        "text": "To a friend. “Why do you want to call me? Because I'd like to see you, and I think you can help me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l6.p51.a",
+        "text": "Pourquoi tu veux m'appeler ? Parce que je voudrais te voir, et je pense que tu peux m'aider.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l6.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l6.e17.1",
+          "text": "That's the end of lesson six. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson seven.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

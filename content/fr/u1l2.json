@@ -1,0 +1,1724 @@
+{
+  "id": "u1l2",
+  "title": "Why and because",
+  "steps": [
+    {
+      "id": "u1l2.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e01.1",
+          "text": "Welcome back. Before we add anything new, let's warm up with what you learned last time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e01.2",
+          "text": "Same as before: work it out, say it out loud, then listen to the answer.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p01.q",
+        "text": "How would you say “it's not acceptable for me”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p01.a",
+        "text": "Ce n'est pas acceptable pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p02.q",
+        "text": "“It's a possible option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p02.a",
+        "text": "C'est une option possible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v01",
+      "type": "review",
+      "ref": "u1l1.p53"
+    },
+    {
+      "id": "u1l2.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p03.q",
+        "text": "Here's a word you haven't heard in French yet. How do you think you'd say “the tradition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p03.a",
+        "text": "La tradition.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p03.n1",
+          "text": "You knew it already. Every word with that ending works the same way.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p04.q",
+        "text": "“Is that the intention?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p04.a",
+        "text": "C'est l'intention ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p05.q",
+        "text": "“It's very probable, but it's not very important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p05.a",
+        "text": "C'est très probable, mais ce n'est pas très important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v02",
+      "type": "review",
+      "ref": "u1l1.p57"
+    },
+    {
+      "id": "u1l2.e02",
+      "type": "explain",
+      "introduces": [
+        "-ique",
+        "logique",
+        "pratique"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e02.1",
+          "text": "Good. Now a new group of words you already know: English words that end like logical, practical or fantastic.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.2",
+          "text": "In French they finish with a short, crisp k sound. Listen to logical:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.3",
+          "text": "logique",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.4",
+          "text": "And practical:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.5",
+          "text": "pratique",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.6",
+          "text": "Here's the nice part. Like possible and acceptable, these words never change, whatever they describe.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r01.t",
+        "text": "logique",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r02.1",
+          "text": "And this one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r02.t",
+        "text": "pratique",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p06.q",
+        "text": "So how would you say “it's logical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p06.a",
+        "text": "C'est logique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p07.q",
+        "text": "“That's practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p07.a",
+        "text": "C'est pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p08.q",
+        "text": "“It's fantastic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p08.a",
+        "text": "C'est fantastique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p09.q",
+        "text": "“That's classic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p09.a",
+        "text": "C'est classique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p10.q",
+        "text": "“It's not typical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p10.a",
+        "text": "Ce n'est pas typique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p11.q",
+        "text": "“It's very romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p11.a",
+        "text": "C'est très romantique.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p11.s",
+          "text": "C'est romantique.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p11.f1",
+            "text": "Close, but you left out the word for “very”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p12.q",
+        "text": "“A tragic situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p12.a",
+        "text": "Une situation tragique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p13.q",
+        "text": "“It's a practical solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p13.a",
+        "text": "C'est une solution pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p14.q",
+        "text": "“It's not a logical option for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p14.a",
+        "text": "Ce n'est pas une option logique pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v03",
+      "type": "review",
+      "ref": "u1l2.p02"
+    },
+    {
+      "id": "u1l2.v04",
+      "type": "review",
+      "ref": "u1l2.p06"
+    },
+    {
+      "id": "u1l2.e03",
+      "type": "explain",
+      "introduces": [
+        "-ment",
+        "moment",
+        "document"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e03.1",
+          "text": "Next, another family of shared words: the ones that end like moment, document and argument.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.2",
+          "text": "In French the spelling is almost always the same. The ending goes through the nose, and the t at the end is silent. Listen to moment:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.3",
+          "text": "moment",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e03.4",
+          "text": "And document:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.5",
+          "text": "document",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r03.t",
+        "text": "moment",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p15.q",
+        "text": "How would you say “argument”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p15.a",
+        "text": "Argument.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p15.n1",
+          "text": "In French, an argument is a point you make in a discussion, not a quarrel.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p16.q",
+        "text": "“Monument”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p16.a",
+        "text": "Monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p17.q",
+        "text": "“Compliment”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p17.a",
+        "text": "Compliment.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e04",
+      "type": "explain",
+      "introduces": [
+        "le"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e04.1",
+          "text": "Here's an important difference. Words like situation and solution have their own word for “the”. But words like moment and document use another one:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.2",
+          "text": "le",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e04.3",
+          "text": "So “the moment” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.4",
+          "text": "le moment",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e04.5",
+          "text": "And when the word starts with a vowel sound, it joins on, just like before. “The argument”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.6",
+          "text": "l'argument",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p18.q",
+        "text": "How would you say “the moment”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p18.a",
+        "text": "Le moment.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p19.q",
+        "text": "“The document.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p19.a",
+        "text": "Le document.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p20.q",
+        "text": "“The instrument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p20.a",
+        "text": "L'instrument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p21.q",
+        "text": "“The solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p21.a",
+        "text": "La solution.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p21.s",
+          "text": "Le solution.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p21.f1",
+            "text": "Careful. Solution belongs with situation, so it keeps its own word for “the”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p22.q",
+        "text": "“The monument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p22.a",
+        "text": "Le monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p23.q",
+        "text": "“It's the document.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p23.a",
+        "text": "C'est le document.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p24.q",
+        "text": "“That's not the argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p24.a",
+        "text": "Ce n'est pas l'argument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p25.q",
+        "text": "“It's the moment.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p25.a",
+        "text": "C'est le moment.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p25.n1",
+          "text": "People also use that to say “now's the time”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p26.q",
+        "text": "“It's not the moment.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p26.a",
+        "text": "Ce n'est pas le moment.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p26.n1",
+          "text": "And that's how people say “now isn't the right time”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.v05",
+      "type": "review",
+      "ref": "u1l2.p12"
+    },
+    {
+      "id": "u1l2.v06",
+      "type": "review",
+      "ref": "u1l2.p20"
+    },
+    {
+      "id": "u1l2.e05",
+      "type": "explain",
+      "introduces": [
+        "un"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e05.1",
+          "text": "And for “a”, these words use:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.2",
+          "text": "un",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.3",
+          "text": "“A moment”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.4",
+          "text": "un moment",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.5",
+          "text": "Before a vowel sound, you'll hear an n join the two words together. “An argument”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.6",
+          "text": "un argument",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p27.q",
+        "text": "How would you say “a document”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p27.a",
+        "text": "Un document.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p28.q",
+        "text": "“It's a compliment.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p28.a",
+        "text": "C'est un compliment.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p29.q",
+        "text": "“It's not an argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p29.a",
+        "text": "Ce n'est pas un argument.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p29.s",
+          "text": "Ce n'est pas une argument.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p29.f1",
+            "text": "Almost. Argument goes with moment and document, so “a” is the shorter word.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p30.q",
+        "text": "“It's a logical argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p30.a",
+        "text": "C'est un argument logique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p31.q",
+        "text": "“A fantastic moment.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p31.a",
+        "text": "Un moment fantastique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p32.q",
+        "text": "“It's a historic monument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p32.a",
+        "text": "C'est un monument historique.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p32.s",
+          "text": "C'est un monument historique.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p32.f1",
+            "text": "Exactly, and you'll see those words on signs all over France.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p33.q",
+        "text": "“It's a very important moment for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p33.a",
+        "text": "C'est un moment très important pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v07",
+      "type": "review",
+      "ref": "u1l2.p26"
+    },
+    {
+      "id": "u1l2.v08",
+      "type": "review",
+      "ref": "u1l2.p14"
+    },
+    {
+      "id": "u1l2.e06",
+      "type": "explain",
+      "introduces": [
+        "et"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e06.1",
+          "text": "A tiny word now: “and”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e06.2",
+          "text": "et",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e06.3",
+          "text": "Just one short sound. The t is silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p34.q",
+        "text": "How would you say “logical and practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p34.a",
+        "text": "Logique et pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p35.q",
+        "text": "“The moment and the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p35.a",
+        "text": "Le moment et la situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p36.q",
+        "text": "“It's practical and very logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p36.a",
+        "text": "C'est pratique et très logique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p37.q",
+        "text": "“It's possible for me and for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p37.a",
+        "text": "C'est possible pour moi et pour vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p38.q",
+        "text": "“It's a practical and logical solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p38.a",
+        "text": "C'est une solution pratique et logique.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p38.s",
+          "text": "C'est une solution pratique et logique.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p38.f1",
+            "text": "Perfect. Both describing words go after the solution.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v09",
+      "type": "review",
+      "ref": "u1l2.p28"
+    },
+    {
+      "id": "u1l2.e07",
+      "type": "explain",
+      "introduces": [
+        "aussi"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e07.1",
+          "text": "Next, the word for “also”, or “too”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.2",
+          "text": "aussi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e07.3",
+          "text": "It usually goes at the very end. “For me too”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.4",
+          "text": "pour moi aussi",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p39.q",
+        "text": "How would you say “for you too”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p39.a",
+        "text": "Pour vous aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p40.q",
+        "text": "“It's important for me too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p40.a",
+        "text": "C'est important pour moi aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p41.q",
+        "text": "“It's logical, and it's practical too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p41.a",
+        "text": "C'est logique, et c'est pratique aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p42.q",
+        "text": "“It's a fantastic moment for you too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p42.a",
+        "text": "C'est un moment fantastique pour vous aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v10",
+      "type": "review",
+      "ref": "u1l2.p33"
+    },
+    {
+      "id": "u1l2.v11",
+      "type": "review",
+      "ref": "u1l2.p36"
+    },
+    {
+      "id": "u1l2.e08",
+      "type": "explain",
+      "introduces": [
+        "pourquoi"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e08.1",
+          "text": "Now let's ask why. The word for “why” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.2",
+          "text": "pourquoi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e08.3",
+          "text": "It begins with the same sound as the word for “for”. Put it at the front of a sentence, let your voice rise, and you're asking why. “Why is it important?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.4",
+          "text": "Pourquoi c'est important ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e08.5",
+          "text": "That's exactly how people ask it in everyday French.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p43.q",
+        "text": "How would you say “why?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p43.a",
+        "text": "Pourquoi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p44.q",
+        "text": "“Why is it possible?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p44.a",
+        "text": "Pourquoi c'est possible ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p45.q",
+        "text": "“Why is that the solution?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p45.a",
+        "text": "Pourquoi c'est la solution ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p46.q",
+        "text": "“Why isn't it logical?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p46.a",
+        "text": "Pourquoi ce n'est pas logique ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p47.q",
+        "text": "“Why is it a tragic situation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p47.a",
+        "text": "Pourquoi c'est une situation tragique ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p48.q",
+        "text": "“Why is it very important for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p48.a",
+        "text": "Pourquoi c'est très important pour vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v12",
+      "type": "review",
+      "ref": "u1l2.p40"
+    },
+    {
+      "id": "u1l2.e09",
+      "type": "explain",
+      "introduces": [
+        "parce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e09.1",
+          "text": "And to answer, “because” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.2",
+          "text": "parce que",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e09.3",
+          "text": "Say it as if it were one word. “Because it's logical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.4",
+          "text": "parce que c'est logique",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p49.q",
+        "text": "How would you say “because it's practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p49.a",
+        "text": "Parce que c'est pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p50.q",
+        "text": "“Because it's not possible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p50.a",
+        "text": "Parce que ce n'est pas possible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p50.s",
+          "text": "Pourquoi ce n'est pas possible.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p50.f1",
+            "text": "Careful, that one means “why”. We wanted “because”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p51.q",
+        "text": "“Why? Because it's very important for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p51.a",
+        "text": "Pourquoi ? Parce que c'est très important pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p52.q",
+        "text": "“It's not the solution, because it's not practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p52.a",
+        "text": "Ce n'est pas la solution, parce que ce n'est pas pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p53.q",
+        "text": "“It's a logical option, because it's possible for you and for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p53.a",
+        "text": "C'est une option logique, parce que c'est possible pour vous et pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v13",
+      "type": "review",
+      "ref": "u1l2.p45"
+    },
+    {
+      "id": "u1l2.v14",
+      "type": "review",
+      "ref": "u1l2.p30"
+    },
+    {
+      "id": "u1l2.e10",
+      "type": "explain",
+      "introduces": [
+        "je pense que"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e10.1",
+          "text": "Last new piece for today. To say “I think that”, French uses:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.2",
+          "text": "je pense que",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.3",
+          "text": "Then you add any sentence you like. “I think it's possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.4",
+          "text": "je pense que c'est possible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.5",
+          "text": "In English we often leave out “that”. In French it always stays.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p54.q",
+        "text": "How would you say “I think it's logical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p54.a",
+        "text": "Je pense que c'est logique.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p54.s",
+          "text": "Je pense c'est logique.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p54.f1",
+            "text": "Nearly. Remember to keep the little word for “that”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p55.q",
+        "text": "“I think that's not acceptable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p55.a",
+        "text": "Je pense que ce n'est pas acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p56.q",
+        "text": "“I think it's a logical argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p56.a",
+        "text": "Je pense que c'est un argument logique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p57.q",
+        "text": "“I think it's important for you too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p57.a",
+        "text": "Je pense que c'est important pour vous aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v15",
+      "type": "review",
+      "ref": "u1l2.p49"
+    },
+    {
+      "id": "u1l2.p58",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p58.q",
+        "text": "“I think it's possible, but it's not very practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p58.a",
+        "text": "Je pense que c'est possible, mais ce n'est pas très pratique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v16",
+      "type": "review",
+      "ref": "u1l2.p51"
+    },
+    {
+      "id": "u1l2.e11",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e11.1",
+          "text": "Now let's put it all together. These are long, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p59",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p59.q",
+        "text": "“Why? Because I think it's the solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p59.a",
+        "text": "Pourquoi ? Parce que je pense que c'est la solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p60",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p60.q",
+        "text": "“It's not the moment, but I think it's a fantastic option for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p60.a",
+        "text": "Ce n'est pas le moment, mais je pense que c'est une option fantastique pour vous.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p60.h",
+        "text": "Take it in two halves. First: “it's not the moment”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.p61",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p61.q",
+        "text": "“I think it's logical and practical, and it's very important for me too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p61.a",
+        "text": "Je pense que c'est logique et pratique, et c'est très important pour moi aussi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p61.s",
+          "text": "Je pense que c'est logique et pratique, et c'est très important pour moi aussi.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p61.f1",
+            "text": "Beautifully done.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v17",
+      "type": "review",
+      "ref": "u1l2.p54"
+    },
+    {
+      "id": "u1l2.e12",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e12.1",
+          "text": "Think about where you started today. You've added whole families of words, and now you can ask why, answer because, and say what you think.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e12.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p62",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p62.q",
+        "text": "“Why is it important for you? Because I think it's a historic moment.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p62.a",
+        "text": "Pourquoi c'est important pour vous ? Parce que je pense que c'est un moment historique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e13.1",
+          "text": "That's the end of lesson two. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson three.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pensa-sv",
+  "title": "Swedish",
+  "explainLang": "en",
+  "targetLang": "sv",
+  "locales": {
+    "en": "en-US",
+    "sv": "sv-SE"
+  },
+  "samples": {
+    "teacher": "Hello. I’ll be explaining things and asking the questions.",
+    "native": "Hej! Det är jag som ger dig svaren.",
+    "student": "Hej! Jag är en annan elev."
+  },
+  "tts": {
+    "native": "sv-SE-Chirp3-HD-Algenib",
+    "student": "sv-SE-Chirp3-HD-Aoede"
+  },
+  "system": {
+    "warmup": {
+      "id": "sys.warmup",
+      "text": "Before we carry on, let's warm up with a few you missed last time.",
+      "lang": "en",
+      "role": "teacher"
+    },
+    "again": {
+      "id": "sys.again",
+      "text": "Let's try this one again.",
+      "lang": "en",
+      "role": "teacher"
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "subtitle": "First steps",
+      "lessons": [
+        {
+          "id": "u1l1",
+          "title": "Words you already know",
+          "summary": "Swedish hiding inside English. Say “it is”, “it isn’t”, “for me”, “very” and “good”, ask questions, and build your first long sentences.",
+          "minutes": 20,
+          "file": "u1l1.json"
+        },
+        {
+          "id": "u1l2",
+          "title": "I think it’s good",
+          "summary": "Swedish’s second word for “a”, and why that little t appears. Say “I am” and “you are”, give your opinion, and ask “what do you think?”",
+          "minutes": 20,
+          "file": "u1l2.json"
+        },
+        { "id": "u1l3", "title": "Lesson 3", "minutes": 20 },
+        { "id": "u1l4", "title": "Lesson 4", "minutes": 20 },
+        { "id": "u1l5", "title": "Lesson 5", "minutes": 20 }
+      ]
+    }
+  ]
+}

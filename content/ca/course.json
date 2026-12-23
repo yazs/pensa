@@ -1,0 +1,59 @@
+{
+  "id": "pensa-ca",
+  "title": "Catalan",
+  "explainLang": "en",
+  "targetLang": "ca",
+  "locales": {
+    "en": "en-US",
+    "ca": "ca-ES"
+  },
+  "samples": {
+    "teacher": "Hello. I’ll be explaining things and asking the questions.",
+    "native": "Hola! Soc la veu que et dona les respostes.",
+    "student": "Hola! Jo soc un altre alumne."
+  },
+  "tts": {
+    "engine": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "native": "Achird",
+    "student": "Aoede",
+    "notes": [
+      "Accent: a native speaker from Barcelona, Central Catalan (not Spanish). Unstressed \"o\" is said \"u\"; unstressed \"a\" and \"e\" are a neutral schwa.",
+      "Pacing: calm and clear, like a teacher."
+    ]
+  },
+  "system": {
+    "warmup": {
+      "id": "sys.warmup",
+      "text": "Before we carry on, let's warm up with a few you missed last time.",
+      "lang": "en",
+      "role": "teacher"
+    },
+    "again": {
+      "id": "sys.again",
+      "text": "Let's try this one again.",
+      "lang": "en",
+      "role": "teacher"
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "subtitle": "First steps",
+      "lessons": [
+        { "id": "u1l1", "title": "Lesson 1", "minutes": 20 },
+        {
+          "id": "u1l2",
+          "title": "Want, can, must",
+          "summary": "Say what you want to do, what you can do and what you have to do, ask yes-or-no questions, ask politely with “I’d like”, and steer clear of the Spanish trap “tinc que”.",
+          "minutes": 25,
+          "file": "u1l2.json"
+        },
+        { "id": "u1l3", "title": "Lesson 3", "minutes": 20 },
+        { "id": "u1l4", "title": "Lesson 4", "minutes": 20 },
+        { "id": "u1l5", "title": "Lesson 5", "minutes": 20 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1833 @@
+{
+  "id": "u1l2",
+  "title": "I think it’s good",
+  "steps": [
+    {
+      "id": "u1l2.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e01.1",
+          "text": "Welcome back. Before we add anything new, let's warm up with what you learned last time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e01.2",
+          "text": "Same as before: work it out, say it out loud, then listen to the answer.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p01.q",
+        "text": "How would you say “it's not practical for me”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p01.a",
+        "text": "Det är inte praktiskt för mig.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p02.q",
+        "text": "Here's a word you haven't heard in Swedish yet. How do you think you'd say “the revolution”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p02.a",
+        "text": "Revolutionen.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p02.n1",
+          "text": "See? Every word with that ending behaves the same way.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p03.q",
+        "text": "“Is it a good tradition?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p03.a",
+        "text": "Är det en bra tradition?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v01",
+      "type": "review",
+      "ref": "u1l1.p53"
+    },
+    {
+      "id": "u1l2.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p04.q",
+        "text": "“It's very interesting, but it's not realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p04.a",
+        "text": "Det är mycket intressant, men det är inte realistiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p05.q",
+        "text": "“That's a dramatic situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p05.a",
+        "text": "Det är en dramatisk situation.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v02",
+      "type": "review",
+      "ref": "u1l1.p40"
+    },
+    {
+      "id": "u1l2.e02",
+      "type": "explain",
+      "introduces": [
+        "ett",
+        "problem",
+        "system"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e02.1",
+          "text": "Good. Now something new. Swedish has two words for “a”. You know the first one:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.2",
+          "text": "en",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.3",
+          "text": "It goes with situation and every word with that ending. But some words take another one:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.4",
+          "text": "ett",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.5",
+          "text": "“A problem”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.6",
+          "text": "ett problem",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.7",
+          "text": "And “a system”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.8",
+          "text": "ett system",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.9",
+          "text": "Let's call them situation words and problem words.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r01.1",
+          "text": "Say it after the Swedish voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r01.t",
+        "text": "ett problem",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e03",
+      "type": "explain",
+      "introduces": [
+        "dokument",
+        "argument"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e03.1",
+          "text": "There's one handy group. Words that end like document and argument are almost always problem words. “A document”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.2",
+          "text": "ett dokument",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e03.3",
+          "text": "For the rest there's no rule. I'll always tell you which group a new word is in.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p06.q",
+        "text": "How would you say “a system”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p06.a",
+        "text": "Ett system.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p07.q",
+        "text": "“An argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p07.a",
+        "text": "Ett argument.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p08.q",
+        "text": "“A tradition.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p08.a",
+        "text": "En tradition.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p08.s",
+          "text": "Ett tradition.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p08.f1",
+            "text": "Careful. Tradition is a situation word, so it takes the first word for “a”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p09.q",
+        "text": "Project is a problem word too. How would you say “a project”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p09.a",
+        "text": "Ett projekt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p10.q",
+        "text": "And so is result. “A result”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p10.a",
+        "text": "Ett resultat.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e04",
+      "type": "explain",
+      "introduces": [
+        "problemet",
+        "systemet"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e04.1",
+          "text": "For “the”, you already know the trick: the little word moves to the end. Problem words do it too. “The problem”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.2",
+          "text": "problemet",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e04.3",
+          "text": "“The system”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.4",
+          "text": "systemet",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e04.5",
+          "text": "Hear it? The word for “a” has moved to the back again, just a little shorter.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p11.q",
+        "text": "How would you say “the document”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p11.a",
+        "text": "Dokumentet.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p12.q",
+        "text": "“The result.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p12.a",
+        "text": "Resultatet.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p13.q",
+        "text": "“The project.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p13.a",
+        "text": "Projektet.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p13.s",
+          "text": "Projekten.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p13.f1",
+            "text": "Nearly. Project is a problem word, so it ends the same way as problem.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p14.q",
+        "text": "“That's the problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p14.a",
+        "text": "Det är problemet.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p15.q",
+        "text": "“Is it a problem for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p15.a",
+        "text": "Är det ett problem för dig?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v03",
+      "type": "review",
+      "ref": "u1l2.p03"
+    },
+    {
+      "id": "u1l2.e05",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e05.1",
+          "text": "Now that little t from last time is going to make sense. Remember “it's practical”?",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.2",
+          "text": "det är praktiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.3",
+          "text": "That t belongs to problem words. Whenever you describe one, the describing word gets a t. “A practical system”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.4",
+          "text": "ett praktiskt system",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.5",
+          "text": "Situation words never get it. “A practical position”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.6",
+          "text": "en praktisk position",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.7",
+          "text": "And the word for “it” counts as a problem word, which is why the t appears after “it is”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.8",
+          "text": "Problem word, t. Situation word, no t. That's the secret.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p16.q",
+        "text": "How would you say “a typical problem”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p16.a",
+        "text": "Ett typiskt problem.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p17.q",
+        "text": "“A logical argument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p17.a",
+        "text": "Ett logiskt argument.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p18.q",
+        "text": "“A logical position.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p18.a",
+        "text": "En logisk position.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p19.q",
+        "text": "“A fantastic result.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p19.a",
+        "text": "Ett fantastiskt resultat.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p19.s",
+          "text": "Ett fantastisk resultat.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p19.f1",
+            "text": "Almost. Result is a problem word, so add the t.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p20.q",
+        "text": "“An interesting project.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p20.a",
+        "text": "Ett intressant projekt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p20.n1",
+          "text": "Interesting already ends in a t in Swedish, so there's nothing to add.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p21.q",
+        "text": "“A good result.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p21.a",
+        "text": "Ett bra resultat.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p21.n1",
+          "text": "And good never changes, remember?",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p22.q",
+        "text": "“It's not a typical problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p22.a",
+        "text": "Det är inte ett typiskt problem.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v04",
+      "type": "review",
+      "ref": "u1l2.p05"
+    },
+    {
+      "id": "u1l2.v05",
+      "type": "review",
+      "ref": "u1l2.p14"
+    },
+    {
+      "id": "u1l2.e06",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e06.1",
+          "text": "You can also start a sentence with one of these words instead of “it”. “The system is practical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e06.2",
+          "text": "systemet är praktiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e06.3",
+          "text": "And “the situation is typical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e06.4",
+          "text": "situationen är typisk",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e06.5",
+          "text": "Same rule. System is a problem word, so it gets the t. Situation isn't, so it doesn't.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p23.q",
+        "text": "How would you say “the problem is typical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p23.a",
+        "text": "Problemet är typiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p24.q",
+        "text": "“The position is logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p24.a",
+        "text": "Positionen är logisk.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p24.s",
+          "text": "Positionen är logiskt.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p24.f1",
+            "text": "Careful. Position is a situation word, so no t.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p25.q",
+        "text": "“The result is fantastic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p25.a",
+        "text": "Resultatet är fantastiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p26.q",
+        "text": "“The argument isn't logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p26.a",
+        "text": "Argumentet är inte logiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p27.q",
+        "text": "“Is the system practical?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p27.a",
+        "text": "Är systemet praktiskt?",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p27.h",
+        "text": "Swap, just like before. Start with the verb.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.v06",
+      "type": "review",
+      "ref": "u1l2.p16"
+    },
+    {
+      "id": "u1l2.e07",
+      "type": "explain",
+      "introduces": [
+        "jag",
+        "jag är"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e07.1",
+          "text": "Now let's talk about people, starting with you. “I” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.2",
+          "text": "jag",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e07.3",
+          "text": "In everyday speech the g often disappears. “I am” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.4",
+          "text": "jag är",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e07.5",
+          "text": "And here's good news. When you describe a person, there's never a t. “I'm realistic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.6",
+          "text": "jag är realistisk",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p28.q",
+        "text": "How would you say “I'm optimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p28.a",
+        "text": "Jag är optimistisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p29.q",
+        "text": "“I'm not pessimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p29.a",
+        "text": "Jag är inte pessimistisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p30.q",
+        "text": "“I'm very romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p30.a",
+        "text": "Jag är mycket romantisk.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p30.s",
+          "text": "Jag är mycket romantiskt.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p30.f1",
+            "text": "Close. You're describing a person, so leave off the t.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.e08",
+      "type": "explain",
+      "introduces": [
+        "du",
+        "du är"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e08.1",
+          "text": "Now “you are”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.2",
+          "text": "du är",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e08.3",
+          "text": "The first word there is you. But wait, didn't we have a different word for you, in “for you”? We did:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.4",
+          "text": "för dig",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e08.5",
+          "text": "It's like I and me in English: the first does something, the second comes after a word like “for”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.6",
+          "text": "And Swedes say this you to almost everyone, even their boss.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p31.q",
+        "text": "How would you say “you're romantic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p31.a",
+        "text": "Du är romantisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p32.q",
+        "text": "“You're fantastic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p32.a",
+        "text": "Du är fantastisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p33.q",
+        "text": "“Are you optimistic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p33.a",
+        "text": "Är du optimistisk?",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p33.s",
+          "text": "Du är optimistisk?",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p33.f1",
+            "text": "Remember to swap. In a question, the verb comes first.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p34.q",
+        "text": "“I'm not romantic, but I'm very practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p34.a",
+        "text": "Jag är inte romantisk, men jag är mycket praktisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p35.q",
+        "text": "“It's good for you, but is it good for me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p35.a",
+        "text": "Det är bra för dig, men är det bra för mig?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v07",
+      "type": "review",
+      "ref": "u1l2.p25"
+    },
+    {
+      "id": "u1l2.v08",
+      "type": "review",
+      "ref": "u1l2.p28"
+    },
+    {
+      "id": "u1l2.e09",
+      "type": "explain",
+      "introduces": [
+        "ja",
+        "nej"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e09.1",
+          "text": "Two tiny words to answer with. Listen to “yes, it's good”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.2",
+          "text": "Ja, det är bra.",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e09.3",
+          "text": "The first word is yes. It's very close to the word for I, so let the rest of the sentence tell you which one it is. And “no” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.4",
+          "text": "Nej.",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p36.q",
+        "text": "How would you say “yes, I'm optimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p36.a",
+        "text": "Ja, jag är optimistisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p37.q",
+        "text": "“No, it's not a problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p37.a",
+        "text": "Nej, det är inte ett problem.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e10",
+      "type": "explain",
+      "introduces": [
+        "och",
+        "också"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e10.1",
+          "text": "Now two words to join your ideas together. “And” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.2",
+          "text": "och",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.3",
+          "text": "“Also” or “too” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.4",
+          "text": "också",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.5",
+          "text": "It goes in the same spot as the word for “not”, right after the verb. “It's also practical”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.6",
+          "text": "det är också praktiskt",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.7",
+          "text": "And “me too” is simply:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.8",
+          "text": "jag också",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p38.q",
+        "text": "How would you say “it's logical and practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p38.a",
+        "text": "Det är logiskt och praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p39.q",
+        "text": "“It's also interesting.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p39.a",
+        "text": "Det är också intressant.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "accept": [
+        "Det är intressant också."
+      ]
+    },
+    {
+      "id": "u1l2.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p40.q",
+        "text": "“I'm also realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p40.a",
+        "text": "Jag är också realistisk.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p41.q",
+        "text": "“I'm optimistic. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p41.a",
+        "text": "Jag är optimistisk. Och du?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p42.q",
+        "text": "“Me too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p42.a",
+        "text": "Jag också.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p43.q",
+        "text": "“You're romantic, and I'm also romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p43.a",
+        "text": "Du är romantisk, och jag är också romantisk.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p43.s",
+          "text": "Du är romantisk, och jag är också romantisk.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p43.f1",
+            "text": "Lovely.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v09",
+      "type": "review",
+      "ref": "u1l2.p27"
+    },
+    {
+      "id": "u1l2.e11",
+      "type": "explain",
+      "introduces": [
+        "tycker",
+        "att",
+        "jag tycker att"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e11.1",
+          "text": "Now a phrase you'll use all the time. To give your opinion, to say “I think that”, Swedes say:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e11.2",
+          "text": "jag tycker att",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e11.3",
+          "text": "So “I think it's good” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e11.4",
+          "text": "jag tycker att det är bra",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e11.5",
+          "text": "The y in the middle is a sound English doesn't have. Say “ee”, then round your lips as if you were about to whistle.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e11.6",
+          "text": "It's for opinions. For a fact you're unsure of, Swedish uses another word, which we'll meet later.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r02.1",
+          "text": "Say it after the Swedish voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r02.t",
+        "text": "jag tycker att",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p44.q",
+        "text": "How would you say “I think it's very practical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p44.a",
+        "text": "Jag tycker att det är mycket praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p45.q",
+        "text": "“I think the system is logical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p45.a",
+        "text": "Jag tycker att systemet är logiskt.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p46.q",
+        "text": "“I also think it's good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p46.a",
+        "text": "Jag tycker också att det är bra.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p46.h",
+        "text": "The word for “also” goes right after the verb, think.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.e12",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e12.1",
+          "text": "To ask someone what they think, swap the first two words, just as you've been doing. “Do you think it's good?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e12.2",
+          "text": "Tycker du att det är bra?",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e12.3",
+          "text": "Notice there's no word for “do”. Swedish doesn't need one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p47.q",
+        "text": "How would you say “do you think it's interesting?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p47.a",
+        "text": "Tycker du att det är intressant?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p48.q",
+        "text": "“Do you think the result is good?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p48.a",
+        "text": "Tycker du att resultatet är bra?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v10",
+      "type": "review",
+      "ref": "u1l2.p35"
+    },
+    {
+      "id": "u1l2.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e13.1",
+          "text": "And to say you don't think so, the word for “not” goes right after the verb, as always. “I don't think it's good”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e13.2",
+          "text": "Jag tycker inte att det är bra.",
+          "lang": "sv",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p49.q",
+        "text": "How would you say “I don't think it's logical”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p49.a",
+        "text": "Jag tycker inte att det är logiskt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "accept": [
+        "Jag tycker att det inte är logiskt."
+      ],
+      "student": {
+        "line": {
+          "id": "u1l2.p49.s",
+          "text": "Jag inte tycker att det är logiskt.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p49.f1",
+            "text": "Not quite. The word for “not” comes after the verb, so after the word for think.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p50.q",
+        "text": "“I don't think it's a problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p50.a",
+        "text": "Jag tycker inte att det är ett problem.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p51.q",
+        "text": "“I think it's very interesting, but I don't think it's practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p51.a",
+        "text": "Jag tycker att det är mycket intressant, men jag tycker inte att det är praktiskt.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p51.h",
+        "text": "Take it in two halves. First: “I think it's very interesting”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.v11",
+      "type": "review",
+      "ref": "u1l2.p39"
+    },
+    {
+      "id": "u1l2.v12",
+      "type": "review",
+      "ref": "u1l2.p44"
+    },
+    {
+      "id": "u1l2.e14",
+      "type": "explain",
+      "introduces": [
+        "vad"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e14.1",
+          "text": "Last new word for today. “What” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e14.2",
+          "text": "vad",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e14.3",
+          "text": "So “what do you think?” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e14.4",
+          "text": "Vad tycker du?",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e14.5",
+          "text": "After the question word comes the verb, then you. The same swap again.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p52.q",
+        "text": "How would you say “what do you think?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p52.a",
+        "text": "Vad tycker du?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p53.q",
+        "text": "“It's a good system. What do you think?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p53.a",
+        "text": "Det är ett bra system. Vad tycker du?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p54.q",
+        "text": "“I think it's fantastic. What do you think?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p54.a",
+        "text": "Jag tycker att det är fantastiskt. Vad tycker du?",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v13",
+      "type": "review",
+      "ref": "u1l2.p47"
+    },
+    {
+      "id": "u1l2.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e15.1",
+          "text": "Look how far you've come. You can say what things are like, what you're like and what you think, and ask what others think.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e15.2",
+          "text": "Let's finish with a few long ones, one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p55.q",
+        "text": "“The project is interesting, and I think the result is very good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p55.a",
+        "text": "Projektet är intressant, och jag tycker att resultatet är mycket bra.",
+        "lang": "sv",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p55.s",
+          "text": "Projektet är intressant, och jag tycker att resultatet är mycket bra.",
+          "lang": "sv",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p55.f1",
+            "text": "Beautifully done.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p56.q",
+        "text": "“Is it a problem for you? I don't think it's a problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p56.a",
+        "text": "Är det ett problem för dig? Jag tycker inte att det är ett problem.",
+        "lang": "sv",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v14",
+      "type": "review",
+      "ref": "u1l2.p49"
+    },
+    {
+      "id": "u1l2.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p57.q",
+        "text": "“I'm optimistic, and I think it's a fantastic project. What do you think?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p57.a",
+        "text": "Jag är optimistisk, och jag tycker att det är ett fantastiskt projekt. Vad tycker du?",
+        "lang": "sv",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p57.h",
+        "text": "Three pieces. First: “I'm optimistic”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e16.1",
+          "text": "That's the end of lesson two. Here's how a Swede says goodbye:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e16.2",
+          "text": "Hej då!",
+          "lang": "sv",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e16.3",
+          "text": "Anything you missed will come back next time, so there's nothing to worry about. See you in lesson three.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

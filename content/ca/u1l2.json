@@ -1,0 +1,2154 @@
+{
+  "id": "u1l2",
+  "title": "Want, can, must",
+  "steps": [
+    {
+      "id": "u1l2.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e01.1",
+          "text": "Welcome back. Today you'll learn to say what you want to do, what you can do, and what you have to do.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e01.2",
+          "text": "But first, a quick warm-up with words you already know. Work each one out, say it out loud, then listen to the answer.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p01.q",
+        "text": "How would you say “it's very important”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p01.a",
+        "text": "És molt important.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p02.q",
+        "text": "“It's not possible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p02.a",
+        "text": "No és possible.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p03.q",
+        "text": "“The situation is interesting.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p03.a",
+        "text": "La situació és interessant.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p04.q",
+        "text": "“Normally, it's not necessary.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p04.a",
+        "text": "Normalment no és necessari.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "No és necessari, normalment."
+      ]
+    },
+    {
+      "id": "u1l2.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p05.q",
+        "text": "“The information is very important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p05.a",
+        "text": "La informació és molt important.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e02",
+      "type": "explain",
+      "introduces": [
+        "vull"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e02.1",
+          "text": "Good. Now something new. “I want” is one short word:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.2",
+          "text": "vull",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e02.3",
+          "text": "It's a cousin of Italian “voglio” and Spanish “quiero”. As in Spanish, the v sounds like a b. And the double l at the end is the same sound as the g-l in “voglio”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e02.4",
+          "text": "And as in Spanish and Italian, you don't need a word for “I”. The verb already tells you who.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r01.1",
+          "text": "Say it after the Catalan voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r01.t",
+        "text": "vull",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e03",
+      "type": "explain",
+      "introduces": [
+        "parlar",
+        "-ar"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e03.1",
+          "text": "To say what you want to do, put a verb straight after it, the way Italian and Spanish do.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.2",
+          "text": "Here's “to speak”. Think of Italian “parlare”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.3",
+          "text": "parlar",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e03.4",
+          "text": "Did you hear the end? The r is written, but in Barcelona it's silent, so the word finishes on the a.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.5",
+          "text": "So “I want to speak” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e03.6",
+          "text": "vull parlar",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r02.1",
+          "text": "Say it after the Catalan voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r02.t",
+        "text": "parlar",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e04",
+      "type": "explain",
+      "introduces": [
+        "català"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e04.1",
+          "text": "And Catalan, the language, is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e04.2",
+          "text": "català",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e04.3",
+          "text": "The stress falls on the last part, where the accent mark is.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p06.q",
+        "text": "So how would you say “I want to speak Catalan”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p06.a",
+        "text": "Vull parlar català.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p07.q",
+        "text": "Lots of verbs end in a-r like that, and many of them you can guess from English. How do you think you'd say “to visit”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p07.a",
+        "text": "Visitar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p07.n1",
+          "text": "That's it. And the r at the end stays silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p08.q",
+        "text": "“I want to visit Barcelona.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p08.a",
+        "text": "Vull visitar Barcelona.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p09.q",
+        "text": "“To confirm”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p09.a",
+        "text": "Confirmar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e05",
+      "type": "explain",
+      "introduces": [
+        "la reserva"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e05.1",
+          "text": "Here's a useful word for travelling. “The booking”, or “the reservation”, is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e05.2",
+          "text": "la reserva",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e05.3",
+          "text": "Spelled just like in Spanish.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p10.q",
+        "text": "How would you say “I want to confirm the booking”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p10.a",
+        "text": "Vull confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p11.q",
+        "text": "“To reserve”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p11.a",
+        "text": "Reservar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p11.n1",
+          "text": "It's also the everyday verb for booking a table or a room.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.v01",
+      "type": "review",
+      "ref": "u1l2.p02"
+    },
+    {
+      "id": "u1l2.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p12.q",
+        "text": "“To explain”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p12.a",
+        "text": "Explicar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p13.q",
+        "text": "“I want to explain the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p13.a",
+        "text": "Vull explicar la situació.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p14.q",
+        "text": "“To prepare”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p14.a",
+        "text": "Preparar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p15.q",
+        "text": "“To practice”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p15.a",
+        "text": "Practicar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p16.q",
+        "text": "Now one you can get from Spanish or Italian. How do you think you'd say “to buy”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p16.a",
+        "text": "Comprar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l2.p16.n1",
+          "text": "Same as in Spanish, with that silent r at the end.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.e06",
+      "type": "explain",
+      "introduces": [
+        "no vull"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e06.1",
+          "text": "To say “I don't want”, put the word for “not” in front, exactly as you did with “it's not possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e06.2",
+          "text": "no vull",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p17.q",
+        "text": "How would you say “I don't want to confirm”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p17.a",
+        "text": "No vull confirmar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p18.q",
+        "text": "“I don't want to explain the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p18.a",
+        "text": "No vull explicar la situació.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v02",
+      "type": "review",
+      "ref": "u1l2.p08"
+    },
+    {
+      "id": "u1l2.e07",
+      "type": "explain",
+      "introduces": [
+        "vols"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e07.1",
+          "text": "Now let's talk to someone else. “You want”, to a friend, is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.2",
+          "text": "vols",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e07.3",
+          "text": "Like Spanish “quieres”, it ends in an s, and that s tells you it's “you”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.4",
+          "text": "To turn it into a question, you don't change a thing. Just let your voice rise at the end, the way you would in Spanish or Italian. “Do you want to speak Catalan?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e07.5",
+          "text": "Vols parlar català?",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p19.q",
+        "text": "How would you ask “do you want to visit Barcelona?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p19.a",
+        "text": "Vols visitar Barcelona?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p20.q",
+        "text": "“Do you want to prepare the information?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p20.a",
+        "text": "Vols preparar la informació?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p21.q",
+        "text": "And now not a question: “you want to confirm the booking.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p21.a",
+        "text": "Vols confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e08",
+      "type": "explain",
+      "introduces": [
+        "vol"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e08.1",
+          "text": "For “he wants” or “she wants”, just drop the s:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.2",
+          "text": "vol",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e08.3",
+          "text": "And here's a bonus. When you speak politely, the way you'd use “usted” in Spanish or “Lei” in Italian, you use this same form. So it also means “you want”, the polite way.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e08.4",
+          "text": "From now on, when I say “you”, I mean a friend. When I want the polite form, I'll say so.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p22.q",
+        "text": "How would you say “she wants to visit Barcelona”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p22.a",
+        "text": "Vol visitar Barcelona.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p23.q",
+        "text": "“He doesn't want to explain the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p23.a",
+        "text": "No vol explicar la situació.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p24.q",
+        "text": "Ask someone politely: “do you want to book?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p24.a",
+        "text": "Vol reservar?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p25.q",
+        "text": "And ask a friend: “do you want to practice?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p25.a",
+        "text": "Vols practicar?",
+        "lang": "ca",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p25.s",
+          "text": "Vol practicar?",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p25.f1",
+            "text": "Close, but that's the polite form. To a friend, add the s.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v03",
+      "type": "review",
+      "ref": "u1l2.p10"
+    },
+    {
+      "id": "u1l2.v04",
+      "type": "review",
+      "ref": "u1l2.p04"
+    },
+    {
+      "id": "u1l2.e09",
+      "type": "explain",
+      "introduces": [
+        "puc"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e09.1",
+          "text": "Next: “I can”. Italian says “posso”, Spanish says “puedo”. Catalan keeps it short:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.2",
+          "text": "puc",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e09.3",
+          "text": "It works just like “I want”: put a verb straight after it. “I can speak Catalan”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e09.4",
+          "text": "puc parlar català",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r03.1",
+          "text": "Say it after the Catalan voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r03.t",
+        "text": "puc",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p26.q",
+        "text": "How would you say “I can confirm”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p26.a",
+        "text": "Puc confirmar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p27.q",
+        "text": "“I can't confirm the booking.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p27.a",
+        "text": "No puc confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p28.q",
+        "text": "“I can explain the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p28.a",
+        "text": "Puc explicar la situació.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e10",
+      "type": "explain",
+      "introduces": [
+        "pots",
+        "pot"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e10.1",
+          "text": "“You can” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.2",
+          "text": "pots",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e10.3",
+          "text": "And for “he can”, “she can” and the polite “you can”, drop the s, just like before:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e10.4",
+          "text": "pot",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p29.q",
+        "text": "How would you ask “can you explain the situation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p29.a",
+        "text": "Pots explicar la situació?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p30.q",
+        "text": "“Can you confirm the booking?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p30.a",
+        "text": "Pots confirmar la reserva?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p31.q",
+        "text": "Ask politely: “can you confirm the information?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p31.a",
+        "text": "Pot confirmar la informació?",
+        "lang": "ca",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p31.s",
+          "text": "Pots confirmar la informació?",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p31.f1",
+            "text": "That's how you'd ask a friend. For the polite form, no s.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p32.q",
+        "text": "“Can I speak Catalan?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p32.a",
+        "text": "Puc parlar català?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v05",
+      "type": "review",
+      "ref": "u1l2.p19"
+    },
+    {
+      "id": "u1l2.e11",
+      "type": "explain",
+      "introduces": [
+        "aquí"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e11.1",
+          "text": "A small word now: “here”. It's spelled just like in Spanish:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e11.2",
+          "text": "aquí",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p33.q",
+        "text": "How would you say “can I practice here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p33.a",
+        "text": "Puc practicar aquí?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p34.q",
+        "text": "“Can I buy here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p34.a",
+        "text": "Puc comprar aquí?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e12",
+      "type": "explain",
+      "introduces": [
+        "menjar"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e12.1",
+          "text": "Here's a verb that looks nothing like English, but you know it from Italian. “To eat”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e12.2",
+          "text": "menjar",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e12.3",
+          "text": "Think of “mangiare”. And yes, the r is silent again.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p35.q",
+        "text": "How would you say “can I eat here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p35.a",
+        "text": "Puc menjar aquí?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p36.q",
+        "text": "“Do you want to eat?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p36.a",
+        "text": "Vols menjar?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e13",
+      "type": "explain",
+      "introduces": [
+        "ara"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e13.1",
+          "text": "And “now” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e13.2",
+          "text": "ara",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e13.3",
+          "text": "Close to Italian “ora” and Spanish “ahora”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p37.q",
+        "text": "How would you say “I want to eat now”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p37.a",
+        "text": "Vull menjar ara.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Ara vull menjar."
+      ]
+    },
+    {
+      "id": "u1l2.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p38.q",
+        "text": "“Can you explain the situation now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p38.a",
+        "text": "Pots explicar la situació ara?",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Ara pots explicar la situació?"
+      ]
+    },
+    {
+      "id": "u1l2.v06",
+      "type": "review",
+      "ref": "u1l2.p27"
+    },
+    {
+      "id": "u1l2.v07",
+      "type": "review",
+      "ref": "u1l2.p05"
+    },
+    {
+      "id": "u1l2.e14",
+      "type": "explain",
+      "introduces": [
+        "treballar"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e14.1",
+          "text": "Before the next big piece, one more verb. “To work”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e14.2",
+          "text": "treballar",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e14.3",
+          "text": "It's close to Spanish “trabajar”. And the double l is that same g-l sound from “voglio”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p39.q",
+        "text": "How would you say “I want to work”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p39.a",
+        "text": "Vull treballar.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e15",
+      "type": "explain",
+      "introduces": [
+        "avui"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e15.1",
+          "text": "And “today” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e15.2",
+          "text": "avui",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p40.q",
+        "text": "How would you say “today I can't work”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p40.a",
+        "text": "Avui no puc treballar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "No puc treballar avui."
+      ]
+    },
+    {
+      "id": "u1l2.e16",
+      "type": "explain",
+      "introduces": [
+        "he de"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e16.1",
+          "text": "Now, how to say “I have to”, or “I must”. Listen closely, because this is where Spanish can trip you up.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e16.2",
+          "text": "“I have to work” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e16.3",
+          "text": "he de treballar",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e16.4",
+          "text": "Two little words, then the verb. The h is silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r04.1",
+          "text": "Say it after the Catalan voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r04.t",
+        "text": "he de treballar",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p41.q",
+        "text": "How would you say “I have to visit Barcelona”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p41.a",
+        "text": "He de visitar Barcelona.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Haig de visitar Barcelona."
+      ]
+    },
+    {
+      "id": "u1l2.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p42.q",
+        "text": "“I have to confirm the booking.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p42.a",
+        "text": "He de confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Haig de confirmar la reserva."
+      ],
+      "student": {
+        "line": {
+          "id": "u1l2.p42.s",
+          "text": "Tinc que confirmar la reserva.",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p42.f1",
+            "text": "Careful! That's Spanish “tengo que” in Catalan clothes. You'll hear it in the street, but it isn't correct Catalan. “I have to” is always:",
+            "lang": "en",
+            "role": "teacher"
+          },
+          {
+            "id": "u1l2.p42.f2",
+            "text": "he de",
+            "lang": "ca",
+            "role": "native"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p43.q",
+        "text": "“Today I have to work.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p43.a",
+        "text": "Avui he de treballar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "He de treballar avui.",
+        "Avui haig de treballar.",
+        "Haig de treballar avui."
+      ]
+    },
+    {
+      "id": "u1l2.e17",
+      "type": "explain",
+      "introduces": [
+        "has de",
+        "ha de"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e17.1",
+          "text": "For “you have to”, add an s:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e17.2",
+          "text": "has de",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e17.3",
+          "text": "And for “he has to”, “she has to” and the polite “you have to”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e17.4",
+          "text": "ha de",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p44.q",
+        "text": "How would you say “you have to confirm the booking”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p44.a",
+        "text": "Has de confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p45.q",
+        "text": "“She has to work today.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p45.a",
+        "text": "Ha de treballar avui.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Avui ha de treballar."
+      ]
+    },
+    {
+      "id": "u1l2.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p46.q",
+        "text": "“Do you have to work today?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p46.a",
+        "text": "Has de treballar avui?",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Avui has de treballar?"
+      ]
+    },
+    {
+      "id": "u1l2.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p47.q",
+        "text": "“I have to prepare the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p47.a",
+        "text": "He de preparar la informació.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Haig de preparar la informació."
+      ],
+      "student": {
+        "line": {
+          "id": "u1l2.p47.s",
+          "text": "Tinc que preparar la informació.",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p47.f1",
+            "text": "That Spanish habit again. It's very common, so don't worry. Just swap it for the two little words you've learned.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v08",
+      "type": "review",
+      "ref": "u1l2.p24"
+    },
+    {
+      "id": "u1l2.e18",
+      "type": "explain",
+      "introduces": [
+        "marxar"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e18.1",
+          "text": "Here's a verb you'll hear every day. “To leave”, as in to head off:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e18.2",
+          "text": "marxar",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e18.3",
+          "text": "Spanish has a cousin, “marcharse”. And the x sounds like the English s-h.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p48.q",
+        "text": "How would you say “I have to leave”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p48.a",
+        "text": "He de marxar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Haig de marxar."
+      ]
+    },
+    {
+      "id": "u1l2.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p49.q",
+        "text": "“Do you have to leave now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p49.a",
+        "text": "Has de marxar ara?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p50.q",
+        "text": "Ask politely: “do you have to leave now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p50.a",
+        "text": "Ha de marxar ara?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.e19",
+      "type": "explain",
+      "introduces": [
+        "demà"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e19.1",
+          "text": "And “tomorrow” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e19.2",
+          "text": "demà",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e19.3",
+          "text": "Think of Italian “domani”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p51.q",
+        "text": "How would you say “tomorrow I have to work”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p51.a",
+        "text": "Demà he de treballar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "He de treballar demà.",
+        "Demà haig de treballar.",
+        "Haig de treballar demà."
+      ],
+      "student": {
+        "line": {
+          "id": "u1l2.p51.s",
+          "text": "Demà he de treballar.",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l2.p51.f1",
+            "text": "Exactly. Not a trace of Spanish.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p52.q",
+        "text": "“Do you want to visit Barcelona tomorrow?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p52.a",
+        "text": "Vols visitar Barcelona demà?",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Demà vols visitar Barcelona?"
+      ]
+    },
+    {
+      "id": "u1l2.v09",
+      "type": "review",
+      "ref": "u1l2.p42"
+    },
+    {
+      "id": "u1l2.v10",
+      "type": "review",
+      "ref": "u1l2.p01"
+    },
+    {
+      "id": "u1l2.e20",
+      "type": "explain",
+      "introduces": [
+        "voldria"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e20.1",
+          "text": "Now a polite way to ask for things: “I'd like”. Italian says “vorrei”, Spanish says “quisiera”. Catalan says:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e20.2",
+          "text": "voldria",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e20.3",
+          "text": "The first o sounds more like a u. Don't worry about how it's built. Just keep it as one handy piece, and put a verb after it, like before. “I'd like to book”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e20.4",
+          "text": "voldria reservar",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l2.r05.1",
+          "text": "Say it after the Catalan voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l2.r05.t",
+        "text": "voldria",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p53.q",
+        "text": "How would you say “I'd like to confirm the booking”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p53.a",
+        "text": "Voldria confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p54.q",
+        "text": "“I'd like to eat here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p54.a",
+        "text": "Voldria menjar aquí.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p55.q",
+        "text": "“I'd like to speak Catalan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p55.a",
+        "text": "Voldria parlar català.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p56.q",
+        "text": "“I'd like to visit Barcelona.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p56.a",
+        "text": "Voldria visitar Barcelona.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l2.p56.s",
+          "text": "Vull visitar Barcelona.",
+          "lang": "ca",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l2.p56.f1",
+            "text": "That's “I want”. Fine with friends, but here we wanted the polite one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l2.v11",
+      "type": "review",
+      "ref": "u1l2.p43"
+    },
+    {
+      "id": "u1l2.e21",
+      "type": "explain",
+      "introduces": [
+        "però"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e21.1",
+          "text": "One last new word: “but”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e21.2",
+          "text": "però",
+          "lang": "ca",
+          "role": "native"
+        },
+        {
+          "id": "u1l2.e21.3",
+          "text": "It's the same word as in Italian, and here it simply means “but”. Now you can join two ideas together.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p57.q",
+        "text": "How would you say “I want to leave now, but I can't”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p57.a",
+        "text": "Vull marxar ara, però no puc.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p58",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p58.q",
+        "text": "“I'd like to eat here, but I can't.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p58.a",
+        "text": "Voldria menjar aquí, però no puc.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p59",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p59.q",
+        "text": "“I want to work, but today I can't.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p59.a",
+        "text": "Vull treballar, però avui no puc.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Vull treballar, però no puc avui."
+      ]
+    },
+    {
+      "id": "u1l2.p60",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p60.q",
+        "text": "“I can't leave now, I have to work.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p60.a",
+        "text": "No puc marxar ara, he de treballar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "No puc marxar ara, haig de treballar."
+      ]
+    },
+    {
+      "id": "u1l2.e22",
+      "type": "explain",
+      "introduces": [
+        "és + infinitive"
+      ],
+      "lines": [
+        {
+          "id": "u1l2.e22.1",
+          "text": "You can also put a verb after the words from last time, just like in Spanish and Italian. “It's important to practice”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e22.2",
+          "text": "És important practicar.",
+          "lang": "ca",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p61",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p61.q",
+        "text": "How would you say “it's necessary to confirm the booking”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p61.a",
+        "text": "És necessari confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p62",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p62.q",
+        "text": "“Is it possible to eat here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p62.a",
+        "text": "És possible menjar aquí?",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.v12",
+      "type": "review",
+      "ref": "u1l2.p35"
+    },
+    {
+      "id": "u1l2.p63",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p63.q",
+        "text": "“Normally I can work here, but today I can't.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p63.a",
+        "text": "Normalment puc treballar aquí, però avui no puc.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p64",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p64.q",
+        "text": "“I'd like to visit Barcelona, but I have to work.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p64.a",
+        "text": "Voldria visitar Barcelona, però he de treballar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Voldria visitar Barcelona, però haig de treballar."
+      ]
+    },
+    {
+      "id": "u1l2.p65",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p65.q",
+        "text": "“Today you have to confirm the booking, but tomorrow you can explain the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p65.a",
+        "text": "Avui has de confirmar la reserva, però demà pots explicar la situació.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l2.p65.h",
+        "text": "Take it in two halves. First: “today you have to confirm the booking”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l2.v13",
+      "type": "review",
+      "ref": "u1l2.p57"
+    },
+    {
+      "id": "u1l2.e23",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e23.1",
+          "text": "Look at how far you've come today. To finish, five mixed ones. Some are long, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l2.p66",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p66.q",
+        "text": "“Can you explain the situation? I'd like to confirm the booking.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p66.a",
+        "text": "Pots explicar la situació? Voldria confirmar la reserva.",
+        "lang": "ca",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l2.p67",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p67.q",
+        "text": "“It's very important to speak Catalan here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p67.a",
+        "text": "És molt important parlar català aquí.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Aquí és molt important parlar català."
+      ]
+    },
+    {
+      "id": "u1l2.p68",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p68.q",
+        "text": "“She can't work today, but she can work tomorrow.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p68.a",
+        "text": "No pot treballar avui, però pot treballar demà.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Avui no pot treballar, però demà pot treballar.",
+        "No pot treballar avui, però demà pot treballar."
+      ]
+    },
+    {
+      "id": "u1l2.p69",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p69.q",
+        "text": "“I want to eat now, but I have to book.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p69.a",
+        "text": "Vull menjar ara, però he de reservar.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Vull menjar ara, però haig de reservar."
+      ]
+    },
+    {
+      "id": "u1l2.p70",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l2.p70.q",
+        "text": "And the last one: “I have to leave now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l2.p70.a",
+        "text": "He de marxar ara.",
+        "lang": "ca",
+        "role": "native"
+      },
+      "accept": [
+        "Ara he de marxar.",
+        "Haig de marxar ara."
+      ]
+    },
+    {
+      "id": "u1l2.e24",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l2.e24.1",
+          "text": "That's the end of lesson two. Well done. You can now say what you want, what you can and what you have to do, ask questions, and ask for things politely.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l2.e24.2",
+          "text": "Anything you missed will come back next time, so there's nothing to worry about. See you in lesson three.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

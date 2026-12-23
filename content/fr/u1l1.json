@@ -1,0 +1,1827 @@
+{
+  "id": "u1l1",
+  "title": "Words you already know",
+  "steps": [
+    {
+      "id": "u1l1.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e01.1",
+          "text": "Hello, and welcome to Pensa. I'm going to teach you French one small piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.2",
+          "text": "Here's how it works. I'll explain something, then ask you to say a sentence in French. Take your time, work it out, and say it out loud. Then you'll hear the answer.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.3",
+          "text": "Please don't try to memorize anything. If you understand each piece, it will stay with you. And mistakes are completely normal. They're how you learn.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.4",
+          "text": "Now and then you'll also hear another student answer. Sometimes they get it right, sometimes not. Just like the rest of us.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e01.5",
+          "text": "Let's begin with something you already know.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.e02",
+      "type": "explain",
+      "introduces": [
+        "-tion",
+        "situation",
+        "nation"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e02.1",
+          "text": "Lots of English words end with the same sound as nation, situation and information. Most of them are also French words. Same spelling, same meaning. Only the sound changes.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.2",
+          "text": "Listen to the French word for situation.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.3",
+          "text": "situation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e02.4",
+          "text": "And nation.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e02.5",
+          "text": "nation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e02.6",
+          "text": "The ending is soft, and the very last part goes slightly through the nose. Don't worry about getting it perfect. Just get close.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r01.t",
+        "text": "situation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r02.1",
+          "text": "And this one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r02.t",
+        "text": "nation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p01.q",
+        "text": "So how do you think you'd say “solution”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p01.a",
+        "text": "Solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p02.q",
+        "text": "And “conversation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p02.a",
+        "text": "Conversation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p03.q",
+        "text": "“Information”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p03.a",
+        "text": "Information.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e03",
+      "type": "explain",
+      "introduces": [
+        "la"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e03.1",
+          "text": "Now, the word for “the”. With all of these words, like situation and solution, “the” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e03.2",
+          "text": "la",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e03.3",
+          "text": "So “the situation” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e03.4",
+          "text": "la situation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e03.5",
+          "text": "Every word with this ending uses that same word for “the”. It's a rule you can rely on.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p04.q",
+        "text": "How would you say “the situation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p04.a",
+        "text": "La situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p05.q",
+        "text": "“The solution”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p05.a",
+        "text": "La solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p06.q",
+        "text": "“The nation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p06.a",
+        "text": "La nation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p07.q",
+        "text": "“The condition”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p07.a",
+        "text": "La condition.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p08.q",
+        "text": "“The conversation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p08.a",
+        "text": "La conversation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e04",
+      "type": "explain",
+      "introduces": [
+        "l'"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e04.1",
+          "text": "One small adjustment. When the word starts with a vowel sound, “the” drops its vowel and joins onto the word. Listen to “the information”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e04.2",
+          "text": "l'information",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e04.3",
+          "text": "It's written with an apostrophe, but you just hear one smooth word. Here's “the action”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e04.4",
+          "text": "l'action",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p09.q",
+        "text": "How would you say “the action”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p09.a",
+        "text": "L'action.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p10.q",
+        "text": "“The information”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p10.a",
+        "text": "L'information.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p11.q",
+        "text": "“The option”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p11.a",
+        "text": "L'option.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p12.q",
+        "text": "“The position”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p12.a",
+        "text": "La position.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l1.p12.n1",
+          "text": "Position starts with a consonant, so nothing changes.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p13.q",
+        "text": "“The intention”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p13.a",
+        "text": "L'intention.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p13.s",
+          "text": "La intention.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p13.f1",
+            "text": "Close. Intention starts with a vowel sound, so the word for “the” loses its vowel and joins on.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.v01",
+      "type": "review",
+      "ref": "u1l1.p04"
+    },
+    {
+      "id": "u1l1.e05",
+      "type": "explain",
+      "introduces": [
+        "c'est"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e05.1",
+          "text": "Now a really useful one. To say “it is” or “that is”, French uses:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e05.2",
+          "text": "c'est",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e05.3",
+          "text": "It covers “it is”, “it's”, “that is” and “that's”, all at once. So “it's the solution” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e05.4",
+          "text": "c'est la solution",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p14.q",
+        "text": "How would you say “it's the solution”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p14.a",
+        "text": "C'est la solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p15.q",
+        "text": "“That's the situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p15.a",
+        "text": "C'est la situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p16.q",
+        "text": "“It's the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p16.a",
+        "text": "C'est l'information.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p17.q",
+        "text": "“That's the intention.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p17.a",
+        "text": "C'est l'intention.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p18.q",
+        "text": "“That's the option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p18.a",
+        "text": "C'est l'option.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v02",
+      "type": "review",
+      "ref": "u1l1.p05"
+    },
+    {
+      "id": "u1l1.e06",
+      "type": "explain",
+      "introduces": [
+        "-ible",
+        "-able",
+        "possible",
+        "acceptable"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e06.1",
+          "text": "Here's another big group you already know: words that end like possible, or like acceptable. Terrible, horrible, visible, probable. In French they're spelled the same way, and they mean the same thing.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.2",
+          "text": "Listen to possible.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.3",
+          "text": "possible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e06.4",
+          "text": "And acceptable.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e06.5",
+          "text": "acceptable",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e06.6",
+          "text": "The ending is very short, almost swallowed.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l1.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l1.r03.t",
+        "text": "possible",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p19.q",
+        "text": "How would you say “it's possible”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p19.a",
+        "text": "C'est possible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p20.q",
+        "text": "“It's impossible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p20.a",
+        "text": "C'est impossible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p21.q",
+        "text": "“That's terrible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p21.a",
+        "text": "C'est terrible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p22.q",
+        "text": "“It's acceptable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p22.a",
+        "text": "C'est acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p23.q",
+        "text": "“That's horrible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p23.a",
+        "text": "C'est horrible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l1.p23.n1",
+          "text": "The h at the start is silent in French. You'll notice that a lot.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p24.q",
+        "text": "“It's probable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p24.a",
+        "text": "C'est probable.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l1.p24.n1",
+          "text": "French uses probable where we'd often say “likely”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.v03",
+      "type": "review",
+      "ref": "u1l1.p14"
+    },
+    {
+      "id": "u1l1.v04",
+      "type": "review",
+      "ref": "u1l1.p10"
+    },
+    {
+      "id": "u1l1.e07",
+      "type": "explain",
+      "introduces": [
+        "ce n'est pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e07.1",
+          "text": "Now let's say what something is not.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.2",
+          "text": "Listen to “it isn't”, or “that's not”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.3",
+          "text": "ce n'est pas",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e07.4",
+          "text": "Two little words wrap around the verb, one just before it and one just after it. The one after is the easiest to hear:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.5",
+          "text": "pas",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e07.6",
+          "text": "So “it's not possible” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e07.7",
+          "text": "ce n'est pas possible",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p25.q",
+        "text": "How would you say “it's not possible”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p25.a",
+        "text": "Ce n'est pas possible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p25.s",
+          "text": "C'est pas possible.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p25.f1",
+            "text": "You'll hear people say exactly that in casual speech, and you'd be understood. But for now, let's use the full version, with both little words.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p26.q",
+        "text": "“It's not acceptable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p26.a",
+        "text": "Ce n'est pas acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p27.q",
+        "text": "“That's not the solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p27.a",
+        "text": "Ce n'est pas la solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p28.q",
+        "text": "“It's not impossible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p28.a",
+        "text": "Ce n'est pas impossible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p29.q",
+        "text": "“That's not the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p29.a",
+        "text": "Ce n'est pas l'information.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p30.q",
+        "text": "“It's not terrible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p30.a",
+        "text": "Ce n'est pas terrible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l1.p30.n1",
+          "text": "Fun fact: people in France use that exact phrase to mean “it's not great”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.v05",
+      "type": "review",
+      "ref": "u1l1.p21"
+    },
+    {
+      "id": "u1l1.v06",
+      "type": "review",
+      "ref": "u1l1.p17"
+    },
+    {
+      "id": "u1l1.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p31.q",
+        "text": "“It's not visible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p31.a",
+        "text": "Ce n'est pas visible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v07",
+      "type": "review",
+      "ref": "u1l1.p19"
+    },
+    {
+      "id": "u1l1.e08",
+      "type": "explain",
+      "introduces": [
+        "pour",
+        "moi",
+        "vous"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e08.1",
+          "text": "Here's a word you'll use all the time. “For” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e08.2",
+          "text": "pour",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e08.3",
+          "text": "“For me” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e08.4",
+          "text": "pour moi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e08.5",
+          "text": "And “for you” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e08.6",
+          "text": "pour vous",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e08.7",
+          "text": "They go at the end, just like in English.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p32.q",
+        "text": "How would you say “for me”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p32.a",
+        "text": "Pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p33.q",
+        "text": "“For you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p33.a",
+        "text": "Pour vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p34.q",
+        "text": "“It's possible for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p34.a",
+        "text": "C'est possible pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p35.q",
+        "text": "“It's not acceptable for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p35.a",
+        "text": "Ce n'est pas acceptable pour vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p36.q",
+        "text": "“That's the solution for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p36.a",
+        "text": "C'est la solution pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p37.q",
+        "text": "“It's not possible for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p37.a",
+        "text": "Ce n'est pas possible pour vous.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p37.s",
+          "text": "Ce n'est pas possible pour vous.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l1.p37.f1",
+            "text": "Exactly right.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.v08",
+      "type": "review",
+      "ref": "u1l1.p27"
+    },
+    {
+      "id": "u1l1.v09",
+      "type": "review",
+      "ref": "u1l1.p22"
+    },
+    {
+      "id": "u1l1.e09",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e09.1",
+          "text": "Want to ask a question? The easiest way is to say the very same sentence, and let your voice rise at the end.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.2",
+          "text": "Listen. “It's possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.3",
+          "text": "C'est possible.",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e09.4",
+          "text": "“Is it possible?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e09.5",
+          "text": "C'est possible ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e09.6",
+          "text": "Same words. Only the melody changes.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p38.q",
+        "text": "How would you say “is it possible?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p38.a",
+        "text": "C'est possible ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p39.q",
+        "text": "“Is that the solution?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p39.a",
+        "text": "C'est la solution ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p40.q",
+        "text": "“Is it acceptable for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p40.a",
+        "text": "C'est acceptable pour vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p41.q",
+        "text": "“Isn't it possible?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p41.a",
+        "text": "Ce n'est pas possible ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v10",
+      "type": "review",
+      "ref": "u1l1.p34"
+    },
+    {
+      "id": "u1l1.e10",
+      "type": "explain",
+      "introduces": [
+        "très",
+        "important"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e10.1",
+          "text": "Two more words. “Very” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.2",
+          "text": "très",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e10.3",
+          "text": "It goes right before the describing word, like in English. “Very possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.4",
+          "text": "très possible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e10.5",
+          "text": "And here's another word you already know, important:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e10.6",
+          "text": "important",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e10.7",
+          "text": "Same spelling. In French the end goes through the nose, and you don't hear the t.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p42.q",
+        "text": "How would you say “it's very important”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p42.a",
+        "text": "C'est très important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p43.q",
+        "text": "“It's very possible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p43.a",
+        "text": "C'est très possible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p44.q",
+        "text": "“That's not very acceptable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p44.a",
+        "text": "Ce n'est pas très acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p45.q",
+        "text": "“It's very important for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p45.a",
+        "text": "C'est très important pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p46.q",
+        "text": "“Is it very important for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p46.a",
+        "text": "C'est très important pour vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v11",
+      "type": "review",
+      "ref": "u1l1.p25"
+    },
+    {
+      "id": "u1l1.v12",
+      "type": "review",
+      "ref": "u1l1.p11"
+    },
+    {
+      "id": "u1l1.e11",
+      "type": "explain",
+      "introduces": [
+        "une"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e11.1",
+          "text": "Now, the word for “a”. With all those words like situation and option, “a” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.2",
+          "text": "une",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e11.3",
+          "text": "“A solution”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.4",
+          "text": "une solution",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e11.5",
+          "text": "“An option”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e11.6",
+          "text": "une option",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p47.q",
+        "text": "How would you say “a situation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p47.a",
+        "text": "Une situation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p48.q",
+        "text": "“It's a solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p48.a",
+        "text": "C'est une solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p49.q",
+        "text": "“It's not an option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p49.a",
+        "text": "Ce n'est pas une option.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p49.s",
+          "text": "Ce n'est pas l'option.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p49.f1",
+            "text": "Careful. That's “the option”. We wanted “an option”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p50.q",
+        "text": "“Is it a solution for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p50.a",
+        "text": "C'est une solution pour vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v13",
+      "type": "review",
+      "ref": "u1l1.p42"
+    },
+    {
+      "id": "u1l1.e12",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e12.1",
+          "text": "Now, something French does the other way round. The describing word usually comes after the thing it describes.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e12.2",
+          "text": "So instead of “a possible solution”, French says “a solution possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e12.3",
+          "text": "une solution possible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e12.4",
+          "text": "And good news: words like possible and acceptable stay exactly the same here.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p51.q",
+        "text": "How would you say “an impossible situation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p51.a",
+        "text": "Une situation impossible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p51.s",
+          "text": "Une impossible situation.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l1.p51.f1",
+            "text": "Almost. Remember, the describing word goes after. Situation first, then impossible.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p52.q",
+        "text": "“An acceptable solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p52.a",
+        "text": "Une solution acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p53.q",
+        "text": "“It's a terrible situation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p53.a",
+        "text": "C'est une situation terrible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p54.q",
+        "text": "“It's not an acceptable option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p54.a",
+        "text": "Ce n'est pas une option acceptable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p55.q",
+        "text": "“Is it a possible solution for you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p55.a",
+        "text": "C'est une solution possible pour vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.v14",
+      "type": "review",
+      "ref": "u1l1.p48"
+    },
+    {
+      "id": "u1l1.v15",
+      "type": "review",
+      "ref": "u1l1.p38"
+    },
+    {
+      "id": "u1l1.e13",
+      "type": "explain",
+      "introduces": [
+        "mais"
+      ],
+      "lines": [
+        {
+          "id": "u1l1.e13.1",
+          "text": "Last new piece for today. “But” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e13.2",
+          "text": "mais",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l1.e13.3",
+          "text": "With it, you can join two sentences together. Take them one half at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p56.q",
+        "text": "How would you say “it's possible, but it's not probable”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p56.a",
+        "text": "C'est possible, mais ce n'est pas probable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p57.q",
+        "text": "“It's not the solution, but it's a solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p57.a",
+        "text": "Ce n'est pas la solution, mais c'est une solution.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l1.p57.s",
+          "text": "Ce n'est pas la solution, mais c'est une solution.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l1.p57.f1",
+            "text": "Perfect.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l1.p58",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p58.q",
+        "text": "“It's a terrible situation, but it's not impossible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p58.a",
+        "text": "C'est une situation terrible, mais ce n'est pas impossible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p59",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p59.q",
+        "text": "“It's very important for me, but it's not important for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p59.a",
+        "text": "C'est très important pour moi, mais ce n'est pas important pour vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.p60",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p60.q",
+        "text": "“It's not an acceptable option for me, but it's possible for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p60.a",
+        "text": "Ce n'est pas une option acceptable pour moi, mais c'est possible pour vous.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l1.p60.h",
+        "text": "Take it in two halves. First: “it's not an acceptable option for me”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l1.v16",
+      "type": "review",
+      "ref": "u1l1.p53"
+    },
+    {
+      "id": "u1l1.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e14.1",
+          "text": "Look at what you just did. A few minutes ago you didn't have a single French sentence. Now you're building long ones, and you worked out every one of them yourself.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l1.e14.2",
+          "text": "Here's one last one to finish.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l1.p61",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l1.p61.q",
+        "text": "“Is it possible for you? It's very important for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l1.p61.a",
+        "text": "C'est possible pour vous ? C'est très important pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l1.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l1.e15.1",
+          "text": "That's the end of lesson one. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson two.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

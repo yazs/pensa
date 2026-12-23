@@ -1,0 +1,84 @@
+{
+  "id": "pensa-fr",
+  "title": "French",
+  "explainLang": "en",
+  "targetLang": "fr",
+  "locales": {
+    "en": "en-US",
+    "fr": "fr-FR"
+  },
+  "samples": {
+    "teacher": "Hello. I’ll be explaining things and asking the questions.",
+    "native": "Bonjour. C’est moi qui donne les réponses.",
+    "student": "Bonjour. Moi, je suis un autre élève."
+  },
+  "tts": {
+    "native": "fr-FR-Chirp3-HD-Achird",
+    "student": "fr-FR-Chirp3-HD-Aoede"
+  },
+  "system": {
+    "warmup": {
+      "id": "sys.warmup",
+      "text": "Before we carry on, let's warm up with a few you missed last time.",
+      "lang": "en",
+      "role": "teacher"
+    },
+    "again": {
+      "id": "sys.again",
+      "text": "Let's try this one again.",
+      "lang": "en",
+      "role": "teacher"
+    }
+  },
+  "units": [
+    {
+      "id": "u1",
+      "title": "Unit 1",
+      "subtitle": "First steps",
+      "lessons": [
+        {
+          "id": "u1l1",
+          "title": "Words you already know",
+          "summary": "French hiding inside English. Say “it is”, “it isn’t”, “for me”, “very”, “a” and “but”, and build your first long sentences.",
+          "minutes": 20,
+          "file": "u1l1.json"
+        },
+        {
+          "id": "u1l2",
+          "title": "Why and because",
+          "summary": "Two more families of words you already know (logical, moment). Say “the” and “a” for the new family, add “and” and “too”, ask “why?”, answer “because” and say “I think that…”.",
+          "minutes": 20,
+          "file": "u1l2.json"
+        },
+        {
+          "id": "u1l3",
+          "title": "I am, you are",
+          "summary": "Words you already know like reality and optimistic. Say “I am”, “I'm not” and “you are”, answer “yes” and “no”, ask “do you think…?”, and add “with” and “a little”.",
+          "minutes": 20,
+          "file": "u1l3.json"
+        },
+        {
+          "id": "u1l4",
+          "title": "I can, I want, I'd like",
+          "summary": "Verbs you already know, like visit and reserve. Say “I'd like to”, “I can” and “I want to”, ask “can you…?” and “do you want to…?”, and add “please”, “here” and “now”.",
+          "minutes": 20,
+          "file": "u1l4.json"
+        },
+        {
+          "id": "u1l5",
+          "title": "I have to, and “it”",
+          "summary": "Say “I have to” and “you have to”, with four everyday verbs: understand, take, see and do. Then learn to say “it”, so you can ask “can you do it for me?” and answer “I can't do it”.",
+          "minutes": 23,
+          "file": "u1l5.json"
+        },
+        {
+          "id": "u1l6",
+          "title": "You, to a friend",
+          "summary": "The friendly word for “you”, for friends and family. Learn “me” and “you” before a verb, with “help” and “call”, so you can ask “can you help me?” and say “I'd like to talk to you”.",
+          "minutes": 23,
+          "file": "u1l6.json"
+        }
+      ]
+    }
+  ]
+}

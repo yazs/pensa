@@ -1,0 +1,1746 @@
+{
+  "id": "u1l3",
+  "title": "I am, you are",
+  "steps": [
+    {
+      "id": "u1l3.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l3.e01.1",
+          "text": "Welcome back to lesson three. Let's warm up with a few from last time.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e01.2",
+          "text": "As always, take your time, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p01.q",
+        "text": "How would you say “why is it practical?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p01.a",
+        "text": "Pourquoi c'est pratique ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p02.q",
+        "text": "“Because it's a fantastic solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p02.a",
+        "text": "Parce que c'est une solution fantastique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v01",
+      "type": "review",
+      "ref": "u1l2.p26"
+    },
+    {
+      "id": "u1l3.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p03.q",
+        "text": "“I think it's a historic moment for you too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p03.a",
+        "text": "Je pense que c'est un moment historique pour vous aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p04.q",
+        "text": "“The document and the information.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p04.a",
+        "text": "Le document et l'information.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v02",
+      "type": "review",
+      "ref": "u1l2.p51"
+    },
+    {
+      "id": "u1l3.e02",
+      "type": "explain",
+      "introduces": [
+        "-té",
+        "réalité",
+        "qualité"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e02.1",
+          "text": "Good. Now a new family of words you already know: English words that end like reality, quality and priority.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e02.2",
+          "text": "In French, that ending becomes a short, clear ay sound. Listen to reality:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e02.3",
+          "text": "réalité",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e02.4",
+          "text": "And quality:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e02.5",
+          "text": "qualité",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e02.6",
+          "text": "These words go with situation and solution, so they use the same words for “the” and “a”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l3.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l3.r01.t",
+        "text": "réalité",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l3.r02.1",
+          "text": "And this one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l3.r02.t",
+        "text": "qualité",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p05.q",
+        "text": "So how would you say “the reality”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p05.a",
+        "text": "La réalité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p06.q",
+        "text": "“A priority.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p06.a",
+        "text": "Une priorité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p07.q",
+        "text": "“The quality.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p07.a",
+        "text": "La qualité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p08.q",
+        "text": "“The activity.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p08.a",
+        "text": "L'activité.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p08.s",
+          "text": "L'activité.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l3.p08.f1",
+            "text": "That's it. It starts with a vowel sound, so the word for “the” joins on.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p09.q",
+        "text": "“It's a priority for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p09.a",
+        "text": "C'est une priorité pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p10.q",
+        "text": "“It's a possibility.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p10.a",
+        "text": "C'est une possibilité.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l3.p10.n1",
+          "text": "Hear how close it is to possible.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p11.q",
+        "text": "“That's the reality.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p11.a",
+        "text": "C'est la réalité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p12.q",
+        "text": "“It's a fantastic activity.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p12.a",
+        "text": "C'est une activité fantastique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p13.q",
+        "text": "“It's not a priority for you, but it's a priority for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p13.a",
+        "text": "Ce n'est pas une priorité pour vous, mais c'est une priorité pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v03",
+      "type": "review",
+      "ref": "u1l3.p03"
+    },
+    {
+      "id": "u1l3.v04",
+      "type": "review",
+      "ref": "u1l3.p05"
+    },
+    {
+      "id": "u1l3.e03",
+      "type": "explain",
+      "introduces": [
+        "je suis"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e03.1",
+          "text": "Until now, you've talked about things. Now let's talk about you. “I am” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e03.2",
+          "text": "je suis",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e03.3",
+          "text": "“I'm flexible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e03.4",
+          "text": "je suis flexible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e03.5",
+          "text": "Some French describing words change their ending depending on who they describe. But words like flexible, possible and romantic never change, so you can use them about anyone.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l3.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l3.r03.t",
+        "text": "je suis",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p14.q",
+        "text": "How would you say “I'm flexible”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p14.a",
+        "text": "Je suis flexible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p15.q",
+        "text": "“I'm capable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p15.a",
+        "text": "Je suis capable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p16.q",
+        "text": "“I'm very romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p16.a",
+        "text": "Je suis très romantique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p17.q",
+        "text": "“I'm invisible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p17.a",
+        "text": "Je suis invisible.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l3.p17.n1",
+          "text": "Handy in a long meeting.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p18.q",
+        "text": "“I'm sociable and very flexible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p18.a",
+        "text": "Je suis sociable et très flexible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p19.q",
+        "text": "“Why? Because I'm romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p19.a",
+        "text": "Pourquoi ? Parce que je suis romantique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v05",
+      "type": "review",
+      "ref": "u1l3.p09"
+    },
+    {
+      "id": "u1l3.e04",
+      "type": "explain",
+      "introduces": [
+        "-iste",
+        "optimiste",
+        "réaliste"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e04.1",
+          "text": "Here's another family that's easy to spot: words that end like optimist and realist. In French, the same word means optimist and optimistic.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e04.2",
+          "text": "Listen to optimistic:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e04.3",
+          "text": "optimiste",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e04.4",
+          "text": "And realistic:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e04.5",
+          "text": "réaliste",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e04.6",
+          "text": "The ending sounds like the end of “feast”, and this time you do hear the t.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p20.q",
+        "text": "How would you say “I'm optimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p20.a",
+        "text": "Je suis optimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p21.q",
+        "text": "“I'm realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p21.a",
+        "text": "Je suis réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p22.q",
+        "text": "“I'm very pessimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p22.a",
+        "text": "Je suis très pessimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p23.q",
+        "text": "“It's a realistic option.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p23.a",
+        "text": "C'est une option réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p24.q",
+        "text": "“I'm idealistic, but I'm realistic too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p24.a",
+        "text": "Je suis idéaliste, mais je suis réaliste aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v06",
+      "type": "review",
+      "ref": "u1l3.p14"
+    },
+    {
+      "id": "u1l3.v07",
+      "type": "review",
+      "ref": "u1l3.p12"
+    },
+    {
+      "id": "u1l3.e05",
+      "type": "explain",
+      "introduces": [
+        "ne … pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e05.1",
+          "text": "To say what you're not, use the same two little words you know from “it isn't”. One goes just before the verb, and one just after it.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e05.2",
+          "text": "“I'm not optimistic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e05.3",
+          "text": "je ne suis pas optimiste",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p25.q",
+        "text": "How would you say “I'm not pessimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p25.a",
+        "text": "Je ne suis pas pessimiste.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p25.s",
+          "text": "Je ne pas suis pessimiste.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l3.p25.f1",
+            "text": "Nearly. The two little words wrap around the verb: one before it, one after it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p26.q",
+        "text": "“I'm not romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p26.a",
+        "text": "Je ne suis pas romantique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p27.q",
+        "text": "“I'm not very flexible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p27.a",
+        "text": "Je ne suis pas très flexible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p28.q",
+        "text": "“I'm not idealistic, I'm realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p28.a",
+        "text": "Je ne suis pas idéaliste, je suis réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p29.q",
+        "text": "“I'm not invisible!”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p29.a",
+        "text": "Je ne suis pas invisible !",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p30.q",
+        "text": "“I think it's possible, but I'm not optimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p30.a",
+        "text": "Je pense que c'est possible, mais je ne suis pas optimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v08",
+      "type": "review",
+      "ref": "u1l3.p19"
+    },
+    {
+      "id": "u1l3.v09",
+      "type": "review",
+      "ref": "u1l3.p20"
+    },
+    {
+      "id": "u1l3.e06",
+      "type": "explain",
+      "introduces": [
+        "oui",
+        "non"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e06.1",
+          "text": "Two short ones. “Yes” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e06.2",
+          "text": "oui",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e06.3",
+          "text": "And “no” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e06.4",
+          "text": "non",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e06.5",
+          "text": "It goes through the nose, like the end of nation.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p31.q",
+        "text": "How would you say “yes, it's possible”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p31.a",
+        "text": "Oui, c'est possible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p32.q",
+        "text": "“No, it's not a priority.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p32.a",
+        "text": "Non, ce n'est pas une priorité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p33.q",
+        "text": "“No, I'm not pessimistic. I'm realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p33.a",
+        "text": "Non, je ne suis pas pessimiste. Je suis réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p34.q",
+        "text": "“Yes, I think it's the reality.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p34.a",
+        "text": "Oui, je pense que c'est la réalité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v10",
+      "type": "review",
+      "ref": "u1l3.p25"
+    },
+    {
+      "id": "u1l3.e07",
+      "type": "explain",
+      "introduces": [
+        "vous êtes"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e07.1",
+          "text": "Now, “you are”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e07.2",
+          "text": "vous êtes",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e07.3",
+          "text": "“You're fantastic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e07.4",
+          "text": "vous êtes fantastique",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e07.5",
+          "text": "To say “you're not”, the same two little words wrap around it. This verb starts with a vowel sound, so the first one shrinks and joins on, just as it does in “it isn't”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e07.6",
+          "text": "vous n'êtes pas",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p35.q",
+        "text": "How would you say “you're optimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p35.a",
+        "text": "Vous êtes optimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p36.q",
+        "text": "“You're impossible!”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p36.a",
+        "text": "Vous êtes impossible !",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l3.p36.n1",
+          "text": "With a smile, of course.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p37.q",
+        "text": "“Are you realistic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p37.a",
+        "text": "Vous êtes réaliste ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p38.q",
+        "text": "“You're not pessimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p38.a",
+        "text": "Vous n'êtes pas pessimiste.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p38.s",
+          "text": "Vous ne êtes pas pessimiste.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l3.p38.f1",
+            "text": "Almost. Before a vowel sound, that first little word shrinks and joins on.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p39.q",
+        "text": "“I'm optimistic. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p39.a",
+        "text": "Je suis optimiste. Et vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p40.q",
+        "text": "“Me too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p40.a",
+        "text": "Moi aussi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l3.p40.h",
+        "text": "You know the word for “me”, from “for me”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l3.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p41.q",
+        "text": "“You're romantic? Me too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p41.a",
+        "text": "Vous êtes romantique ? Moi aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v11",
+      "type": "review",
+      "ref": "u1l3.p28"
+    },
+    {
+      "id": "u1l3.v12",
+      "type": "review",
+      "ref": "u1l3.p32"
+    },
+    {
+      "id": "u1l3.e08",
+      "type": "explain",
+      "introduces": [
+        "vous pensez que"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e08.1",
+          "text": "You can already say “I think that”. To ask someone “do you think that”, it's:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e08.2",
+          "text": "vous pensez que",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e08.3",
+          "text": "Let your voice rise at the end, and it's a question. “Do you think it's possible?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e08.4",
+          "text": "Vous pensez que c'est possible ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p42.q",
+        "text": "How would you say “do you think it's realistic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p42.a",
+        "text": "Vous pensez que c'est réaliste ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p42.s",
+          "text": "Je pense que c'est réaliste ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l3.p42.f1",
+            "text": "Careful, that's “I think”. We wanted to ask what you think.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p43.q",
+        "text": "“Do you think it's a priority?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p43.a",
+        "text": "Vous pensez que c'est une priorité ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p44.q",
+        "text": "“Yes, I think it's a priority.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p44.a",
+        "text": "Oui, je pense que c'est une priorité.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p45.q",
+        "text": "“Do you think I'm pessimistic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p45.a",
+        "text": "Vous pensez que je suis pessimiste ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p46.q",
+        "text": "“No, I think you're realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p46.a",
+        "text": "Non, je pense que vous êtes réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p47.q",
+        "text": "“Why do you think it's important?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p47.a",
+        "text": "Pourquoi vous pensez que c'est important ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v13",
+      "type": "review",
+      "ref": "u1l3.p35"
+    },
+    {
+      "id": "u1l3.v14",
+      "type": "review",
+      "ref": "u1l3.p39"
+    },
+    {
+      "id": "u1l3.e09",
+      "type": "explain",
+      "introduces": [
+        "avec"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e09.1",
+          "text": "“With” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e09.2",
+          "text": "avec",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e09.3",
+          "text": "“With me”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e09.4",
+          "text": "avec moi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e09.5",
+          "text": "And “with you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e09.6",
+          "text": "avec vous",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p48.q",
+        "text": "How would you say “with you”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p48.a",
+        "text": "Avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p49.q",
+        "text": "“It's a conversation with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p49.a",
+        "text": "C'est une conversation avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p50.q",
+        "text": "“Are you with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p50.a",
+        "text": "Vous êtes avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l3.p50.n1",
+          "text": "A teacher might ask you exactly that, to check you're following.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p51.q",
+        "text": "“I'm with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p51.a",
+        "text": "Je suis avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p52.q",
+        "text": "“It's a fantastic moment with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p52.a",
+        "text": "C'est un moment fantastique avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p53.q",
+        "text": "“It's not possible with me, but it's possible with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p53.a",
+        "text": "Ce n'est pas possible avec moi, mais c'est possible avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v15",
+      "type": "review",
+      "ref": "u1l3.p42"
+    },
+    {
+      "id": "u1l3.e10",
+      "type": "explain",
+      "introduces": [
+        "un peu"
+      ],
+      "lines": [
+        {
+          "id": "u1l3.e10.1",
+          "text": "Last new piece for today. “A little”, or “a bit”, is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e10.2",
+          "text": "un peu",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l3.e10.3",
+          "text": "Like “very”, it goes right before the describing word. “A bit pessimistic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e10.4",
+          "text": "un peu pessimiste",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p54.q",
+        "text": "How would you say “I'm a bit pessimistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p54.a",
+        "text": "Je suis un peu pessimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p55.q",
+        "text": "“It's a little romantic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p55.a",
+        "text": "C'est un peu romantique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p56.q",
+        "text": "“You're a bit idealistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p56.a",
+        "text": "Vous êtes un peu idéaliste.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p56.s",
+          "text": "Vous êtes idéaliste un peu.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l3.p56.f1",
+            "text": "Almost. A little goes before the describing word, just like very.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p57",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p57.q",
+        "text": "“I'm a bit of a perfectionist.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p57.a",
+        "text": "Je suis un peu perfectionniste.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l3.p57.h",
+        "text": "Think of it as “I'm a little perfectionist”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l3.p58",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p58.q",
+        "text": "“It's a bit tragic, but it's not impossible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p58.a",
+        "text": "C'est un peu tragique, mais ce n'est pas impossible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p59",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p59.q",
+        "text": "“Do you think I'm a bit pessimistic?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p59.a",
+        "text": "Vous pensez que je suis un peu pessimiste ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.v16",
+      "type": "review",
+      "ref": "u1l3.p51"
+    },
+    {
+      "id": "u1l3.v17",
+      "type": "review",
+      "ref": "u1l3.p46"
+    },
+    {
+      "id": "u1l3.e11",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l3.e11.1",
+          "text": "Now let's put it all together. These are long, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p60",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p60.q",
+        "text": "“Do you think it's realistic? Yes, I think it's possible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p60.a",
+        "text": "Vous pensez que c'est réaliste ? Oui, je pense que c'est possible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p61",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p61.q",
+        "text": "“I'm not pessimistic, I'm realistic. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p61.a",
+        "text": "Je ne suis pas pessimiste, je suis réaliste. Et vous ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l3.p61.s",
+          "text": "Je ne suis pas pessimiste, je suis réaliste. Et vous ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l3.p61.f1",
+            "text": "Exactly right.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l3.p62",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p62.q",
+        "text": "“It's a priority for me, because I think it's very important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p62.a",
+        "text": "C'est une priorité pour moi, parce que je pense que c'est très important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.p63",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p63.q",
+        "text": "“I'm a bit idealistic, but with you, I'm optimistic too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p63.a",
+        "text": "Je suis un peu idéaliste, mais avec vous, je suis optimiste aussi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l3.p63.h",
+        "text": "Take it in two halves. First: “I'm a bit idealistic”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l3.v18",
+      "type": "review",
+      "ref": "u1l3.p54"
+    },
+    {
+      "id": "u1l3.e12",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l3.e12.1",
+          "text": "Three lessons in, and you can talk about ideas, about yourself, and about the person you're talking to. You can even ask what they think.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l3.e12.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l3.p64",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l3.p64.q",
+        "text": "“Why are you optimistic? Because I think it's possible, and I'm with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l3.p64.a",
+        "text": "Pourquoi vous êtes optimiste ? Parce que je pense que c'est possible, et je suis avec vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l3.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l3.e13.1",
+          "text": "That's the end of lesson three. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson four.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
