@@ -91,6 +91,13 @@
           "summary": "Talk about other people: “he works”, “she lives”, “they speak”. Learn the everyday word for “we”, make a suggestion with it, add “a lot”, and hear why the verb sounds almost always the same.",
           "minutes": 22,
           "file": "u1l8.json"
+        },
+        {
+          "id": "u1l9",
+          "title": "Feminine endings",
+          "summary": "Say what people and things are like: “he is”, “she is”, small, happy, tired, Italian, good. Hear how many of these words change between him and her, and use the right one for things and for yourself.",
+          "minutes": 21,
+          "file": "u1l9.json"
         }
       ]
     }

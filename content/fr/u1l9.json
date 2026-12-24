@@ -1,0 +1,1604 @@
+{
+  "id": "u1l9",
+  "title": "Feminine endings",
+  "steps": [
+    {
+      "id": "u1l9.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l9.e01.1",
+          "text": "Welcome back to lesson nine. Last time, you said what other people do. Today, you'll say what they're like.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e01.2",
+          "text": "First, a few from last time. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p01.q",
+        "text": "How would you say “they work in Milan, but they don't live here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p01.a",
+        "text": "Ils travaillent à Milan, mais ils n'habitent pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v01",
+      "type": "review",
+      "ref": "u1l8.p50"
+    },
+    {
+      "id": "u1l9.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p02.q",
+        "text": "To a friend. “I think you work a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p02.a",
+        "text": "Je pense que tu travailles beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v02",
+      "type": "review",
+      "ref": "u1l8.p42"
+    },
+    {
+      "id": "u1l9.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p03.q",
+        "text": "“I'm a bit pessimistic, but I'm realistic too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p03.a",
+        "text": "Je suis un peu pessimiste, mais je suis réaliste aussi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.e02",
+      "type": "explain",
+      "introduces": [
+        "il est",
+        "elle est"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e02.1",
+          "text": "Good. You can say “I am” and “you are”. For “he is”, you already know the verb. It's the second half of “it's”, as in “it's possible”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e02.2",
+          "text": "c'est possible",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e02.3",
+          "text": "Put that verb after “he”, and you have “he's realistic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e02.4",
+          "text": "il est réaliste",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r01.t",
+        "text": "il est réaliste",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p04.q",
+        "text": "How would you say “she's realistic”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p04.a",
+        "text": "Elle est réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p05.q",
+        "text": "“He's very flexible.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p05.a",
+        "text": "Il est très flexible.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.e03",
+      "type": "explain",
+      "introduces": [
+        "il est optimiste"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e03.1",
+          "text": "That little verb is written with a silent t at the end. Before a vowel sound, the t often wakes up and joins the next word. “He's optimistic”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e03.2",
+          "text": "il est optimiste",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e03.3",
+          "text": "You'll hear people say it with the t and without. Both are fine.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r02.t",
+        "text": "il est optimiste",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p06.q",
+        "text": "How would you say “she's here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p06.a",
+        "text": "Elle est ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p07.q",
+        "text": "“He's a bit idealistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p07.a",
+        "text": "Il est un peu idéaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p08.q",
+        "text": "“He's pessimistic, and she's optimistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p08.a",
+        "text": "Il est pessimiste, et elle est optimiste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v03",
+      "type": "review",
+      "ref": "u1l9.p04"
+    },
+    {
+      "id": "u1l9.e04",
+      "type": "explain",
+      "introduces": [
+        "il n'est pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e04.1",
+          "text": "For “he isn't”, wrap the two little words around the verb, just as you do in “it's not”. “He isn't here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e04.2",
+          "text": "il n'est pas ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p09.q",
+        "text": "How would you say “she isn't here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p09.a",
+        "text": "Elle n'est pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p10.q",
+        "text": "“He's not very sociable.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p10.a",
+        "text": "Il n'est pas très sociable.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p11.q",
+        "text": "“Why isn't she here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p11.a",
+        "text": "Pourquoi elle n'est pas ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v04",
+      "type": "review",
+      "ref": "u1l9.p07"
+    },
+    {
+      "id": "u1l9.e05",
+      "type": "explain",
+      "introduces": [
+        "petite",
+        "petit"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e05.1",
+          "text": "So far, every describing word has been the same for him and for her. But many of them have two forms. English borrowed one: “petite”. In French, it simply means “small”. “She's small”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e05.2",
+          "text": "elle est petite",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e05.3",
+          "text": "For “he”, the t sound at the end goes away. “He's small”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e05.4",
+          "text": "il est petit",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e05.5",
+          "text": "That's today's big idea. In the “she” form, you hear the last consonant. In the “he” form, you don't.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r03.1",
+          "text": "Say the “she” form after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r03.t",
+        "text": "elle est petite",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p12.q",
+        "text": "How would you say “he's small”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p12.a",
+        "text": "Il est petit.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p13.q",
+        "text": "“She's very small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p13.a",
+        "text": "Elle est très petite.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p14.q",
+        "text": "“She's not very small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p14.a",
+        "text": "Elle n'est pas très petite.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p14.s",
+          "text": "Elle n'est pas très petit.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l9.p14.f1",
+            "text": "Nearly. We're talking about her, so let the t at the end be heard.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.v05",
+      "type": "review",
+      "ref": "u1l9.p09"
+    },
+    {
+      "id": "u1l9.e06",
+      "type": "explain",
+      "introduces": [
+        "content",
+        "contente"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e06.1",
+          "text": "“Happy” works the same way. Think of feeling content. First “he's happy”, then “she's happy”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e06.2",
+          "text": "il est content",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e06.3",
+          "text": "elle est contente",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e06.4",
+          "text": "For him, it ends through the nose, just like the French word for “document”. For her, there's a clear t at the end.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r04.t",
+        "text": "elle est contente",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p15.q",
+        "text": "How would you say “he's very happy”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p15.a",
+        "text": "Il est très content.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p16.q",
+        "text": "“She isn't happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p16.a",
+        "text": "Elle n'est pas contente.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p17.q",
+        "text": "“He's happy, but she isn't happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p17.a",
+        "text": "Il est content, mais elle n'est pas contente.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p18.q",
+        "text": "To a stranger. “Do you think she's happy?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p18.a",
+        "text": "Vous pensez qu'elle est contente ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v06",
+      "type": "review",
+      "ref": "u1l9.p13"
+    },
+    {
+      "id": "u1l9.e07",
+      "type": "explain",
+      "introduces": [
+        "fatigué",
+        "fatiguée"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e07.1",
+          "text": "Next, “tired”. It's a cousin of the word “fatigue”. First “he's tired”, then “she's tired”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e07.2",
+          "text": "il est fatigué",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e07.3",
+          "text": "elle est fatiguée",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e07.4",
+          "text": "No difference this time. In writing, hers has one more e, but there's no silent consonant to wake up.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r05.t",
+        "text": "elle est fatiguée",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p19.q",
+        "text": "How would you say “she's a little tired”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p19.a",
+        "text": "Elle est un peu fatiguée.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p20.q",
+        "text": "“He's tired, because he works a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p20.a",
+        "text": "Il est fatigué, parce qu'il travaille beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p21.q",
+        "text": "“I think she's very tired.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p21.a",
+        "text": "Je pense qu'elle est très fatiguée.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p22.q",
+        "text": "To a friend. “Are you tired?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p22.a",
+        "text": "Tu es fatigué ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu es fatiguée ?"
+      ],
+      "after": [
+        {
+          "id": "u1l9.p22.n1",
+          "text": "You can say that to a man or to a woman. It sounds the same.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.v07",
+      "type": "review",
+      "ref": "u1l9.p15"
+    },
+    {
+      "id": "u1l9.e08",
+      "type": "explain",
+      "introduces": [
+        "italien",
+        "italienne"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e08.1",
+          "text": "Now, where someone's from. “He's Italian” ends through the nose:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e08.2",
+          "text": "il est italien",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e08.3",
+          "text": "For her, the last consonant is an n. You hear it clearly, and the nose sound disappears. “She's Italian”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e08.4",
+          "text": "elle est italienne",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r06.t",
+        "text": "elle est italienne",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p23.q",
+        "text": "How would you say “he isn't Italian”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p23.a",
+        "text": "Il n'est pas italien.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p24.q",
+        "text": "“She's Italian, but she lives in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p24.a",
+        "text": "Elle est italienne, mais elle habite à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p25.q",
+        "text": "To a friend. “Do you think he's Italian?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p25.a",
+        "text": "Tu penses qu'il est italien ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p26.q",
+        "text": "To a stranger, a woman. “Are you Italian?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p26.a",
+        "text": "Vous êtes italienne ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p26.s",
+          "text": "Vous êtes italien ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l9.p26.f1",
+            "text": "That's what you'd ask a man. For a woman, finish on a clear n.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.v08",
+      "type": "review",
+      "ref": "u1l9.p16"
+    },
+    {
+      "id": "u1l9.e09",
+      "type": "explain",
+      "introduces": [
+        "je suis content"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e09.1",
+          "text": "When you talk about yourself, choose the form that fits you. Here's a man saying “I'm happy”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e09.2",
+          "text": "je suis content",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e09.3",
+          "text": "A woman uses the other form, the one you know from “she's happy”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p27.q",
+        "text": "A woman says, “I'm very happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p27.a",
+        "text": "Je suis très contente.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p27.s",
+          "text": "Je suis très contente.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l9.p27.f1",
+            "text": "Lovely. You can hear that t at the end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p28.q",
+        "text": "A man says, “I'm Italian.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p28.a",
+        "text": "Je suis italien.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p29.q",
+        "text": "“I'm a little tired.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p29.a",
+        "text": "Je suis un peu fatigué.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je suis un peu fatiguée."
+      ]
+    },
+    {
+      "id": "u1l9.v09",
+      "type": "review",
+      "ref": "u1l9.p20"
+    },
+    {
+      "id": "u1l9.e10",
+      "type": "explain",
+      "introduces": [
+        "la table est petite",
+        "le document est petit"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e10.1",
+          "text": "Things follow the same rule. “Table” belongs with “situation”, so it takes the same form as “she”. “The table is small”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e10.2",
+          "text": "la table est petite",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e10.3",
+          "text": "“Document” takes the same form as “he”. “The document is small”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e10.4",
+          "text": "le document est petit",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p30.q",
+        "text": "How would you say “the photo is small”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p30.a",
+        "text": "La photo est petite.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p31.q",
+        "text": "“The monument is very small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p31.a",
+        "text": "Le monument est très petit.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p32.q",
+        "text": "“The table isn't very small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p32.a",
+        "text": "La table n'est pas très petite.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p33.q",
+        "text": "“The train isn't here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p33.a",
+        "text": "Le train n'est pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v10",
+      "type": "review",
+      "ref": "u1l9.p26"
+    },
+    {
+      "id": "u1l9.e11",
+      "type": "explain",
+      "introduces": [
+        "important",
+        "importante"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e11.1",
+          "text": "You've known “important” since lesson one. It has two forms too. First “an important document”, then “an important situation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e11.2",
+          "text": "un document important",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e11.3",
+          "text": "une situation importante",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e11.4",
+          "text": "When you simply say “it's important”, nothing changes. Keep the short form you've always used.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p34.q",
+        "text": "How would you say “the decision is very important”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p34.a",
+        "text": "La décision est très importante.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p35.q",
+        "text": "“It's an important conversation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p35.a",
+        "text": "C'est une conversation importante.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p35.s",
+          "text": "C'est une conversation important.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l9.p35.f1",
+            "text": "Close. “Conversation” belongs with “situation”, so let the last t be heard.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p36.q",
+        "text": "“The document is important for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p36.a",
+        "text": "Le document est important pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v11",
+      "type": "review",
+      "ref": "u1l9.p30"
+    },
+    {
+      "id": "u1l9.e12",
+      "type": "explain",
+      "introduces": [
+        "bon",
+        "bonne"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e12.1",
+          "text": "Now “good”, and two sounds worth practicing. “A good document”. Listen for the nose. It rhymes with the everyday word for “we”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e12.2",
+          "text": "un bon document",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e12.3",
+          "text": "And “a good solution”. The nose sound disappears, and you hear an n:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e12.4",
+          "text": "une bonne solution",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l9.e12.5",
+          "text": "Did you notice? “Good” goes before the thing, as it does in English.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r07.t",
+        "text": "un bon document",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.r08",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l9.r08.1",
+          "text": "And now the other one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l9.r08.t",
+        "text": "une bonne solution",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p37.q",
+        "text": "Here's one you haven't heard yet, but you know the family. “A good question.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p37.a",
+        "text": "Une bonne question.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p38.q",
+        "text": "“It's not a good moment for me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p38.a",
+        "text": "Ce n'est pas un bon moment pour moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p39.q",
+        "text": "“I think it's a good decision.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p39.a",
+        "text": "Je pense que c'est une bonne décision.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p40.q",
+        "text": "“It's a very good photo.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p40.a",
+        "text": "C'est une très bonne photo.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p40.s",
+          "text": "C'est une très bon photo.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l9.p40.f1",
+            "text": "Almost. “Photo” belongs with “situation”, so finish “good” on a clear n.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.v12",
+      "type": "review",
+      "ref": "u1l9.p34"
+    },
+    {
+      "id": "u1l9.e13",
+      "type": "explain",
+      "introduces": [
+        "une petite table"
+      ],
+      "lines": [
+        {
+          "id": "u1l9.e13.1",
+          "text": "“Small” goes before the thing too. “A small table”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e13.2",
+          "text": "une petite table",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p41.q",
+        "text": "How would you say “I'd like a small table, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p41.a",
+        "text": "Je voudrais une petite table, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p42.q",
+        "text": "“We're looking for a small monument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p42.a",
+        "text": "On cherche un petit monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p43.q",
+        "text": "“It's a small document, but it's very important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p43.a",
+        "text": "C'est un petit document, mais c'est très important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v13",
+      "type": "review",
+      "ref": "u1l9.p38"
+    },
+    {
+      "id": "u1l9.v14",
+      "type": "review",
+      "ref": "u1l9.p33"
+    },
+    {
+      "id": "u1l9.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l9.e14.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p44.q",
+        "text": "“She's Italian, and she speaks a little French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p44.a",
+        "text": "Elle est italienne, et elle parle un peu français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p45.q",
+        "text": "“He isn't happy, because the train isn't here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p45.a",
+        "text": "Il n'est pas content, parce que le train n'est pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p46.q",
+        "text": "“He's Italian, and he thinks the monument is small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p46.a",
+        "text": "Il est italien, et il pense que le monument est petit.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p47.q",
+        "text": "To a friend. “I'd like to visit the monument with you, but I'm a little tired.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p47.a",
+        "text": "Je voudrais visiter le monument avec toi, mais je suis un peu fatigué.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je voudrais visiter le monument avec toi, mais je suis un peu fatiguée."
+      ],
+      "hint": {
+        "id": "u1l9.p47.h",
+        "text": "Take it in two halves. First: “I'd like to visit the monument with you”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l9.v15",
+      "type": "review",
+      "ref": "u1l9.p41"
+    },
+    {
+      "id": "u1l9.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p48.q",
+        "text": "“She's happy, but a little tired.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p48.a",
+        "text": "Elle est contente, mais un peu fatiguée.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l9.p48.s",
+          "text": "Elle est contente, mais un peu fatiguée.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l9.p48.f1",
+            "text": "Very good. One t you can hear, and one e you can't.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l9.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p49.q",
+        "text": "“It's a good solution, but he isn't very happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p49.a",
+        "text": "C'est une bonne solution, mais il n'est pas très content.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.v16",
+      "type": "review",
+      "ref": "u1l9.p24"
+    },
+    {
+      "id": "u1l9.v17",
+      "type": "review",
+      "ref": "u1l9.p39"
+    },
+    {
+      "id": "u1l9.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l9.e15.1",
+          "text": "Look at what you can do now. You can describe him, her, yourself, and the things around you, and you can hear the difference between the two forms.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l9.e15.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l9.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l9.p50.q",
+        "text": "“She's Italian, she works in Lyon, and she's very happy here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l9.p50.a",
+        "text": "Elle est italienne, elle travaille à Lyon, et elle est très contente ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l9.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l9.e16.1",
+          "text": "That's the end of lesson nine. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson ten.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
