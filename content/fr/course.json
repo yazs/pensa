@@ -84,6 +84,13 @@
           "summary": "Say what you do, not only what you can or want to do: “I work”, “I live”, “I'm looking for”. Add “in” with a city, say which languages you speak, and ask a friend or a stranger the same.",
           "minutes": 23,
           "file": "u1l7.json"
+        },
+        {
+          "id": "u1l8",
+          "title": "He, she, they, we",
+          "summary": "Talk about other people: “he works”, “she lives”, “they speak”. Learn the everyday word for “we”, make a suggestion with it, add “a lot”, and hear why the verb sounds almost always the same.",
+          "minutes": 22,
+          "file": "u1l8.json"
         }
       ]
     }

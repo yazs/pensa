@@ -1,0 +1,1575 @@
+{
+  "id": "u1l8",
+  "title": "He, she, they, we",
+  "steps": [
+    {
+      "id": "u1l8.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l8.e01.1",
+          "text": "Welcome back to lesson eight. So far you've talked about yourself, and to the person in front of you. Today you'll talk about other people, and about “we”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e01.2",
+          "text": "First, a few from last time. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p01.q",
+        "text": "How would you say “I live in Milan, but I work in Lyon”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p01.a",
+        "text": "J'habite à Milan, mais je travaille à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p02.q",
+        "text": "To a stranger. “Do you work here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p02.a",
+        "text": "Vous travaillez ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v01",
+      "type": "review",
+      "ref": "u1l7.p50"
+    },
+    {
+      "id": "u1l8.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p03.q",
+        "text": "To a friend. “Are you looking for the document?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p03.a",
+        "text": "Tu cherches le document ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v02",
+      "type": "review",
+      "ref": "u1l6.p38"
+    },
+    {
+      "id": "u1l8.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p04.q",
+        "text": "“I don't speak English, but I speak a little French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p04.a",
+        "text": "Je ne parle pas anglais, mais je parle un peu français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.e02",
+      "type": "explain",
+      "introduces": [
+        "il parle"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e02.1",
+          "text": "Good. Now, “he”. It's one short word, a little like the English word “eel”. Listen for it at the start of “he speaks French”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e02.2",
+          "text": "il parle français",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e02.3",
+          "text": "And the verb? It sounds exactly as it does after “I”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r01.t",
+        "text": "il parle français",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p05.q",
+        "text": "How would you say “he speaks English”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p05.a",
+        "text": "Il parle anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p06.q",
+        "text": "“He works in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p06.a",
+        "text": "Il travaille à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p07.q",
+        "text": "“He's looking for the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p07.a",
+        "text": "Il cherche le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.e03",
+      "type": "explain",
+      "introduces": [
+        "elle parle"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e03.1",
+          "text": "“She” sounds almost like the name of the English letter L. “She speaks French”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e03.2",
+          "text": "elle parle français",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e03.3",
+          "text": "The verb hasn't changed at all. The small word in front does all the work, so French never leaves it out.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r02.t",
+        "text": "elle parle français",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p08.q",
+        "text": "How would you say “she works here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p08.a",
+        "text": "Elle travaille ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p09.q",
+        "text": "“She's preparing the presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p09.a",
+        "text": "Elle prépare la présentation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p10.q",
+        "text": "“She's visiting the monument with me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p10.a",
+        "text": "Elle visite le monument avec moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p11.q",
+        "text": "“He speaks French, and she speaks English.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p11.a",
+        "text": "Il parle français, et elle parle anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v03",
+      "type": "review",
+      "ref": "u1l8.p05"
+    },
+    {
+      "id": "u1l8.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p12.q",
+        "text": "“He doesn't speak French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p12.a",
+        "text": "Il ne parle pas français.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p12.s",
+          "text": "Il parle pas français.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l8.p12.f1",
+            "text": "You'll hear friends say it that way. For now, keep both little words, one on each side of the verb.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p13.q",
+        "text": "“She doesn't work in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p13.a",
+        "text": "Elle ne travaille pas à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.e04",
+      "type": "explain",
+      "introduces": [
+        "beaucoup"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e04.1",
+          "text": "Here's a word you may have heard before. “A lot” comes at the end of “he works a lot”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e04.2",
+          "text": "il travaille beaucoup",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e04.3",
+          "text": "The p at the end is silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r03.t",
+        "text": "il travaille beaucoup",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p14.q",
+        "text": "How would you say “I work a lot”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p14.a",
+        "text": "Je travaille beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p15.q",
+        "text": "“She talks a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p15.a",
+        "text": "Elle parle beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p16.q",
+        "text": "To a friend. “Do you work a lot?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p16.a",
+        "text": "Tu travailles beaucoup ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p17.q",
+        "text": "“He doesn't talk a lot, but he works a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p17.a",
+        "text": "Il ne parle pas beaucoup, mais il travaille beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l8.p17.n1",
+          "text": "We all know someone like that.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.v04",
+      "type": "review",
+      "ref": "u1l8.p07"
+    },
+    {
+      "id": "u1l8.e05",
+      "type": "explain",
+      "introduces": [
+        "il habite",
+        "elle habite"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e05.1",
+          "text": "What about a verb that starts with a vowel sound? “I” shrinks, but “he” and “she” stay whole. They just run smoothly into the verb. “He lives in Lyon”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e05.2",
+          "text": "il habite à Lyon",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e05.3",
+          "text": "And “she lives in Lyon”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e05.4",
+          "text": "elle habite à Lyon",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p18.q",
+        "text": "How would you say “she lives here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p18.a",
+        "text": "Elle habite ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p19.q",
+        "text": "“He lives in Milan, but he works in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p19.a",
+        "text": "Il habite à Milan, mais il travaille à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p20.q",
+        "text": "“She doesn't live in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p20.a",
+        "text": "Elle n'habite pas à Paris.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p20.s",
+          "text": "Elle ne habite pas à Paris.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l8.p20.f1",
+            "text": "Nearly. “She” stays whole, but the little word before the verb still shrinks.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.v05",
+      "type": "review",
+      "ref": "u1l8.p13"
+    },
+    {
+      "id": "u1l8.e06",
+      "type": "explain",
+      "introduces": [
+        "on parle"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e06.1",
+          "text": "Now, “we”. In everyday French, it's one tiny word, and you already know its sound. It's the vowel at the very end of the French word for situation, through the nose. “We speak French”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e06.2",
+          "text": "On parle français.",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e06.3",
+          "text": "And here's the good news. The verb is the same as after “he” and “she”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r04.t",
+        "text": "on parle français",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p21.q",
+        "text": "How would you say “we work here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p21.a",
+        "text": "On travaille ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p22.q",
+        "text": "“We're looking for the monument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p22.a",
+        "text": "On cherche le monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p23.q",
+        "text": "“We speak a little French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p23.a",
+        "text": "On parle un peu français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p24.q",
+        "text": "“We don't work in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p24.a",
+        "text": "On ne travaille pas à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v06",
+      "type": "review",
+      "ref": "u1l8.p15"
+    },
+    {
+      "id": "u1l8.e07",
+      "type": "explain",
+      "introduces": [
+        "on parle français ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e07.1",
+          "text": "Let your voice rise, and that same sentence can be a suggestion. “Shall we speak French?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e07.2",
+          "text": "on parle français ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p25.q",
+        "text": "How would you say “shall we visit the monument?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p25.a",
+        "text": "On visite le monument ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p26.q",
+        "text": "“Shall we prepare the presentation here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p26.a",
+        "text": "On prépare la présentation ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p26.s",
+          "text": "On prépare la présentation ici ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l8.p26.f1",
+            "text": "Very good. Simple, friendly, and very French.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.v07",
+      "type": "review",
+      "ref": "u1l8.p18"
+    },
+    {
+      "id": "u1l8.e08",
+      "type": "explain",
+      "introduces": [
+        "on habite"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e08.1",
+          "text": "Before a vowel sound, the n in “we” wakes up and joins the next word. “We live here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e08.2",
+          "text": "on habite ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r05.t",
+        "text": "on habite ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p27.q",
+        "text": "How would you say “we live in Lyon”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p27.a",
+        "text": "On habite à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p28.q",
+        "text": "“We accept the decision.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p28.a",
+        "text": "On accepte la décision.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p29.q",
+        "text": "“We live in Paris, but we work in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p29.a",
+        "text": "On habite à Paris, mais on travaille à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p30.q",
+        "text": "“We don't live here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p30.a",
+        "text": "On n'habite pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v08",
+      "type": "review",
+      "ref": "u1l8.p22"
+    },
+    {
+      "id": "u1l8.e09",
+      "type": "explain",
+      "introduces": [
+        "nous parlons"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e09.1",
+          "text": "There's another word for “we”. You'll meet it in writing and in more formal speech, and the verb has its own ending. This is “we speak French” again:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e09.2",
+          "text": "nous parlons français",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e09.3",
+          "text": "You only need to recognize it for now. When you speak, keep using the short one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p31.q",
+        "text": "In everyday French, how would you say “we work a lot”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p31.a",
+        "text": "On travaille beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v09",
+      "type": "review",
+      "ref": "u1l8.p23"
+    },
+    {
+      "id": "u1l8.e10",
+      "type": "explain",
+      "introduces": [
+        "ils travaillent"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e10.1",
+          "text": "Next, “they”. In writing, it's the word for “he” with an s, and the verb gets a new ending too. But all of that is silent. First “he works here”, then “they work here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e10.2",
+          "text": "il travaille ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e10.3",
+          "text": "ils travaillent ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e10.4",
+          "text": "No difference at all. People simply know from the conversation who you mean.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p32.q",
+        "text": "How would you say “they speak French”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p32.a",
+        "text": "Ils parlent français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p33.q",
+        "text": "“They're looking for a solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p33.a",
+        "text": "Ils cherchent une solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p34.q",
+        "text": "“They think it's important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p34.a",
+        "text": "Ils pensent que c'est important.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p35.q",
+        "text": "“They don't work a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p35.a",
+        "text": "Ils ne travaillent pas beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v10",
+      "type": "review",
+      "ref": "u1l8.p25"
+    },
+    {
+      "id": "u1l8.e11",
+      "type": "explain",
+      "introduces": [
+        "elles travaillent"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e11.1",
+          "text": "That “they” is for men, or for men and women together. If they're all women, start from “she” instead. Again, the s is silent. “They work here”, about two women:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e11.2",
+          "text": "elles travaillent ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e11.3",
+          "text": "I'll say “two women” when I want this one. Otherwise, use the first one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p36.q",
+        "text": "Two women. How would you say “they speak English”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p36.a",
+        "text": "Elles parlent anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p37.q",
+        "text": "Two women. “They're preparing the document with me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p37.a",
+        "text": "Elles préparent le document avec moi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p37.s",
+          "text": "Ils préparent le document avec moi.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l8.p37.f1",
+            "text": "Right verb, but these are two women, so start from “she”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.v11",
+      "type": "review",
+      "ref": "u1l8.p32"
+    },
+    {
+      "id": "u1l8.e12",
+      "type": "explain",
+      "introduces": [
+        "ils habitent",
+        "elles habitent"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e12.1",
+          "text": "Before a vowel sound, you can finally hear the difference. The silent s wakes up as a z, just as it does with the polite “you”. First “he lives here”, then “they live here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e12.2",
+          "text": "il habite ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e12.3",
+          "text": "ils habitent ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r06.t",
+        "text": "ils habitent ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p38.q",
+        "text": "How would you say “they live in Paris”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p38.a",
+        "text": "Ils habitent à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p39.q",
+        "text": "Two women. “They live in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p39.a",
+        "text": "Elles habitent à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p40.q",
+        "text": "“They accept the solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p40.a",
+        "text": "Ils acceptent la solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p41.q",
+        "text": "“They don't live here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p41.a",
+        "text": "Ils n'habitent pas ici.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l8.p41.n1",
+          "text": "No z this time, because the s isn't next to the vowel any more.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.v12",
+      "type": "review",
+      "ref": "u1l8.p30"
+    },
+    {
+      "id": "u1l8.v13",
+      "type": "review",
+      "ref": "u1l8.p19"
+    },
+    {
+      "id": "u1l8.e13",
+      "type": "explain",
+      "introduces": [
+        "qu'il",
+        "qu'elle"
+      ],
+      "lines": [
+        {
+          "id": "u1l8.e13.1",
+          "text": "One last piece. When “I think that” comes before “he”, “she”, “we” or “they”, the word for “that” shrinks and joins on. “I think he works here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e13.2",
+          "text": "je pense qu'il travaille ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l8.e13.3",
+          "text": "“Because” ends with the very same word, so it does this too. “Because she works here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e13.4",
+          "text": "parce qu'elle travaille ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l8.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l8.r07.t",
+        "text": "je pense qu'il travaille ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p42.q",
+        "text": "How would you say “I think she lives in Paris”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p42.a",
+        "text": "Je pense qu'elle habite à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p43.q",
+        "text": "To a stranger. “Do you think he speaks French?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p43.a",
+        "text": "Vous pensez qu'il parle français ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p43.s",
+          "text": "Vous pensez que il parle français ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l8.p43.f1",
+            "text": "Close. Let “that” shrink, so the two words become one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p44.q",
+        "text": "“I have to speak French, because they don't speak English.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p44.a",
+        "text": "Je dois parler français, parce qu'ils ne parlent pas anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p45.q",
+        "text": "“I think we work a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p45.a",
+        "text": "Je pense qu'on travaille beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p46.q",
+        "text": "“I think they live here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p46.a",
+        "text": "Je pense qu'ils habitent ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v14",
+      "type": "review",
+      "ref": "u1l8.p35"
+    },
+    {
+      "id": "u1l8.v15",
+      "type": "review",
+      "ref": "u1l8.p39"
+    },
+    {
+      "id": "u1l8.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l8.e14.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p47.q",
+        "text": "To a stranger. “Can you help me, please? We're looking for the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p47.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ? On cherche le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p48.q",
+        "text": "“They live in Lyon, but they don't work here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p48.a",
+        "text": "Ils habitent à Lyon, mais ils ne travaillent pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p49.q",
+        "text": "“He thinks it's possible, but she thinks it's not realistic.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p49.a",
+        "text": "Il pense que c'est possible, mais elle pense que ce n'est pas réaliste.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.v16",
+      "type": "review",
+      "ref": "u1l8.p42"
+    },
+    {
+      "id": "u1l8.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p50.q",
+        "text": "“They work a lot, and we speak French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p50.a",
+        "text": "Ils travaillent beaucoup, et on parle français.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l8.p50.s",
+          "text": "Ils travaillent beaucoup, et on parle français.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l8.p50.f1",
+            "text": "Lovely. Two groups of people in one sentence, and every verb was right.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l8.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p51.q",
+        "text": "To a friend. “I'd like to talk to you, because I think he's looking for the document.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p51.a",
+        "text": "Je voudrais te parler, parce que je pense qu'il cherche le document.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l8.p51.h",
+        "text": "Take it in two halves. First: “I'd like to talk to you”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l8.v17",
+      "type": "review",
+      "ref": "u1l8.p41"
+    },
+    {
+      "id": "u1l8.v18",
+      "type": "review",
+      "ref": "u1l8.p44"
+    },
+    {
+      "id": "u1l8.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l8.e15.1",
+          "text": "Look at what you can do now. You can talk about him, about her, about them, and about all of us, and most of the time the verb sounds just the same.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l8.e15.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l8.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l8.p52.q",
+        "text": "To a stranger. “We live in Milan, and we speak a little French. And you, do you work here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l8.p52.a",
+        "text": "On habite à Milan, et on parle un peu français. Et vous, vous travaillez ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l8.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l8.e16.1",
+          "text": "That's the end of lesson eight. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson nine.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
