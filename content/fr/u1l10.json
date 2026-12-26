@@ -1,0 +1,1579 @@
+{
+  "id": "u1l10",
+  "title": "Plurals and linking sounds",
+  "steps": [
+    {
+      "id": "u1l10.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l10.e01.1",
+          "text": "Welcome back to lesson ten. Until now, you've talked about one thing at a time. Today, you'll talk about several.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p01.q",
+        "text": "How would you say “she's Italian, and she's looking for the train”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p01.a",
+        "text": "Elle est italienne, et elle cherche le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v01",
+      "type": "review",
+      "ref": "u1l9.p48"
+    },
+    {
+      "id": "u1l10.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p02.q",
+        "text": "“They live in Paris, but they work in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p02.a",
+        "text": "Ils habitent à Paris, mais ils travaillent à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v02",
+      "type": "review",
+      "ref": "u1l9.p20"
+    },
+    {
+      "id": "u1l10.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p03.q",
+        "text": "“I think it's a good question.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p03.a",
+        "text": "Je pense que c'est une bonne question.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v03",
+      "type": "review",
+      "ref": "u1l9.p41"
+    },
+    {
+      "id": "u1l10.e02",
+      "type": "explain",
+      "introduces": [
+        "l'hôtel",
+        "un hôtel"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e02.1",
+          "text": "Good. Let's start with a word you'll need on any trip: “hotel”. The h is silent, so “the hotel” is one smooth word:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e02.2",
+          "text": "l'hôtel",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e02.3",
+          "text": "Now “a hotel”. The n in the little word for “a” wakes up and joins on, just as it does in “we live”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e02.4",
+          "text": "un hôtel à Paris",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r01.t",
+        "text": "un hôtel à Paris",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p04.q",
+        "text": "How would you say “I'm looking for a hotel”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p04.a",
+        "text": "Je cherche un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p05.q",
+        "text": "“I'd like to see the hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p05.a",
+        "text": "Je voudrais voir l'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p06.q",
+        "text": "“We're looking for a hotel in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p06.a",
+        "text": "On cherche un hôtel à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.e03",
+      "type": "explain",
+      "introduces": [
+        "grand",
+        "grande"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e03.1",
+          "text": "Next, “big”. Think of something grand. “Hotel” is in the same family as “document”, so here's “the hotel is big”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e03.2",
+          "text": "l'hôtel est grand",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e03.3",
+          "text": "The d is silent there. With “table”, you hear it. “The table is big”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e03.4",
+          "text": "la table est grande",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e03.5",
+          "text": "And like “small”, it goes before the thing. “A big table”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e03.6",
+          "text": "une grande table",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p07.q",
+        "text": "How would you say “the monument is very big”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p07.a",
+        "text": "Le monument est très grand.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p08.q",
+        "text": "“I'd like a big table, please.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p08.a",
+        "text": "Je voudrais une grande table, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l10.p08.s",
+          "text": "Je voudrais une grand table, s'il vous plaît.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l10.p08.f1",
+            "text": "Nearly. “Table” belongs with “situation”, so let the d be heard.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l10.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p09.q",
+        "text": "“The hotel isn't very big.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p09.a",
+        "text": "L'hôtel n'est pas très grand.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v04",
+      "type": "review",
+      "ref": "u1l10.p04"
+    },
+    {
+      "id": "u1l10.e04",
+      "type": "explain",
+      "introduces": [
+        "cher",
+        "chère"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e04.1",
+          "text": "Now, “expensive”. It's the word French people also use for “dear” at the start of a letter. “It's expensive”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e04.2",
+          "text": "c'est cher",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e04.3",
+          "text": "With “table” or “option”, the spelling changes a little, but the sound doesn't. “The option is expensive”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e04.4",
+          "text": "l'option est chère",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r02.t",
+        "text": "c'est très cher",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p10.q",
+        "text": "How would you say “it's not very expensive”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p10.a",
+        "text": "Ce n'est pas très cher.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p11.q",
+        "text": "“The hotel is a bit expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p11.a",
+        "text": "L'hôtel est un peu cher.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p12.q",
+        "text": "“I think the table is very expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p12.a",
+        "text": "Je pense que la table est très chère.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p13.q",
+        "text": "“Is the hotel very expensive?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p13.a",
+        "text": "L'hôtel est très cher ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v05",
+      "type": "review",
+      "ref": "u1l10.p07"
+    },
+    {
+      "id": "u1l10.e05",
+      "type": "explain",
+      "introduces": [
+        "les documents"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e05.1",
+          "text": "Now for the big step: more than one. First “the document”, then “the documents”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e05.2",
+          "text": "le document",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e05.3",
+          "text": "les documents",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e05.4",
+          "text": "In writing, “documents” has an s at the end, as in English. But it's silent. The only thing you hear is the small word in front, which now ends like the English letter A.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r03.t",
+        "text": "les documents",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p14.q",
+        "text": "How would you say “I have to prepare the documents”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p14.a",
+        "text": "Je dois préparer les documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p15.q",
+        "text": "“We're visiting the monuments.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p15.a",
+        "text": "On visite les monuments.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l10.p15.s",
+          "text": "On visite le monument.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l10.p15.f1",
+            "text": "That's only one monument. Change the small word, because it's the only part people can hear.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l10.e06",
+      "type": "explain",
+      "introduces": [
+        "les situations"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e06.1",
+          "text": "And here's a gift. With more than one, the two families share the same word for “the”. First “the situation”, then “the situations”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e06.2",
+          "text": "la situation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e06.3",
+          "text": "les situations",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p16.q",
+        "text": "How would you say “he's looking for the photos”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p16.a",
+        "text": "Il cherche les photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p17.q",
+        "text": "To a friend. “I want to see the monuments with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p17.a",
+        "text": "Je veux voir les monuments avec toi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p18.q",
+        "text": "To a stranger. “Can you confirm the reservations?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p18.a",
+        "text": "Vous pouvez confirmer les réservations ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v06",
+      "type": "review",
+      "ref": "u1l10.p10"
+    },
+    {
+      "id": "u1l10.e07",
+      "type": "explain",
+      "introduces": [
+        "ils sont",
+        "les documents sont"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e07.1",
+          "text": "To describe several things, or several people, you need “are”. It goes through the nose, and rhymes with the everyday word for “we”. “They're here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e07.2",
+          "text": "ils sont ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e07.3",
+          "text": "And “the documents are here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e07.4",
+          "text": "les documents sont ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e07.5",
+          "text": "There's a silent t at the end. Before a vowel sound, some people let it join the next word. Both ways are fine.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r04.t",
+        "text": "les documents sont ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p19.q",
+        "text": "How would you say “the photos are here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p19.a",
+        "text": "Les photos sont ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p20.q",
+        "text": "“I think they're in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p20.a",
+        "text": "Je pense qu'ils sont à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p21.q",
+        "text": "Two women. “They're in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p21.a",
+        "text": "Elles sont à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p22.q",
+        "text": "“The documents aren't here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p22.a",
+        "text": "Les documents ne sont pas ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p23.q",
+        "text": "“Why aren't they here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p23.a",
+        "text": "Pourquoi ils ne sont pas ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v07",
+      "type": "review",
+      "ref": "u1l10.p15"
+    },
+    {
+      "id": "u1l10.e08",
+      "type": "explain",
+      "introduces": [
+        "importants",
+        "importantes"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e08.1",
+          "text": "Describing words get an s too, and it's just as silent. “The documents are important”, then “the photos are important”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e08.2",
+          "text": "les documents sont importants",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e08.3",
+          "text": "les photos sont importantes",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e08.4",
+          "text": "So when you speak, you just choose between the two forms you already know.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p24.q",
+        "text": "How would you say “the monuments are big”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p24.a",
+        "text": "Les monuments sont grands.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p25.q",
+        "text": "“The tables are small.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p25.a",
+        "text": "Les tables sont petites.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l10.p25.s",
+          "text": "Les tables sont petits.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l10.p25.f1",
+            "text": "Close. “Table” still belongs with “situation”, so let the t be heard.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l10.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p26.q",
+        "text": "“The trains are expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p26.a",
+        "text": "Les trains sont chers.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p27.q",
+        "text": "“The decisions are very important.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p27.a",
+        "text": "Les décisions sont très importantes.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v08",
+      "type": "review",
+      "ref": "u1l10.p18"
+    },
+    {
+      "id": "u1l10.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p28.q",
+        "text": "How would you say “they're Italian”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p28.a",
+        "text": "Ils sont italiens.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p29.q",
+        "text": "“They're tired, because they work a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p29.a",
+        "text": "Ils sont fatigués, parce qu'ils travaillent beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p30.q",
+        "text": "Two women. “They're very happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p30.a",
+        "text": "Elles sont très contentes.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v09",
+      "type": "review",
+      "ref": "u1l10.p20"
+    },
+    {
+      "id": "u1l10.e09",
+      "type": "explain",
+      "introduces": [
+        "les hôtels"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e09.1",
+          "text": "Now, a sound that makes French flow. You know how the silent s wakes up as a z in the polite “you are here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e09.2",
+          "text": "vous êtes ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e09.3",
+          "text": "The small word for “the” does the same before a vowel sound. “The hotels”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e09.4",
+          "text": "les hôtels",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e09.5",
+          "text": "That z sits between the two words, and it tells everyone there's more than one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r05.t",
+        "text": "les hôtels sont ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p31.q",
+        "text": "How would you say “the hotels are very big”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p31.a",
+        "text": "Les hôtels sont très grands.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p32.q",
+        "text": "“The options are practical.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p32.a",
+        "text": "Les options sont pratiques.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p33.q",
+        "text": "“The hotels aren't expensive in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p33.a",
+        "text": "Les hôtels ne sont pas chers à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v10",
+      "type": "review",
+      "ref": "u1l10.p25"
+    },
+    {
+      "id": "u1l10.e10",
+      "type": "explain",
+      "introduces": [
+        "un ami",
+        "les amis"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e10.1",
+          "text": "Another word that starts with a vowel is “friend”. It's a cousin of “amicable”. First “a friend”, with the n waking up, then “the friends”, with the z:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e10.2",
+          "text": "un ami",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e10.3",
+          "text": "les amis",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r06.t",
+        "text": "les amis sont ici",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p34.q",
+        "text": "How would you say “I'd like to invite a friend”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p34.a",
+        "text": "Je voudrais inviter un ami.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p35.q",
+        "text": "“The friends live in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p35.a",
+        "text": "Les amis habitent à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p36.q",
+        "text": "“The friends aren't Italian.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p36.a",
+        "text": "Les amis ne sont pas italiens.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v11",
+      "type": "review",
+      "ref": "u1l10.p31"
+    },
+    {
+      "id": "u1l10.e11",
+      "type": "explain",
+      "introduces": [
+        "des documents"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e11.1",
+          "text": "One more small word. You know “a document”. Now listen to “some documents”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e11.2",
+          "text": "un document",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e11.3",
+          "text": "des documents",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l10.e11.4",
+          "text": "It rhymes with the word for “the” that you've just learned, and it works for both families.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e11.5",
+          "text": "English often leaves “some” out, as in “I'm looking for documents”. French keeps the small word:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e11.6",
+          "text": "je cherche des documents",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r07.t",
+        "text": "je cherche des documents",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p37.q",
+        "text": "How would you say “I'd like to see some photos”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p37.a",
+        "text": "Je voudrais voir des photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p38.q",
+        "text": "“He's preparing some documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p38.a",
+        "text": "Il prépare des documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p39.q",
+        "text": "“She's looking for solutions.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p39.a",
+        "text": "Elle cherche des solutions.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l10.p39.s",
+          "text": "Elle cherche solutions.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l10.p39.f1",
+            "text": "Almost. English can leave the small word out here, but French needs it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l10.v12",
+      "type": "review",
+      "ref": "u1l10.p22"
+    },
+    {
+      "id": "u1l10.e12",
+      "type": "explain",
+      "introduces": [
+        "des amis"
+      ],
+      "lines": [
+        {
+          "id": "u1l10.e12.1",
+          "text": "You can guess what happens before a vowel sound. The z comes back. “Some friends”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e12.2",
+          "text": "des amis",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.r08",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l10.r08.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l10.r08.t",
+        "text": "je voudrais inviter des amis",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p40.q",
+        "text": "How would you say “we're looking for hotels in Paris”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p40.a",
+        "text": "On cherche des hôtels à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p41.q",
+        "text": "Two women. “They're visiting hotels in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p41.a",
+        "text": "Elles visitent des hôtels à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p42.q",
+        "text": "“She's organizing activities in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p42.a",
+        "text": "Elle organise des activités à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p43.q",
+        "text": "“I'd like to speak French with some friends.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p43.a",
+        "text": "Je voudrais parler français avec des amis.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.v13",
+      "type": "review",
+      "ref": "u1l10.p29"
+    },
+    {
+      "id": "u1l10.v14",
+      "type": "review",
+      "ref": "u1l10.p32"
+    },
+    {
+      "id": "u1l10.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l10.e13.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p44.q",
+        "text": "“They're in Paris, and they're looking for a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p44.a",
+        "text": "Ils sont à Paris, et ils cherchent un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p45.q",
+        "text": "To a stranger. “Do you think the hotels are expensive here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p45.a",
+        "text": "Vous pensez que les hôtels sont chers ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p46.q",
+        "text": "“The documents are here, but I'm looking for some photos too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p46.a",
+        "text": "Les documents sont ici, mais je cherche des photos aussi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Les documents sont ici, mais je cherche aussi des photos."
+      ]
+    },
+    {
+      "id": "u1l10.v15",
+      "type": "review",
+      "ref": "u1l10.p33"
+    },
+    {
+      "id": "u1l10.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p47.q",
+        "text": "“I can't take the train, because the trains are very expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p47.a",
+        "text": "Je ne peux pas prendre le train, parce que les trains sont très chers.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p48.q",
+        "text": "“The hotels are very expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p48.a",
+        "text": "Les hôtels sont très chers.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l10.p48.s",
+          "text": "Les hôtels sont très chers.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l10.p48.f1",
+            "text": "Lovely. That z in the middle makes it sound really French.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l10.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p49.q",
+        "text": "To a friend. “I'd like to visit the monuments with you, but I have to prepare some documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p49.a",
+        "text": "Je voudrais visiter les monuments avec toi, mais je dois préparer des documents.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l10.p49.h",
+        "text": "Take it in two halves. First: “I'd like to visit the monuments with you”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l10.v16",
+      "type": "review",
+      "ref": "u1l10.p30"
+    },
+    {
+      "id": "u1l10.v17",
+      "type": "review",
+      "ref": "u1l10.p43"
+    },
+    {
+      "id": "u1l10.v18",
+      "type": "review",
+      "ref": "u1l10.p23"
+    },
+    {
+      "id": "u1l10.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l10.e14.1",
+          "text": "Look at what you can do now. You can talk about one thing or many, and you know where to listen for the difference: in the small word at the front.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l10.e14.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l10.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l10.p50.q",
+        "text": "To a stranger. “Can you help me, please? I'm looking for a hotel, but the hotels are very expensive here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l10.p50.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ? Je cherche un hôtel, mais les hôtels sont très chers ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l10.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l10.e15.1",
+          "text": "That's the end of lesson ten. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson eleven.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

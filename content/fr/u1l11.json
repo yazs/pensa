@@ -1,0 +1,1520 @@
+{
+  "id": "u1l11",
+  "title": "I have, there is",
+  "steps": [
+    {
+      "id": "u1l11.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l11.e01.1",
+          "text": "Welcome back to lesson eleven. Today, you'll say what you have, what you don't have, and what there is around you. It's just what you need when you arrive at a hotel.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p01.q",
+        "text": "How would you say “I think the hotels are expensive in Paris”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p01.a",
+        "text": "Je pense que les hôtels sont chers à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v01",
+      "type": "review",
+      "ref": "u1l10.p40"
+    },
+    {
+      "id": "u1l11.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p02.q",
+        "text": "“She's looking for some documents, and she isn't very happy.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p02.a",
+        "text": "Elle cherche des documents, et elle n'est pas très contente.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v02",
+      "type": "review",
+      "ref": "u1l10.p20"
+    },
+    {
+      "id": "u1l11.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p03.q",
+        "text": "To a stranger. “Can you help me? I'm looking for a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p03.a",
+        "text": "Vous pouvez m'aider ? Je cherche un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v03",
+      "type": "review",
+      "ref": "u1l10.p18"
+    },
+    {
+      "id": "u1l11.e02",
+      "type": "explain",
+      "introduces": [
+        "j'ai"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e02.1",
+          "text": "Good. Now, “I have”. The verb starts with a vowel sound, so “I” shrinks and joins on. “I have a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e02.2",
+          "text": "j'ai une réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e02.3",
+          "text": "The two words become one short sound. It rhymes with the small word for “the” in “the documents”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r01.t",
+        "text": "j'ai une réservation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p04.q",
+        "text": "How would you say “I have a question”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p04.a",
+        "text": "J'ai une question.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p05.q",
+        "text": "“I have some photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p05.a",
+        "text": "J'ai des photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p06.q",
+        "text": "“I have the documents here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p06.a",
+        "text": "J'ai les documents ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p07.q",
+        "text": "“I have a friend in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p07.a",
+        "text": "J'ai un ami à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e03",
+      "type": "explain",
+      "introduces": [
+        "tu as"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e03.1",
+          "text": "To a friend, “you have” is a different little verb. It's one open vowel, and the s at the end is silent. “You have a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e03.2",
+          "text": "tu as une réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e03.3",
+          "text": "Let your voice rise, and you're asking, “do you have a reservation?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e03.4",
+          "text": "tu as une réservation ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p08.q",
+        "text": "To a friend. How would you say “do you have a question?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p08.a",
+        "text": "Tu as une question ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p09.q",
+        "text": "To a friend. “You have a good solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p09.a",
+        "text": "Tu as une bonne solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p10.q",
+        "text": "To a friend. “Do you have the photos with you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p10.a",
+        "text": "Tu as les photos avec toi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e04",
+      "type": "explain",
+      "introduces": [
+        "vous avez"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e04.1",
+          "text": "To a stranger, the verb ends like “you speak” and “you live”. And the silent s wakes up as a z, right in the middle. “You have a table”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e04.2",
+          "text": "vous avez une table",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r02.t",
+        "text": "vous avez une table ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p11.q",
+        "text": "To a stranger. How would you say “do you have a reservation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p11.a",
+        "text": "Vous avez une réservation ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p12.q",
+        "text": "To a stranger. “Do you have a big table, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p12.a",
+        "text": "Vous avez une grande table, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v04",
+      "type": "review",
+      "ref": "u1l11.p04"
+    },
+    {
+      "id": "u1l11.e05",
+      "type": "explain",
+      "introduces": [
+        "vous avez des photos ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e05.1",
+          "text": "In a question, English often says “any”. French simply keeps its word for “some”. “Do you have any photos?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e05.2",
+          "text": "vous avez des photos ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p13.q",
+        "text": "To a stranger. How would you say “do you have any documents?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p13.a",
+        "text": "Vous avez des documents ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p14.q",
+        "text": "To a friend. “Do you have any friends in Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p14.a",
+        "text": "Tu as des amis à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e06",
+      "type": "explain",
+      "introduces": [
+        "il a",
+        "elle a"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e06.1",
+          "text": "Now “he has” and “she has”. The verb sounds just as it does with a friend. It's that one open vowel. “He has a reservation”, then “she has a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e06.2",
+          "text": "il a une réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e06.3",
+          "text": "elle a une réservation",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p15.q",
+        "text": "How would you say “she has a question”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p15.a",
+        "text": "Elle a une question.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p16.q",
+        "text": "“He has a friend in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p16.a",
+        "text": "Il a un ami à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p17.q",
+        "text": "“I think she has the documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p17.a",
+        "text": "Je pense qu'elle a les documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v05",
+      "type": "review",
+      "ref": "u1l11.p10"
+    },
+    {
+      "id": "u1l11.e07",
+      "type": "explain",
+      "introduces": [
+        "on a"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e07.1",
+          "text": "“We have” uses the same verb again. The n in “we” wakes up and joins on, just as it does in “we live”. “We have a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e07.2",
+          "text": "on a une réservation",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p18.q",
+        "text": "How would you say “we have a small table”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p18.a",
+        "text": "On a une petite table.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p19.q",
+        "text": "“We have friends in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p19.a",
+        "text": "On a des amis à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e08",
+      "type": "explain",
+      "introduces": [
+        "ils ont"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e08.1",
+          "text": "“They have” is a new one. It goes through the nose, and there's a z in front of it. “They have a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e08.2",
+          "text": "ils ont une réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e08.3",
+          "text": "Be careful, because “they are” is very close. Listen for the difference. First “they are here”, with an s sound, then “they have a table”, with a z:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e08.4",
+          "text": "ils sont ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e08.5",
+          "text": "ils ont une table",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r03.1",
+          "text": "Say it after the French voice, with a clear z.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r03.t",
+        "text": "ils ont une réservation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p20.q",
+        "text": "How would you say “they have a question”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p20.a",
+        "text": "Ils ont une question.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l11.p20.s",
+          "text": "Ils sont une question.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l11.p20.f1",
+            "text": "Careful. That s sound means “they are”. For “they have”, let it buzz like a z.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l11.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p21.q",
+        "text": "Two women. “They have the photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p21.a",
+        "text": "Elles ont les photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p22.q",
+        "text": "“They're Italian, and they have a friend in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p22.a",
+        "text": "Ils sont italiens, et ils ont un ami à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v06",
+      "type": "review",
+      "ref": "u1l11.p11"
+    },
+    {
+      "id": "u1l11.e09",
+      "type": "explain",
+      "introduces": [
+        "un problème"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e09.1",
+          "text": "Here's a word you'd rather not need: “problem”. It looks as if it belongs with “situation”, but it belongs with “document”. So “a problem” is:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e09.2",
+          "text": "un problème",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p23.q",
+        "text": "How would you say “I have a problem”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p23.a",
+        "text": "J'ai un problème.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l11.p23.s",
+          "text": "J'ai une problème.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l11.p23.f1",
+            "text": "So close. “Problem” goes with “document”, so use the other word for “a”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l11.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p24.q",
+        "text": "“We have a small problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p24.a",
+        "text": "On a un petit problème.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e10",
+      "type": "explain",
+      "introduces": [
+        "il y a"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e10.1",
+          "text": "Now for one of the most useful phrases in French. “There is” is three tiny words that run together. “There's a problem”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e10.2",
+          "text": "il y a un problème",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e10.3",
+          "text": "And it never changes. “There are” is exactly the same. “There are some hotels here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e10.4",
+          "text": "il y a des hôtels ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r04.1",
+          "text": "Say it after the French voice, all in one go.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r04.t",
+        "text": "il y a un problème",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p25.q",
+        "text": "How would you say “there's a hotel here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p25.a",
+        "text": "Il y a un hôtel ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p26.q",
+        "text": "To a stranger. “There are some documents for you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p26.a",
+        "text": "Il y a des documents pour vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p27.q",
+        "text": "“There's a problem with the reservation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p27.a",
+        "text": "Il y a un problème avec la réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v07",
+      "type": "review",
+      "ref": "u1l11.p20"
+    },
+    {
+      "id": "u1l11.e11",
+      "type": "explain",
+      "introduces": [
+        "il y a un problème ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e11.1",
+          "text": "To ask “is there” or “are there”, just let your voice rise. “Is there a problem?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e11.2",
+          "text": "il y a un problème ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p28.q",
+        "text": "How would you say “is there a hotel here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p28.a",
+        "text": "Il y a un hôtel ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p29.q",
+        "text": "“Are there any monuments in Lyon?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p29.a",
+        "text": "Il y a des monuments à Lyon ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p30.q",
+        "text": "“Is there a train now?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p30.a",
+        "text": "Il y a un train maintenant ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v08",
+      "type": "review",
+      "ref": "u1l11.p23"
+    },
+    {
+      "id": "u1l11.e12",
+      "type": "explain",
+      "introduces": [
+        "je n'ai pas de",
+        "pas de"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e12.1",
+          "text": "Next, what you don't have. Wrap the two little words around the verb, as always. But something else happens. After “not”, the word for “a” turns into one tiny word. “I don't have a reservation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e12.2",
+          "text": "je n'ai pas de réservation",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e12.3",
+          "text": "That tiny word rhymes with “the” in “the document”. It works for both families.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r05.t",
+        "text": "je n'ai pas de réservation",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p31.q",
+        "text": "How would you say “I don't have a table”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p31.a",
+        "text": "Je n'ai pas de table.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l11.p31.s",
+          "text": "Je n'ai pas une table.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l11.p31.f1",
+            "text": "Good try. After “not”, the word for “a” has to change to that tiny word.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l11.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p32.q",
+        "text": "“She doesn't have a document.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p32.a",
+        "text": "Elle n'a pas de document.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p33.q",
+        "text": "To a stranger. “Don't you have a reservation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p33.a",
+        "text": "Vous n'avez pas de réservation ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e13",
+      "type": "explain",
+      "introduces": [
+        "pas de photos"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e13.1",
+          "text": "“Some” and “any” turn into the very same word. “I don't have any photos”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e13.2",
+          "text": "je n'ai pas de photos",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p34.q",
+        "text": "How would you say “we don't have any documents”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p34.a",
+        "text": "On n'a pas de documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p35.q",
+        "text": "“They don't have any questions.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p35.a",
+        "text": "Ils n'ont pas de questions.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v09",
+      "type": "review",
+      "ref": "u1l11.p26"
+    },
+    {
+      "id": "u1l11.e14",
+      "type": "explain",
+      "introduces": [
+        "pas d'hôtel"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e14.1",
+          "text": "Before a vowel sound, that tiny word shrinks and joins on. “I don't have a hotel”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e14.2",
+          "text": "je n'ai pas d'hôtel",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p36.q",
+        "text": "How would you say “he doesn't have any friends here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p36.a",
+        "text": "Il n'a pas d'amis ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p37.q",
+        "text": "“We don't have a hotel in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p37.a",
+        "text": "On n'a pas d'hôtel à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e15",
+      "type": "explain",
+      "introduces": [
+        "il n'y a pas de"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e15.1",
+          "text": "Put the two ideas together, and you can say what isn't there. “There isn't a problem”, or “there's no problem”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e15.2",
+          "text": "il n'y a pas de problème",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l11.e15.3",
+          "text": "English has two ways to say it. French has just this one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l11.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l11.r06.t",
+        "text": "il n'y a pas de problème",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p38.q",
+        "text": "How would you say “there's no train”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p38.a",
+        "text": "Il n'y a pas de train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p39.q",
+        "text": "“There aren't any monuments here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p39.a",
+        "text": "Il n'y a pas de monuments ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p40.q",
+        "text": "“There's no hotel here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p40.a",
+        "text": "Il n'y a pas d'hôtel ici.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l11.p40.s",
+          "text": "Il n'y a pas d'hôtel ici.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l11.p40.f1",
+            "text": "Exactly. You even joined the tiny word to “hotel”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l11.v10",
+      "type": "review",
+      "ref": "u1l11.p31"
+    },
+    {
+      "id": "u1l11.e16",
+      "type": "explain",
+      "introduces": [
+        "je n'ai pas le document"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e16.1",
+          "text": "One thing stays as it is. The word for “the” never changes after “not”. “I don't have the document”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e16.2",
+          "text": "je n'ai pas le document",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p41.q",
+        "text": "How would you say “I don't have the photos”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p41.a",
+        "text": "Je n'ai pas les photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p42.q",
+        "text": "“He doesn't have the reservation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p42.a",
+        "text": "Il n'a pas la réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v11",
+      "type": "review",
+      "ref": "u1l11.p27"
+    },
+    {
+      "id": "u1l11.e17",
+      "type": "explain",
+      "introduces": [
+        "ce n'est pas un problème"
+      ],
+      "lines": [
+        {
+          "id": "u1l11.e17.1",
+          "text": "And “it's not” is special. You've known it since the beginning, and it keeps the normal word for “a”. “It's not a problem”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e17.2",
+          "text": "ce n'est pas un problème",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p43.q",
+        "text": "How would you say “it's not a hotel”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p43.a",
+        "text": "Ce n'est pas un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p44.q",
+        "text": "“There's no table, but it's not a problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p44.a",
+        "text": "Il n'y a pas de table, mais ce n'est pas un problème.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e18",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l11.e18.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p45.q",
+        "text": "“I have a reservation, but there's a problem with the hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p45.a",
+        "text": "J'ai une réservation, mais il y a un problème avec l'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v12",
+      "type": "review",
+      "ref": "u1l11.p37"
+    },
+    {
+      "id": "u1l11.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p46.q",
+        "text": "“They're tired, and they don't have a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p46.a",
+        "text": "Ils sont fatigués, et ils n'ont pas d'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p47.q",
+        "text": "To a stranger. “Do you have a table for me? I don't have a reservation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p47.a",
+        "text": "Vous avez une table pour moi ? Je n'ai pas de réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p48.q",
+        "text": "“I can't confirm, because I don't have the documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p48.a",
+        "text": "Je ne peux pas confirmer, parce que je n'ai pas les documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v13",
+      "type": "review",
+      "ref": "u1l11.p29"
+    },
+    {
+      "id": "u1l11.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p49.q",
+        "text": "“Is there a problem? I don't have a reservation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p49.a",
+        "text": "Il y a un problème ? Je n'ai pas de réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.v14",
+      "type": "review",
+      "ref": "u1l11.p35"
+    },
+    {
+      "id": "u1l11.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l11.e19.1",
+          "text": "Look at what you can do now. You can walk into a hotel, say what you have and what you don't have, and ask what there is.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l11.e19.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l11.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l11.p50.q",
+        "text": "To a stranger. “Can you help me, please? There's no train now, and we don't have a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l11.p50.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ? Il n'y a pas de train maintenant, et on n'a pas d'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l11.e20",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l11.e20.1",
+          "text": "That's the end of lesson eleven. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson twelve.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

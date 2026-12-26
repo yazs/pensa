@@ -98,6 +98,20 @@
           "summary": "Say what people and things are like: “he is”, “she is”, small, happy, tired, Italian, good. Hear how many of these words change between him and her, and use the right one for things and for yourself.",
           "minutes": 21,
           "file": "u1l9.json"
+        },
+        {
+          "id": "u1l10",
+          "title": "Plurals and linking sounds",
+          "summary": "Talk about more than one thing: “the hotels”, “some friends”, “they are”. Learn “big” and “expensive”, find out why the s is silent, and hear the little z that links words together.",
+          "minutes": 22,
+          "file": "u1l10.json"
+        },
+        {
+          "id": "u1l11",
+          "title": "I have, there is",
+          "summary": "Say what you have and what there is: “I have a reservation”, “do you have a table?”, “is there a problem?”. Then learn the small change French makes after “not”, so you can say “I don't have a reservation”.",
+          "minutes": 22,
+          "file": "u1l11.json"
         }
       ]
     }
