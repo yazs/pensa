@@ -112,6 +112,13 @@
           "summary": "Say what you have and what there is: “I have a reservation”, “do you have a table?”, “is there a problem?”. Then learn the small change French makes after “not”, so you can say “I don't have a reservation”.",
           "minutes": 22,
           "file": "u1l11.json"
+        },
+        {
+          "id": "u1l12",
+          "title": "I need, I'm hungry",
+          "summary": "Say how you feel: hungry, thirsty, hot, cold or in pain, all with “I have”. Then say what you need and what you feel like doing, from “I need a break” to “I don't feel like working”.",
+          "minutes": 21,
+          "file": "u1l12.json"
         }
       ]
     }

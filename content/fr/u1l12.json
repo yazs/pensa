@@ -1,0 +1,1539 @@
+{
+  "id": "u1l12",
+  "title": "I need, I'm hungry",
+  "steps": [
+    {
+      "id": "u1l12.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l12.e01.1",
+          "text": "Welcome back to lesson twelve. Today, you'll say how you feel: hungry, thirsty, cold, or ready for a break. And the best part is that you already know the verb.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p01.q",
+        "text": "How would you say “I have a reservation, but I don't have the documents”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p01.a",
+        "text": "J'ai une réservation, mais je n'ai pas les documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v01",
+      "type": "review",
+      "ref": "u1l11.p22"
+    },
+    {
+      "id": "u1l12.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p02.q",
+        "text": "“There's no train, and they're tired.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p02.a",
+        "text": "Il n'y a pas de train, et ils sont fatigués.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v02",
+      "type": "review",
+      "ref": "u1l11.p36"
+    },
+    {
+      "id": "u1l12.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p03.q",
+        "text": "To a friend. “Can you help me? I have a small problem.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p03.a",
+        "text": "Tu peux m'aider ? J'ai un petit problème.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v03",
+      "type": "review",
+      "ref": "u1l11.p33"
+    },
+    {
+      "id": "u1l12.e02",
+      "type": "explain",
+      "introduces": [
+        "j'ai faim"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e02.1",
+          "text": "Good. Now, in English you are hungry. In French, you have hunger. So “I'm hungry” starts with “I have”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e02.2",
+          "text": "j'ai faim",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e02.3",
+          "text": "The last word goes through the nose, and the m at the end is silent. Think of “famished”, which is a cousin.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l12.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l12.r01.t",
+        "text": "j'ai faim",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p04.q",
+        "text": "How would you say “she's hungry”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p04.a",
+        "text": "Elle a faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p05.q",
+        "text": "To a friend. “Are you hungry?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p05.a",
+        "text": "Tu as faim ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l12.p05.s",
+          "text": "Tu es faim ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l12.p05.f1",
+            "text": "Careful. That one asks what your friend is. In French, you have hunger, so use “you have”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l12.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p06.q",
+        "text": "“They're hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p06.a",
+        "text": "Ils ont faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.e03",
+      "type": "explain",
+      "introduces": [
+        "j'ai très faim"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e03.1",
+          "text": "To say “very hungry” or “a little hungry”, put the small word you know right before it. “I'm very hungry”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e03.2",
+          "text": "j'ai très faim",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p07.q",
+        "text": "How would you say “I'm a little hungry”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p07.a",
+        "text": "J'ai un peu faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p08.q",
+        "text": "“We're very hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p08.a",
+        "text": "On a très faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.e04",
+      "type": "explain",
+      "introduces": [
+        "je n'ai pas faim"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e04.1",
+          "text": "Now, “I'm not hungry”. Wrap the two little words around the verb, and add nothing else. There was no “a” or “some” to change:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e04.2",
+          "text": "je n'ai pas faim",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p09.q",
+        "text": "How would you say “he's not hungry”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p09.a",
+        "text": "Il n'a pas faim.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l12.p09.s",
+          "text": "Il n'a pas de faim.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l12.p09.f1",
+            "text": "Nearly. You don't need that tiny word here. Hunger comes straight after “not”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l12.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p10.q",
+        "text": "“I'm not very hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p10.a",
+        "text": "Je n'ai pas très faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p11.q",
+        "text": "To a friend. “Why aren't you hungry?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p11.a",
+        "text": "Pourquoi tu n'as pas faim ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v04",
+      "type": "review",
+      "ref": "u1l12.p05"
+    },
+    {
+      "id": "u1l12.e05",
+      "type": "explain",
+      "introduces": [
+        "j'ai soif"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e05.1",
+          "text": "“Thirsty” works in just the same way. This time, you do hear the last letter, an f. “I'm thirsty”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e05.2",
+          "text": "j'ai soif",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l12.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l12.r02.t",
+        "text": "j'ai très soif",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p12.q",
+        "text": "To a stranger. How would you say “are you thirsty?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p12.a",
+        "text": "Vous avez soif ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p13.q",
+        "text": "“I'm not hungry, but I'm thirsty.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p13.a",
+        "text": "Je n'ai pas faim, mais j'ai soif.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p14.q",
+        "text": "“He's hungry and thirsty.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p14.a",
+        "text": "Il a faim et soif.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il a faim et il a soif."
+      ]
+    },
+    {
+      "id": "u1l12.e06",
+      "type": "explain",
+      "introduces": [
+        "j'ai froid"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e06.1",
+          "text": "Next, “cold”. When a person feels cold, French says they have cold. “I'm cold”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e06.2",
+          "text": "j'ai froid",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e06.3",
+          "text": "The d at the end is silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p15.q",
+        "text": "How would you say “she's very cold”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p15.a",
+        "text": "Elle a très froid.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p16.q",
+        "text": "To a friend. “Aren't you cold?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p16.a",
+        "text": "Tu n'as pas froid ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p17.q",
+        "text": "“They're tired, and they're cold.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p17.a",
+        "text": "Ils sont fatigués, et ils ont froid.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l12.p17.h",
+        "text": "You are tired, but you have cold. So you need two different verbs.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l12.v05",
+      "type": "review",
+      "ref": "u1l12.p04"
+    },
+    {
+      "id": "u1l12.e07",
+      "type": "explain",
+      "introduces": [
+        "j'ai chaud"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e07.1",
+          "text": "And the opposite, “hot”. It sounds a lot like the English word “show”. The d is silent here too. “I'm hot”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e07.2",
+          "text": "j'ai chaud",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p18.q",
+        "text": "How would you say “we're hot”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p18.a",
+        "text": "On a chaud.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p19.q",
+        "text": "“I'm cold, but he's hot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p19.a",
+        "text": "J'ai froid, mais il a chaud.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p20.q",
+        "text": "“I think she's hot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p20.a",
+        "text": "Je pense qu'elle a chaud.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p21.q",
+        "text": "To a stranger. “Are you hot?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p21.a",
+        "text": "Vous avez chaud ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l12.p21.s",
+          "text": "Vous avez chaud ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l12.p21.f1",
+            "text": "Very good. You even let the z join the two words.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l12.v06",
+      "type": "review",
+      "ref": "u1l12.p13"
+    },
+    {
+      "id": "u1l12.e08",
+      "type": "explain",
+      "introduces": [
+        "j'ai mal"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e08.1",
+          "text": "One more like that. The next word is hidden in “malfunction”. It says that something hurts. “I'm in pain”, or simply “it hurts”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e08.2",
+          "text": "j'ai mal",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e08.3",
+          "text": "The person who feels it comes first, so for “it hurts”, French says “I have”. Point to the place, and you can say “it hurts here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e08.4",
+          "text": "j'ai mal ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p22.q",
+        "text": "You're hurt. How would you say “it hurts here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p22.a",
+        "text": "J'ai mal ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p23.q",
+        "text": "“She's in pain.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p23.a",
+        "text": "Elle a mal.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p24.q",
+        "text": "To a friend. “Are you in pain?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p24.a",
+        "text": "Tu as mal ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v07",
+      "type": "review",
+      "ref": "u1l12.p17"
+    },
+    {
+      "id": "u1l12.e09",
+      "type": "explain",
+      "introduces": [
+        "j'ai besoin de toi"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e09.1",
+          "text": "Now for a really useful one: “need”. In French, you have need of something. To a friend, “I need you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e09.2",
+          "text": "j'ai besoin de toi",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e09.3",
+          "text": "The middle word ends through the nose. After it comes a tiny word that means “of”. You know its sound from “I don't have a table”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l12.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l12.r03.t",
+        "text": "j'ai besoin de toi",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p25.q",
+        "text": "To a stranger. How would you say “I need you”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p25.a",
+        "text": "J'ai besoin de vous.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p26.q",
+        "text": "To a friend. “She needs you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p26.a",
+        "text": "Elle a besoin de toi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p27.q",
+        "text": "To a friend. “Do you need me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p27.a",
+        "text": "Tu as besoin de moi ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.e10",
+      "type": "explain",
+      "introduces": [
+        "j'ai besoin de travailler"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e10.1",
+          "text": "To say what you need to do, just add the verb. “I need to work”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e10.2",
+          "text": "j'ai besoin de travailler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p28.q",
+        "text": "How would you say “I need to speak French”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p28.a",
+        "text": "J'ai besoin de parler français.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l12.p28.s",
+          "text": "J'ai besoin parler français.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l12.p28.f1",
+            "text": "Almost. Keep the tiny word for “of” between “need” and the verb.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l12.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p29.q",
+        "text": "To a stranger. “Do you need to see the documents?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p29.a",
+        "text": "Vous avez besoin de voir les documents ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p30.q",
+        "text": "“They need to take the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p30.a",
+        "text": "Ils ont besoin de prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v08",
+      "type": "review",
+      "ref": "u1l12.p22"
+    },
+    {
+      "id": "u1l12.e11",
+      "type": "explain",
+      "introduces": [
+        "une pause",
+        "j'ai besoin d'une pause"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e11.1",
+          "text": "Here's something everybody needs: “a break”. Think of the English word “pause”. It belongs with “situation”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e11.2",
+          "text": "une pause",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e11.3",
+          "text": "Now put it after “need”. Before a vowel sound, the tiny word shrinks and joins on, as always. “I need a break”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e11.4",
+          "text": "j'ai besoin d'une pause",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l12.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l12.r04.t",
+        "text": "j'ai besoin d'une pause",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p31.q",
+        "text": "How would you say “we need a break”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p31.a",
+        "text": "On a besoin d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p32.q",
+        "text": "To a stranger. “Do you need a break?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p32.a",
+        "text": "Vous avez besoin d'une pause ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p33.q",
+        "text": "“I need a hotel in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p33.a",
+        "text": "J'ai besoin d'un hôtel à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p34.q",
+        "text": "“He needs a solution.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p34.a",
+        "text": "Il a besoin d'une solution.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p35.q",
+        "text": "“She needs to organize a presentation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p35.a",
+        "text": "Elle a besoin d'organiser une présentation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v09",
+      "type": "review",
+      "ref": "u1l12.p27"
+    },
+    {
+      "id": "u1l12.e12",
+      "type": "explain",
+      "introduces": [
+        "je n'ai pas besoin de réserver"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e12.1",
+          "text": "You can now say what you don't need to do. “I don't need to reserve”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e12.2",
+          "text": "je n'ai pas besoin de réserver",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p36.q",
+        "text": "How would you say “we don't need to work now”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p36.a",
+        "text": "On n'a pas besoin de travailler maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p37.q",
+        "text": "To a friend. “You don't need to confirm.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p37.a",
+        "text": "Tu n'as pas besoin de confirmer.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p38.q",
+        "text": "“He doesn't need to speak English.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p38.a",
+        "text": "Il n'a pas besoin de parler anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p39.q",
+        "text": "“I don't need a break.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p39.a",
+        "text": "Je n'ai pas besoin d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je n'ai pas besoin de pause."
+      ]
+    },
+    {
+      "id": "u1l12.v10",
+      "type": "review",
+      "ref": "u1l12.p28"
+    },
+    {
+      "id": "u1l12.e13",
+      "type": "explain",
+      "introduces": [
+        "j'ai envie de"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e13.1",
+          "text": "Last new idea: what you feel like. It works just like “need”, with the same tiny word. It's a cousin of “envy”, but there's nothing jealous about it. “I feel like a break”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e13.2",
+          "text": "j'ai envie d'une pause",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l12.e13.3",
+          "text": "English says “I feel like working”. French uses the plain verb, as if you said “to work”. “I feel like visiting Paris”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e13.4",
+          "text": "j'ai envie de visiter Paris",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l12.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l12.r05.t",
+        "text": "j'ai envie de visiter Paris",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p40.q",
+        "text": "How would you say “I feel like speaking French”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p40.a",
+        "text": "J'ai envie de parler français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p41.q",
+        "text": "Two women. “They feel like a break.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p41.a",
+        "text": "Elles ont envie d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p42.q",
+        "text": "How would you say “I don't feel like working”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p42.a",
+        "text": "Je n'ai pas envie de travailler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p43.q",
+        "text": "To a friend. “Do you feel like visiting the monuments?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p43.a",
+        "text": "Tu as envie de visiter les monuments ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p44.q",
+        "text": "“She feels like inviting some friends.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p44.a",
+        "text": "Elle a envie d'inviter des amis.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v11",
+      "type": "review",
+      "ref": "u1l12.p31"
+    },
+    {
+      "id": "u1l12.e14",
+      "type": "explain",
+      "introduces": [
+        "j'ai besoin de te parler"
+      ],
+      "lines": [
+        {
+          "id": "u1l12.e14.1",
+          "text": "The short words for “me”, “you” and “it” still go right before the second verb. To a friend, “I need to talk to you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e14.2",
+          "text": "j'ai besoin de te parler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p45.q",
+        "text": "To a friend. How would you say “I feel like calling you”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p45.a",
+        "text": "J'ai envie de t'appeler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p46.q",
+        "text": "“I don't feel like doing it.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p46.a",
+        "text": "Je n'ai pas envie de le faire.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p47.q",
+        "text": "The document. “I need to see it now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p47.a",
+        "text": "J'ai besoin de le voir maintenant.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "after": [
+        {
+          "id": "u1l12.p47.n1",
+          "text": "The two short words stay separate there, because the second one means “it”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.v12",
+      "type": "review",
+      "ref": "u1l12.p37"
+    },
+    {
+      "id": "u1l12.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l12.e15.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p48.q",
+        "text": "“I'm cold, and I don't feel like visiting the monument.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p48.a",
+        "text": "J'ai froid, et je n'ai pas envie de visiter le monument.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p49.q",
+        "text": "To a stranger. “Can you help me, please? It hurts here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p49.a",
+        "text": "Vous pouvez m'aider, s'il vous plaît ? J'ai mal ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v13",
+      "type": "review",
+      "ref": "u1l12.p33"
+    },
+    {
+      "id": "u1l12.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p50.q",
+        "text": "“He's tired, he's in pain, and he needs a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p50.a",
+        "text": "Il est fatigué, il a mal, et il a besoin d'un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p51.q",
+        "text": "“They need a break, because they work a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p51.a",
+        "text": "Ils ont besoin d'une pause, parce qu'ils travaillent beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p52.q",
+        "text": "“We're hungry, but there's no table.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p52.a",
+        "text": "On a faim, mais il n'y a pas de table.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v14",
+      "type": "review",
+      "ref": "u1l12.p44"
+    },
+    {
+      "id": "u1l12.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p53.q",
+        "text": "“I'd like to invite some friends, but they don't feel like speaking French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p53.a",
+        "text": "Je voudrais inviter des amis, mais ils n'ont pas envie de parler français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p54.q",
+        "text": "“I'm hungry, and I need a break.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p54.a",
+        "text": "J'ai faim, et j'ai besoin d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l12.v15",
+      "type": "review",
+      "ref": "u1l12.p11"
+    },
+    {
+      "id": "u1l12.v16",
+      "type": "review",
+      "ref": "u1l12.p15"
+    },
+    {
+      "id": "u1l12.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l12.e16.1",
+          "text": "Look at what you can do now. You can say how you feel, what you need, and what you feel like doing, all with one small verb.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l12.e16.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l12.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l12.p55.q",
+        "text": "To a friend. “I'm very thirsty, and I don't feel like working now. Do you need a break too?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l12.p55.a",
+        "text": "J'ai très soif, et je n'ai pas envie de travailler maintenant. Tu as besoin d'une pause aussi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'ai très soif, et je n'ai pas envie de travailler maintenant. Tu as aussi besoin d'une pause ?"
+      ]
+    },
+    {
+      "id": "u1l12.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l12.e17.1",
+          "text": "That's the end of lesson twelve. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson thirteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
