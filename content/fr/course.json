@@ -119,6 +119,13 @@
           "summary": "Say how you feel: hungry, thirsty, hot, cold or in pain, all with “I have”. Then say what you need and what you feel like doing, from “I need a break” to “I don't feel like working”.",
           "minutes": 21,
           "file": "u1l12.json"
+        },
+        {
+          "id": "u1l13",
+          "title": "Question words",
+          "summary": "Ask what, where, when, how, how much and who. One small phrase does most of the work, so you can say “what do you want to do?”, “where is the hotel?” and “how much is it?”.",
+          "minutes": 22,
+          "file": "u1l13.json"
         }
       ]
     }

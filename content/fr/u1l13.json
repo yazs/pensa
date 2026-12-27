@@ -1,0 +1,1591 @@
+{
+  "id": "u1l13",
+  "title": "Question words",
+  "steps": [
+    {
+      "id": "u1l13.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l13.e01.1",
+          "text": "Welcome back to lesson thirteen. Today is all about questions: what, where, when, how, how much and who. One small phrase does most of the work.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p01.q",
+        "text": "How would you say “I'm thirsty, and I need a break”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p01.a",
+        "text": "J'ai soif, et j'ai besoin d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v01",
+      "type": "review",
+      "ref": "u1l7.p41"
+    },
+    {
+      "id": "u1l13.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p02.q",
+        "text": "To a friend. “Why are you tired? Do you work a lot?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p02.a",
+        "text": "Pourquoi tu es fatigué ? Tu travailles beaucoup ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Pourquoi tu es fatiguée ? Tu travailles beaucoup ?"
+      ]
+    },
+    {
+      "id": "u1l13.v02",
+      "type": "review",
+      "ref": "u1l10.p23"
+    },
+    {
+      "id": "u1l13.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p03.q",
+        "text": "“She has some friends in Lyon, but they don't speak English.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p03.a",
+        "text": "Elle a des amis à Lyon, mais ils ne parlent pas anglais.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v03",
+      "type": "review",
+      "ref": "u1l12.p30"
+    },
+    {
+      "id": "u1l13.e02",
+      "type": "explain",
+      "introduces": [
+        "est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e02.1",
+          "text": "Good. Until now, you've asked questions just by letting your voice rise. That's still right. But French also has a small phrase that says, “here comes a question”. Listen to the start of “do you have a table?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e02.2",
+          "text": "est-ce que vous avez une table ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l13.e02.3",
+          "text": "It looks long on paper, but it's quick to say. The beginning rhymes with “desk”, and there's a very light vowel at the end. After it comes a normal sentence, and no word changes place.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r01.t",
+        "text": "est-ce que vous avez une table ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.e03",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l13.e03.1",
+          "text": "For the next few, start with that question phrase.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p04.q",
+        "text": "To a stranger. How would you say “do you speak English?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p04.a",
+        "text": "Est-ce que vous parlez anglais ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Vous parlez anglais ?"
+      ]
+    },
+    {
+      "id": "u1l13.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p05.q",
+        "text": "To a friend. “Do you have the documents?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p05.a",
+        "text": "Est-ce que tu as les documents ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu as les documents ?"
+      ]
+    },
+    {
+      "id": "u1l13.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p06.q",
+        "text": "“Can I take a photo here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p06.a",
+        "text": "Est-ce que je peux prendre une photo ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je peux prendre une photo ici ?"
+      ]
+    },
+    {
+      "id": "u1l13.e04",
+      "type": "explain",
+      "introduces": [
+        "est-ce qu'il"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e04.1",
+          "text": "Before a vowel sound, the end of the phrase shrinks and joins on, as you'd expect. “Does he live here?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e04.2",
+          "text": "est-ce qu'il habite ici ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p07.q",
+        "text": "How would you say “does she work in Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p07.a",
+        "text": "Est-ce qu'elle travaille à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Elle travaille à Paris ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l13.p07.s",
+          "text": "Est-ce que elle travaille à Paris ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l13.p07.f1",
+            "text": "Nearly. Before “she”, the question phrase has to shrink and join on.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p08.q",
+        "text": "“Is there a hotel here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p08.a",
+        "text": "Est-ce qu'il y a un hôtel ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il y a un hôtel ici ?"
+      ]
+    },
+    {
+      "id": "u1l13.v04",
+      "type": "review",
+      "ref": "u1l13.p04"
+    },
+    {
+      "id": "u1l13.e05",
+      "type": "explain",
+      "introduces": [
+        "qu'est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e05.1",
+          "text": "Now, “what”. Take the same phrase and put a k sound in front. That's all. To a friend, “what do you want?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e05.2",
+          "text": "qu'est-ce que tu veux ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r02.t",
+        "text": "qu'est-ce que tu veux ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p09.q",
+        "text": "To a friend. How would you say “what are you looking for?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p09.a",
+        "text": "Qu'est-ce que tu cherches ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p10.q",
+        "text": "To a stranger. “What do you want?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p10.a",
+        "text": "Qu'est-ce que vous voulez ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p11.q",
+        "text": "To a friend. “What do you want to do?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p11.a",
+        "text": "Qu'est-ce que tu veux faire ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l13.p11.s",
+          "text": "Est-ce que tu veux faire ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l13.p11.f1",
+            "text": "Almost. Without the k sound at the front, it only asks for a yes or a no. For “what”, you need that k.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p12.q",
+        "text": "“What can I do?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p12.a",
+        "text": "Qu'est-ce que je peux faire ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v05",
+      "type": "review",
+      "ref": "u1l13.p07"
+    },
+    {
+      "id": "u1l13.e06",
+      "type": "explain",
+      "introduces": [
+        "qu'est-ce qu'on"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e06.1",
+          "text": "The end shrinks here too. “What are we visiting?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e06.2",
+          "text": "qu'est-ce qu'on visite ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p13.q",
+        "text": "How would you say “what is he preparing?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p13.a",
+        "text": "Qu'est-ce qu'il prépare ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p14.q",
+        "text": "“What are they looking for?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p14.a",
+        "text": "Qu'est-ce qu'ils cherchent ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p15.q",
+        "text": "“What is there in Lyon?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p15.a",
+        "text": "Qu'est-ce qu'il y a à Lyon ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l13.p15.h",
+        "text": "Start with “what”, then add the phrase for “there is”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l13.e07",
+      "type": "explain",
+      "introduces": [
+        "qu'est-ce que c'est ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e07.1",
+          "text": "Here's one you'll use every day. When you see something and have no idea what it is, ask “what is it?”, or “what's that?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e07.2",
+          "text": "qu'est-ce que c'est ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l13.e07.3",
+          "text": "You already know every piece: “what”, then “it is”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p16.q",
+        "text": "How would you say “what is it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p16.a",
+        "text": "Qu'est-ce que c'est ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v06",
+      "type": "review",
+      "ref": "u1l13.p11"
+    },
+    {
+      "id": "u1l13.e08",
+      "type": "explain",
+      "introduces": [
+        "où est"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e08.1",
+          "text": "Next, “where”. It sounds like the “oo” in “food”. With “is”, it's as short as in English. “Where is the monument?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e08.2",
+          "text": "où est le monument ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r03.t",
+        "text": "où est le monument ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p17.q",
+        "text": "How would you say “where is the hotel?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p17.a",
+        "text": "Où est l'hôtel ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p18.q",
+        "text": "“Where is the train?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p18.a",
+        "text": "Où est le train ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p19.q",
+        "text": "“Where is the photo?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p19.a",
+        "text": "Où est la photo ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.e09",
+      "type": "explain",
+      "introduces": [
+        "où sont"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e09.1",
+          "text": "If there's more than one thing, use “are” instead. “Where are the photos?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e09.2",
+          "text": "où sont les photos ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p20.q",
+        "text": "How would you say “where are the documents?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p20.a",
+        "text": "Où sont les documents ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l13.p20.s",
+          "text": "Où est les documents ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l13.p20.f1",
+            "text": "Good start. But there are several documents, so you need “are”, not “is”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p21.q",
+        "text": "“Where are the hotels?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p21.a",
+        "text": "Où sont les hôtels ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v07",
+      "type": "review",
+      "ref": "u1l13.p16"
+    },
+    {
+      "id": "u1l13.e10",
+      "type": "explain",
+      "introduces": [
+        "où est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e10.1",
+          "text": "With any other verb, put the question phrase right after “where”. To a friend, “where do you live?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e10.2",
+          "text": "où est-ce que tu habites ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r04.t",
+        "text": "où est-ce que tu habites ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p22.q",
+        "text": "To a friend. How would you say “where do you work?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p22.a",
+        "text": "Où est-ce que tu travailles ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu travailles où ?"
+      ]
+    },
+    {
+      "id": "u1l13.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p23.q",
+        "text": "To a stranger. “Where do you live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p23.a",
+        "text": "Où est-ce que vous habitez ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Vous habitez où ?"
+      ]
+    },
+    {
+      "id": "u1l13.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p24.q",
+        "text": "“Where does he live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p24.a",
+        "text": "Où est-ce qu'il habite ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il habite où ?"
+      ]
+    },
+    {
+      "id": "u1l13.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p25.q",
+        "text": "“Where can I reserve a table?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p25.a",
+        "text": "Où est-ce que je peux réserver une table ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v08",
+      "type": "review",
+      "ref": "u1l13.p17"
+    },
+    {
+      "id": "u1l13.e11",
+      "type": "explain",
+      "introduces": [
+        "quand est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e11.1",
+          "text": "“When” works in the same way. To a friend, “when do you work?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e11.2",
+          "text": "quand est-ce que tu travailles ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l13.e11.3",
+          "text": "Did you hear the t in the middle? The word is written with a d at the end. The d is silent when the word is alone, but here it wakes up, and it sounds like a t.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r05.1",
+          "text": "Say it after the French voice, with the t.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r05.t",
+        "text": "quand est-ce que tu travailles ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p26.q",
+        "text": "How would you say “when do I have to confirm?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p26.a",
+        "text": "Quand est-ce que je dois confirmer ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l13.p26.s",
+          "text": "Quand est-ce que je dois confirmer ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l13.p26.f1",
+            "text": "Lovely. You joined the words with a clear t.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p27.q",
+        "text": "To a friend. “When can I call you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p27.a",
+        "text": "Quand est-ce que je peux t'appeler ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p28.q",
+        "text": "“When are we visiting the monument?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p28.a",
+        "text": "Quand est-ce qu'on visite le monument ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "On visite le monument quand ?"
+      ]
+    },
+    {
+      "id": "u1l13.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p29.q",
+        "text": "“When does she work?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p29.a",
+        "text": "Quand est-ce qu'elle travaille ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Elle travaille quand ?"
+      ]
+    },
+    {
+      "id": "u1l13.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p30.q",
+        "text": "To a stranger. “When do you want to take the train?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p30.a",
+        "text": "Quand est-ce que vous voulez prendre le train ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v09",
+      "type": "review",
+      "ref": "u1l13.p22"
+    },
+    {
+      "id": "u1l13.e12",
+      "type": "explain",
+      "introduces": [
+        "comment est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e12.1",
+          "text": "Now, “how”. It's written just like the English word “comment”, but the end goes through the nose. “How can I reserve?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e12.2",
+          "text": "comment est-ce que je peux réserver ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r06.t",
+        "text": "comment est-ce que je peux réserver ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p31.q",
+        "text": "How would you say “how can I do it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p31.a",
+        "text": "Comment est-ce que je peux le faire ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p32.q",
+        "text": "To a friend. “How can I help you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p32.a",
+        "text": "Comment est-ce que je peux t'aider ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p33.q",
+        "text": "To a stranger. “How do you want to confirm?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p33.a",
+        "text": "Comment est-ce que vous voulez confirmer ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v10",
+      "type": "review",
+      "ref": "u1l13.p27"
+    },
+    {
+      "id": "u1l13.e13",
+      "type": "explain",
+      "introduces": [
+        "c'est combien ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e13.1",
+          "text": "“How much” is one word. And in everyday French, a question word can also wait until the end. That's what people do when they ask, “how much is it?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e13.2",
+          "text": "c'est combien ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l13.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l13.r07.t",
+        "text": "c'est combien ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p34.q",
+        "text": "To a stranger. How would you say “how much is it, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p34.a",
+        "text": "C'est combien, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.e14",
+      "type": "explain",
+      "introduces": [
+        "combien de"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e14.1",
+          "text": "The same word means “how many”. Before a thing, add the tiny word you know from “I don't have a table”. To a stranger, “how many tables do you have?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e14.2",
+          "text": "combien de tables est-ce que vous avez ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p35.q",
+        "text": "To a friend. How would you say “how many photos do you have?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p35.a",
+        "text": "Combien de photos est-ce que tu as ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu as combien de photos ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l13.p35.s",
+          "text": "Combien photos est-ce que tu as ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l13.p35.f1",
+            "text": "Very close. Between “how many” and the thing, you need that tiny word.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p36.q",
+        "text": "“How many trains are there?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p36.a",
+        "text": "Combien de trains est-ce qu'il y a ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il y a combien de trains ?"
+      ]
+    },
+    {
+      "id": "u1l13.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p37.q",
+        "text": "To a friend. “How many friends do you want to invite?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p37.a",
+        "text": "Combien d'amis est-ce que tu veux inviter ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu veux inviter combien d'amis ?"
+      ],
+      "hint": {
+        "id": "u1l13.p37.h",
+        "text": "The tiny word shrinks before a vowel sound.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l13.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p38.q",
+        "text": "“How many hotels are there in Lyon?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p38.a",
+        "text": "Combien d'hôtels est-ce qu'il y a à Lyon ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il y a combien d'hôtels à Lyon ?"
+      ]
+    },
+    {
+      "id": "u1l13.v11",
+      "type": "review",
+      "ref": "u1l13.p31"
+    },
+    {
+      "id": "u1l13.e15",
+      "type": "explain",
+      "introduces": [
+        "qui"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e15.1",
+          "text": "Last one: “who”. It sounds like the English word “key”. This time you don't need the question phrase, because the verb comes straight after it. “Who speaks French?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e15.2",
+          "text": "qui parle français ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l13.e15.3",
+          "text": "The verb is the one you use with “he” and “she”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p39.q",
+        "text": "How would you say “who lives here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p39.a",
+        "text": "Qui habite ici ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p40.q",
+        "text": "“Who has the reservation?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p40.a",
+        "text": "Qui a la réservation ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l13.p40.s",
+          "text": "Qui est-ce que a la réservation ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l13.p40.f1",
+            "text": "You don't need the question phrase this time. After “who”, go straight to the verb.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l13.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p41.q",
+        "text": "“Who's hungry?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p41.a",
+        "text": "Qui a faim ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p42.q",
+        "text": "“Who is Italian?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p42.a",
+        "text": "Qui est italien ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p43.q",
+        "text": "“Who needs a break?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p43.a",
+        "text": "Qui a besoin d'une pause ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v12",
+      "type": "review",
+      "ref": "u1l13.p36"
+    },
+    {
+      "id": "u1l13.e16",
+      "type": "explain",
+      "introduces": [
+        "avec qui est-ce que"
+      ],
+      "lines": [
+        {
+          "id": "u1l13.e16.1",
+          "text": "English often leaves “with” until the end, as in “who do you work with?” French puts “with who” together, right at the start. Then the question phrase comes back. To a friend:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e16.2",
+          "text": "avec qui est-ce que tu travailles ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p44.q",
+        "text": "To a stranger. How would you say “who do you work with?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p44.a",
+        "text": "Avec qui est-ce que vous travaillez ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Vous travaillez avec qui ?"
+      ]
+    },
+    {
+      "id": "u1l13.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p45.q",
+        "text": "“Who does she live with?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p45.a",
+        "text": "Avec qui est-ce qu'elle habite ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Elle habite avec qui ?"
+      ]
+    },
+    {
+      "id": "u1l13.v13",
+      "type": "review",
+      "ref": "u1l13.p30"
+    },
+    {
+      "id": "u1l13.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l13.e17.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p46.q",
+        "text": "To a stranger. “Do you speak English? I'm looking for a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p46.a",
+        "text": "Est-ce que vous parlez anglais ? Je cherche un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Vous parlez anglais ? Je cherche un hôtel."
+      ]
+    },
+    {
+      "id": "u1l13.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p47.q",
+        "text": "“Where is the train? I have to take it now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p47.a",
+        "text": "Où est le train ? Je dois le prendre maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v14",
+      "type": "review",
+      "ref": "u1l13.p35"
+    },
+    {
+      "id": "u1l13.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p48.q",
+        "text": "“Who has the documents, and where are the photos?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p48.a",
+        "text": "Qui a les documents, et où sont les photos ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p49.q",
+        "text": "“How can I reserve, and how much is it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p49.a",
+        "text": "Comment est-ce que je peux réserver, et c'est combien ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v15",
+      "type": "review",
+      "ref": "u1l13.p44"
+    },
+    {
+      "id": "u1l13.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p50.q",
+        "text": "To a friend. “What do you want to do? Where is the hotel?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p50.a",
+        "text": "Qu'est-ce que tu veux faire ? Où est l'hôtel ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.v16",
+      "type": "review",
+      "ref": "u1l13.p13"
+    },
+    {
+      "id": "u1l13.e18",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l13.e18.1",
+          "text": "Look at what you can do now. You can ask what, where, when, how, how much and who. That's enough to find out almost anything.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l13.e18.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l13.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l13.p51.q",
+        "text": "To a friend. “I need to talk to you. Where are you working now, and when can I call you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l13.p51.a",
+        "text": "J'ai besoin de te parler. Où est-ce que tu travailles maintenant, et quand est-ce que je peux t'appeler ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l13.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l13.e19.1",
+          "text": "That's the end of lesson thirteen. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson fourteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
