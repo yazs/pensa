@@ -1,0 +1,1407 @@
+{
+  "id": "u1l14",
+  "title": "Checkpoint: meeting someone",
+  "steps": [
+    {
+      "id": "u1l14.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e01.1",
+          "text": "Welcome back to lesson fourteen. This one is a checkpoint. There are only a few new phrases, and by the end you'll have a whole first conversation in French.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p01.q",
+        "text": "How would you say “who lives here, and where is the hotel?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p01.a",
+        "text": "Qui habite ici, et où est l'hôtel ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.v01",
+      "type": "review",
+      "ref": "u1l13.p23"
+    },
+    {
+      "id": "u1l14.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p02.q",
+        "text": "“They're Italian, but they speak a little French.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p02.a",
+        "text": "Ils sont italiens, mais ils parlent un peu français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.v02",
+      "type": "review",
+      "ref": "u1l12.p13"
+    },
+    {
+      "id": "u1l14.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p03.q",
+        "text": "“I don't have a reservation. Is it a problem?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p03.a",
+        "text": "Je n'ai pas de réservation. C'est un problème ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je n'ai pas de réservation. Est-ce que c'est un problème ?"
+      ]
+    },
+    {
+      "id": "u1l14.v03",
+      "type": "review",
+      "ref": "u1l8.p29"
+    },
+    {
+      "id": "u1l14.e02",
+      "type": "explain",
+      "introduces": [
+        "bonjour"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e02.1",
+          "text": "Good. Every conversation starts with “hello”. In French, you say it to friends and strangers, and always when you walk into a shop or a hotel, before you ask for anything:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e02.2",
+          "text": "bonjour !",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e02.3",
+          "text": "It means “good day”. The first half is the word you know for “good”, said through the nose. You can use it until the evening.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r01.t",
+        "text": "bonjour, je cherche un hôtel",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p04.q",
+        "text": "How would you say “hello, I have a reservation”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p04.a",
+        "text": "Bonjour, j'ai une réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p05.q",
+        "text": "To a stranger. “Hello, do you speak English?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p05.a",
+        "text": "Bonjour, vous parlez anglais ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour, est-ce que vous parlez anglais ?"
+      ]
+    },
+    {
+      "id": "u1l14.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p06.q",
+        "text": "To a stranger. “Hello, I'd like a table, please.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p06.a",
+        "text": "Bonjour, je voudrais une table, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.e03",
+      "type": "explain",
+      "introduces": [
+        "je m'appelle"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e03.1",
+          "text": "Now, your name. You know how to ask a friend, “can you call me?” To give your name, French says, “I call myself”. Here's a man named Marc:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e03.2",
+          "text": "je m'appelle Marc",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e03.3",
+          "text": "The last letter of the verb is silent, so it ends on an l sound.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r02.t",
+        "text": "je m'appelle Marc",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p07.q",
+        "text": "Let's pretend your name is Alex. How would you say “my name is Alex”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p07.a",
+        "text": "Je m'appelle Alex.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l14.p07.s",
+          "text": "J'appelle Alex.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l14.p07.f1",
+            "text": "Careful. That means you're calling Alex, maybe on the phone. For your own name, you also need the short word for “me”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l14.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p08.q",
+        "text": "“Hello, my name is Alex, and I live in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p08.a",
+        "text": "Bonjour, je m'appelle Alex, et j'habite à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p09.q",
+        "text": "To a stranger. “My name is Alex. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p09.a",
+        "text": "Je m'appelle Alex. Et vous ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p10.q",
+        "text": "To a child. “Hello, my name is Alex. And you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p10.a",
+        "text": "Bonjour, je m'appelle Alex. Et toi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l14.p10.h",
+        "text": "With a child, use the friendly word for “you”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l14.v04",
+      "type": "review",
+      "ref": "u1l14.p05"
+    },
+    {
+      "id": "u1l14.e04",
+      "type": "explain",
+      "introduces": [
+        "enchanté"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e04.1",
+          "text": "When someone tells you their name, you can answer with one word. It says that you're enchanted, and it's how people say “nice to meet you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e04.2",
+          "text": "enchanté !",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e04.3",
+          "text": "A woman writes one more letter at the end, but it sounds the same.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r03.t",
+        "text": "enchanté, je m'appelle Marc",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p11.q",
+        "text": "How would you say “nice to meet you, my name is Alex”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p11.a",
+        "text": "Enchanté, je m'appelle Alex.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Enchantée, je m'appelle Alex."
+      ]
+    },
+    {
+      "id": "u1l14.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p12.q",
+        "text": "“Hello Marc, nice to meet you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p12.a",
+        "text": "Bonjour Marc, enchanté.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour Marc, enchantée."
+      ]
+    },
+    {
+      "id": "u1l14.e05",
+      "type": "explain",
+      "introduces": [
+        "c'est Marc"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e05.1",
+          "text": "And if you're introducing somebody else, you already know how. “This is Marc” is just “it's Marc”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e05.2",
+          "text": "c'est Marc",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p13.q",
+        "text": "You're introducing someone. How would you say “this is Marc. He lives in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p13.a",
+        "text": "C'est Marc. Il habite à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p14.q",
+        "text": "You're introducing someone. “This is Anna. She works with me.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p14.a",
+        "text": "C'est Anna. Elle travaille avec moi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.v05",
+      "type": "review",
+      "ref": "u1l14.p08"
+    },
+    {
+      "id": "u1l14.e06",
+      "type": "explain",
+      "introduces": [
+        "vous habitez où ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e06.1",
+          "text": "Next, asking where someone lives. Last time, you put “where” first, with the question phrase after it. That's still right. But when people chat, the question word often waits until the end, as it does in “how much is it?” To a stranger, “where do you live?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e06.2",
+          "text": "vous habitez où ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e06.3",
+          "text": "It's built like “you live in Paris”, with “where” in place of the city.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r04.t",
+        "text": "vous habitez où ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p15.q",
+        "text": "To a stranger, with “where” at the end. How would you say “where do you work?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p15.a",
+        "text": "Vous travaillez où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Où est-ce que vous travaillez ?"
+      ]
+    },
+    {
+      "id": "u1l14.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p16.q",
+        "text": "To a friend, with “where” at the end. “Where do you live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p16.a",
+        "text": "Tu habites où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Où est-ce que tu habites ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l14.p16.s",
+          "text": "Tu où habites ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l14.p16.f1",
+            "text": "Nearly. The question word doesn't go in the middle. Let it wait until the very end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l14.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p17.q",
+        "text": "Put “where” at the end. “Where does she work?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p17.a",
+        "text": "Elle travaille où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Où est-ce qu'elle travaille ?"
+      ]
+    },
+    {
+      "id": "u1l14.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p18.q",
+        "text": "Put “where” at the end. “Where do they live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p18.a",
+        "text": "Ils habitent où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Où est-ce qu'ils habitent ?"
+      ]
+    },
+    {
+      "id": "u1l14.v06",
+      "type": "review",
+      "ref": "u1l14.p11"
+    },
+    {
+      "id": "u1l14.e07",
+      "type": "explain",
+      "introduces": [
+        "tu travailles quand ?",
+        "tu travailles avec qui ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e07.1",
+          "text": "“When” and “with who” can wait until the end too. To a friend, “when do you work?”, and “who do you work with?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e07.2",
+          "text": "tu travailles quand ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e07.3",
+          "text": "tu travailles avec qui ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e07.4",
+          "text": "At the end of the question, the d in “when” goes back to being silent.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p19.q",
+        "text": "Put “when” at the end. How would you say “when are we visiting the monument?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p19.a",
+        "text": "On visite le monument quand ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Quand est-ce qu'on visite le monument ?"
+      ]
+    },
+    {
+      "id": "u1l14.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p20.q",
+        "text": "To a stranger, with “with who” at the end. “Who do you work with?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p20.a",
+        "text": "Vous travaillez avec qui ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Avec qui est-ce que vous travaillez ?"
+      ]
+    },
+    {
+      "id": "u1l14.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p21.q",
+        "text": "Put “with who” at the end. “Who does he live with?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p21.a",
+        "text": "Il habite avec qui ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Avec qui est-ce qu'il habite ?"
+      ]
+    },
+    {
+      "id": "u1l14.v07",
+      "type": "review",
+      "ref": "u1l14.p15"
+    },
+    {
+      "id": "u1l14.e08",
+      "type": "explain",
+      "introduces": [
+        "et vous, vous habitez où ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e08.1",
+          "text": "Now, hand the question back. Say something about yourself, then “and you”, and then ask. You'll hear “you” twice, and that's just how French does it. To a stranger, “and you, where do you live?”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e08.2",
+          "text": "et vous, vous habitez où ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r05.t",
+        "text": "et vous, vous habitez où ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p22.q",
+        "text": "To a stranger. How would you say “I live in Milan. And you, where do you live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p22.a",
+        "text": "J'habite à Milan. Et vous, vous habitez où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'habite à Milan. Et vous, où est-ce que vous habitez ?"
+      ]
+    },
+    {
+      "id": "u1l14.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p23.q",
+        "text": "To a friend. “I work in Lyon. And you, where do you work?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p23.a",
+        "text": "Je travaille à Lyon. Et toi, tu travailles où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je travaille à Lyon. Et toi, où est-ce que tu travailles ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l14.p23.s",
+          "text": "Je travaille à Lyon. Et toi, tu travailles où ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l14.p23.f1",
+            "text": "Lovely. You used the friendly word both times, first the long one, then the short one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l14.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p24.q",
+        "text": "To a stranger. “I speak a little French. And you, do you speak English?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p24.a",
+        "text": "Je parle un peu français. Et vous, vous parlez anglais ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je parle un peu français. Et vous, est-ce que vous parlez anglais ?"
+      ]
+    },
+    {
+      "id": "u1l14.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p25.q",
+        "text": "To a friend. “I'm hungry. And you, are you hungry?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p25.a",
+        "text": "J'ai faim. Et toi, tu as faim ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'ai faim. Et toi, est-ce que tu as faim ?"
+      ]
+    },
+    {
+      "id": "u1l14.v08",
+      "type": "review",
+      "ref": "u1l14.p13"
+    },
+    {
+      "id": "u1l14.e09",
+      "type": "explain",
+      "introduces": [
+        "merci"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e09.1",
+          "text": "Now, “thank you”. It's the word hidden in “mercy”, but the end sounds like “see”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e09.2",
+          "text": "merci !",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e09.3",
+          "text": "To say what it's for, add the word you know for “for”. “Thank you for the photo”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e09.4",
+          "text": "merci pour la photo",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p26.q",
+        "text": "How would you say “thank you for the documents”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p26.a",
+        "text": "Merci pour les documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p27.q",
+        "text": "“Yes, thank you, I'm very thirsty.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p27.a",
+        "text": "Oui, merci, j'ai très soif.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p28.q",
+        "text": "“No, thank you, I'm not hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p28.a",
+        "text": "Non, merci, je n'ai pas faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p29.q",
+        "text": "“Thank you very much” is “thank you a lot”. How would you say it?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p29.a",
+        "text": "Merci beaucoup.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.v09",
+      "type": "review",
+      "ref": "u1l14.p16"
+    },
+    {
+      "id": "u1l14.e10",
+      "type": "explain",
+      "introduces": [
+        "au revoir"
+      ],
+      "lines": [
+        {
+          "id": "u1l14.e10.1",
+          "text": "And at the end, “goodbye”. You know the word for “to see”, and it's hidden in here. The idea is “until we see each other again”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e10.2",
+          "text": "au revoir !",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l14.e10.3",
+          "text": "The middle is very light, so it goes by quickly.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l14.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l14.r06.t",
+        "text": "merci, au revoir",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p30.q",
+        "text": "How would you say “goodbye, and thank you for the photos”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p30.a",
+        "text": "Au revoir, et merci pour les photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p31.q",
+        "text": "“Thank you very much, goodbye.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p31.a",
+        "text": "Merci beaucoup, au revoir.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.v10",
+      "type": "review",
+      "ref": "u1l14.p22"
+    },
+    {
+      "id": "u1l14.e11",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e11.1",
+          "text": "You have all the pieces. So let's have a real conversation. You're Alex, and you're in a hotel in Lyon. A man at the next table turns to you. Listen, and then I'll tell you what to answer.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e11.2",
+          "text": "Bonjour, je m'appelle Marc. Et vous ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p32.q",
+        "text": "You're meeting Marc. “Hello Marc, nice to meet you. My name is Alex.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p32.a",
+        "text": "Bonjour Marc, enchanté. Je m'appelle Alex.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour Marc, enchantée. Je m'appelle Alex."
+      ]
+    },
+    {
+      "id": "u1l14.e12",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e12.1",
+          "text": "Now he'd like to know if you live here.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e12.2",
+          "text": "Vous habitez à Lyon ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p33.q",
+        "text": "To a stranger. “No, I live in Milan. And you, do you live here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p33.a",
+        "text": "Non, j'habite à Milan. Et vous, vous habitez ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Non, j'habite à Milan. Et vous, est-ce que vous habitez ici ?"
+      ]
+    },
+    {
+      "id": "u1l14.e13",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e13.1",
+          "text": "He says yes, and he has another question. Listen for “why”.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e13.2",
+          "text": "Oui, j'habite ici. Pourquoi vous êtes à Lyon ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p34.q",
+        "text": "“Because I have a friend here, and I'd like to visit the monuments.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p34.a",
+        "text": "Parce que j'ai un ami ici, et je voudrais visiter les monuments.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.e14",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e14.1",
+          "text": "Now he's asking about your friend.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e14.2",
+          "text": "Il est italien ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p35.q",
+        "text": "A friend of yours. “Yes, he's Italian, but he works in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p35.a",
+        "text": "Oui, il est italien, mais il travaille à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e15.1",
+          "text": "And the next question is about breakfast.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e15.2",
+          "text": "J'ai faim. Et vous, vous avez faim ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p36.q",
+        "text": "“Yes, I'm very hungry, and I'm thirsty too.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p36.a",
+        "text": "Oui, j'ai très faim, et j'ai soif aussi.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Oui, j'ai très faim, et j'ai aussi soif."
+      ]
+    },
+    {
+      "id": "u1l14.v11",
+      "type": "review",
+      "ref": "u1l14.p29"
+    },
+    {
+      "id": "u1l14.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e16.1",
+          "text": "After breakfast, he has to go.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e16.2",
+          "text": "Je dois travailler maintenant. Au revoir, Alex !",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p37.q",
+        "text": "You're leaving. “Goodbye, Marc, and thank you for the conversation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p37.a",
+        "text": "Au revoir, Marc, et merci pour la conversation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l14.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e17.1",
+          "text": "That was a whole conversation, and it was all in French. Now a few longer ones, one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p38.q",
+        "text": "You're introducing someone. “Hello, this is Marc. He's a friend, and he speaks English.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p38.a",
+        "text": "Bonjour, c'est Marc. C'est un ami, et il parle anglais.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l14.p38.h",
+        "text": "For “he's a friend”, French says “it's a friend”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l14.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p39.q",
+        "text": "To a stranger. “Hello, can you help me, please? I'm looking for the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p39.a",
+        "text": "Bonjour, vous pouvez m'aider, s'il vous plaît ? Je cherche le train.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour, est-ce que vous pouvez m'aider, s'il vous plaît ? Je cherche le train."
+      ]
+    },
+    {
+      "id": "u1l14.v12",
+      "type": "review",
+      "ref": "u1l14.p23"
+    },
+    {
+      "id": "u1l14.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p40.q",
+        "text": "To a friend. “Thank you, but I can't. I have to work. When can I call you?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p40.a",
+        "text": "Merci, mais je ne peux pas. Je dois travailler. Quand est-ce que je peux t'appeler ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Merci, mais je ne peux pas. Je dois travailler. Je peux t'appeler quand ?"
+      ]
+    },
+    {
+      "id": "u1l14.v13",
+      "type": "review",
+      "ref": "u1l14.p19"
+    },
+    {
+      "id": "u1l14.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p41.q",
+        "text": "To a stranger. “Hello, my name is Alex. I live in Milan. And you, where do you live?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p41.a",
+        "text": "Bonjour, je m'appelle Alex. J'habite à Milan. Et vous, vous habitez où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour, je m'appelle Alex. J'habite à Milan. Et vous, où est-ce que vous habitez ?"
+      ]
+    },
+    {
+      "id": "u1l14.v14",
+      "type": "review",
+      "ref": "u1l14.p30"
+    },
+    {
+      "id": "u1l14.e18",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e18.1",
+          "text": "You can now meet someone, say who you are, ask about them, and say goodbye.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l14.e18.2",
+          "text": "For the last one, be yourself. Use your own name and your own city.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l14.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l14.p42.q",
+        "text": "You're meeting a stranger. Say hello, your own name and where you live, then ask where they live. You'll hear Marc's answer, so yours will be a little different.",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l14.p42.a",
+        "text": "Bonjour, je m'appelle Marc. J'habite à Lyon. Et vous, vous habitez où ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour, je m'appelle … J'habite à … Et vous, vous habitez où ?"
+      ]
+    },
+    {
+      "id": "u1l14.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l14.e19.1",
+          "text": "That's the end of lesson fourteen, and of the first stage of the course. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson fifteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

@@ -126,6 +126,13 @@
           "summary": "Ask what, where, when, how, how much and who. One small phrase does most of the work, so you can say “what do you want to do?”, “where is the hotel?” and “how much is it?”.",
           "minutes": 22,
           "file": "u1l13.json"
+        },
+        {
+          "id": "u1l14",
+          "title": "Checkpoint: meeting someone",
+          "summary": "Put the first thirteen lessons to work in a real conversation. Say hello, give your name, say “nice to meet you”, ask “and you, where do you live?”, then say thank you and goodbye.",
+          "minutes": 20,
+          "file": "u1l14.json"
         }
       ]
     }
