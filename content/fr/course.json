@@ -133,6 +133,13 @@
           "summary": "Put the first thirteen lessons to work in a real conversation. Say hello, give your name, say “nice to meet you”, ask “and you, where do you live?”, then say thank you and goodbye.",
           "minutes": 20,
           "file": "u1l14.json"
+        },
+        {
+          "id": "u1l15",
+          "title": "Some bread, no wine",
+          "summary": "Ask for food and drink: bread, water, wine, coffee, soup and salad. Learn the little words for “some” that French never leaves out, add “to eat” and “to drink”, and say “I don't want any wine”.",
+          "minutes": 21,
+          "file": "u1l15.json"
         }
       ]
     }

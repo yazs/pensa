@@ -1,0 +1,1591 @@
+{
+  "id": "u1l15",
+  "title": "Some bread, no wine",
+  "steps": [
+    {
+      "id": "u1l15.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e01.1",
+          "text": "Welcome back to lesson fifteen. Today is about food and drink: bread, water, wine and coffee. And there's one little word that English often leaves out, but French can't.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p01.q",
+        "text": "How would you say “hello, I'm looking for a hotel”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p01.a",
+        "text": "Bonjour, je cherche un hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v01",
+      "type": "review",
+      "ref": "u1l10.p37"
+    },
+    {
+      "id": "u1l15.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p02.q",
+        "text": "“We're hungry, but we don't have a reservation.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p02.a",
+        "text": "On a faim, mais on n'a pas de réservation.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v02",
+      "type": "review",
+      "ref": "u1l11.p34"
+    },
+    {
+      "id": "u1l15.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p03.q",
+        "text": "To a friend. “What do you want to visit?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p03.a",
+        "text": "Qu'est-ce que tu veux visiter ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v03",
+      "type": "review",
+      "ref": "u1l14.p27"
+    },
+    {
+      "id": "u1l15.e02",
+      "type": "explain",
+      "introduces": [
+        "le pain"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e02.1",
+          "text": "Good. Let's start with “bread”. It goes with “document”, and it goes through the nose, so the n at the end is silent. “The bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e02.2",
+          "text": "le pain",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e02.3",
+          "text": "The same word is hidden in “pantry”, which was once the place for bread.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p04.q",
+        "text": "How would you say “where is the bread?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p04.a",
+        "text": "Où est le pain ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p05.q",
+        "text": "“The bread is very good.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p05.a",
+        "text": "Le pain est très bon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e03",
+      "type": "explain",
+      "introduces": [
+        "du pain"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e03.1",
+          "text": "That was “the bread”, the one on the table. But often you just mean some bread, and it doesn't matter how much. For that, French has another little word. “Some bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e03.2",
+          "text": "du pain",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e03.3",
+          "text": "The little word rhymes with the friendly word for “you”. Keep your lips round and tight.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l15.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l15.r01.t",
+        "text": "je voudrais du pain",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p06.q",
+        "text": "To a stranger. How would you say “I'd like some bread, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p06.a",
+        "text": "Je voudrais du pain, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p07.q",
+        "text": "“I have some bread.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p07.a",
+        "text": "J'ai du pain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e04",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e04.1",
+          "text": "In English, you can leave “some” out, and just say “I have bread”. In French, you can't. The little word has to be there every time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p08.q",
+        "text": "How would you say “we have bread”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p08.a",
+        "text": "On a du pain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l15.p08.s",
+          "text": "On a pain.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l15.p08.f1",
+            "text": "Nearly. English can leave out “some”, but French always needs its little word before “bread”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p09.q",
+        "text": "“I'm looking for bread.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p09.a",
+        "text": "Je cherche du pain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e05",
+      "type": "explain",
+      "introduces": [
+        "du vin",
+        "du café"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e05.1",
+          "text": "Two drinks go with “document” too. “Wine” rhymes with “bread”, and “coffee” you'll recognize at once. “Some wine”, then “some coffee”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e05.2",
+          "text": "du vin",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e05.3",
+          "text": "du café",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p10.q",
+        "text": "To a friend. How would you say “do you want some wine?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p10.a",
+        "text": "Tu veux du vin ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux du vin ?"
+      ]
+    },
+    {
+      "id": "u1l15.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p11.q",
+        "text": "“I'd like some coffee.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p11.a",
+        "text": "Je voudrais du café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p12.q",
+        "text": "To a stranger. “Do you have any coffee?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p12.a",
+        "text": "Vous avez du café ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que vous avez du café ?"
+      ],
+      "hint": {
+        "id": "u1l15.p12.h",
+        "text": "In a question, “any” is the same word as “some”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l15.v04",
+      "type": "review",
+      "ref": "u1l15.p06"
+    },
+    {
+      "id": "u1l15.e06",
+      "type": "explain",
+      "introduces": [
+        "de la salade",
+        "de la soupe"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e06.1",
+          "text": "Now for words that go with “situation”, such as “salad” and “soup”. For these, “some” is two short words. You know them both: “of”, and then “the”. “Some salad”, then “some soup”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e06.2",
+          "text": "de la salade",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e06.3",
+          "text": "de la soupe",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l15.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l15.r02.t",
+        "text": "je voudrais de la salade",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p13.q",
+        "text": "How would you say “I'd like some soup”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p13.a",
+        "text": "Je voudrais de la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p14.q",
+        "text": "“There's some salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p14.a",
+        "text": "Il y a de la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p15.q",
+        "text": "To a friend. “Do you want salad?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p15.a",
+        "text": "Tu veux de la salade ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux de la salade ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l15.p15.s",
+          "text": "Tu veux du salade ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l15.p15.f1",
+            "text": "Good idea, but “salad” goes with “situation”, so it needs the two short words.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.v05",
+      "type": "review",
+      "ref": "u1l15.p12"
+    },
+    {
+      "id": "u1l15.e07",
+      "type": "explain",
+      "introduces": [
+        "l'eau",
+        "de l'eau"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e07.1",
+          "text": "And “water”. In French, it's only one sound, a vowel. So “the” shrinks and joins on, and “the water” sounds a lot like the English word “low”. “The water is here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e07.2",
+          "text": "l'eau est ici",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e07.3",
+          "text": "Now put “of” in front, and you have “some water”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e07.4",
+          "text": "de l'eau",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l15.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l15.r03.t",
+        "text": "je voudrais de l'eau",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p16.q",
+        "text": "To a stranger. How would you say “some water, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p16.a",
+        "text": "De l'eau, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p17.q",
+        "text": "“Is there any water here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p17.a",
+        "text": "Il y a de l'eau ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce qu'il y a de l'eau ici ?"
+      ],
+      "student": {
+        "line": {
+          "id": "u1l15.p17.s",
+          "text": "Il y a du eau ici ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l15.p17.f1",
+            "text": "Almost. “Water” starts with a vowel sound, so use the version that shrinks and joins on.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p18.q",
+        "text": "“I'm thirsty. Where is the water?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p18.a",
+        "text": "J'ai soif. Où est l'eau ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v06",
+      "type": "review",
+      "ref": "u1l15.p13"
+    },
+    {
+      "id": "u1l15.e08",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e08.1",
+          "text": "Let's compare two you've just met. “Any water” means whatever water there is. “The water” is the water you both know about. That's how you choose. If you could add “some” or “any” in English, use the new words. If you'd say “the”, keep “the”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p19.q",
+        "text": "How would you say “the coffee is good”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p19.a",
+        "text": "Le café est bon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p20.q",
+        "text": "“There's coffee here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p20.a",
+        "text": "Il y a du café ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e09",
+      "type": "explain",
+      "introduces": [
+        "du pain et de l'eau"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e09.1",
+          "text": "When you list things, each one gets its own little word. “Bread and water”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e09.2",
+          "text": "du pain et de l'eau",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p21.q",
+        "text": "How would you say “I'd like some bread and wine”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p21.a",
+        "text": "Je voudrais du pain et du vin.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l15.p21.s",
+          "text": "Je voudrais du pain et vin.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l15.p21.f1",
+            "text": "So close. The wine needs its own little word too. In a French list, nobody shares.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p22.q",
+        "text": "“We have soup and salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p22.a",
+        "text": "On a de la soupe et de la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p23.q",
+        "text": "To a stranger. “I'd like some coffee and some water, please.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p23.a",
+        "text": "Je voudrais du café et de l'eau, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v07",
+      "type": "review",
+      "ref": "u1l15.p14"
+    },
+    {
+      "id": "u1l15.e10",
+      "type": "explain",
+      "introduces": [
+        "manger"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e10.1",
+          "text": "Next, a verb you'll need every day, “to eat”. Think of a manger, where animals eat. But the g sounds like the s in “measure”, and the end is just like the end of “to visit”. “I'd like to eat”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e10.2",
+          "text": "je voudrais manger",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p24.q",
+        "text": "To a friend. How would you say “do you want to eat with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p24.a",
+        "text": "Tu veux manger avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux manger avec moi ?"
+      ]
+    },
+    {
+      "id": "u1l15.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p25.q",
+        "text": "“I'd like to eat some salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p25.a",
+        "text": "Je voudrais manger de la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p26.q",
+        "text": "“I'm very hungry. I need to eat.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p26.a",
+        "text": "J'ai très faim. J'ai besoin de manger.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e11",
+      "type": "explain",
+      "introduces": [
+        "je mange",
+        "tu manges"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e11.1",
+          "text": "It works like the other verbs you know, such as “to speak”. “I'm eating bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e11.2",
+          "text": "je mange du pain",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e11.3",
+          "text": "To a friend, the verb sounds the same. “You're eating bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e11.4",
+          "text": "tu manges du pain",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p27.q",
+        "text": "How would you say “she's eating soup”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p27.a",
+        "text": "Elle mange de la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p28.q",
+        "text": "To a friend. “What are you eating?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p28.a",
+        "text": "Qu'est-ce que tu manges ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p29.q",
+        "text": "“Shall we eat here?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p29.a",
+        "text": "On mange ici ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l15.p29.h",
+        "text": "To suggest it, use “we”, and let your voice rise.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l15.v08",
+      "type": "review",
+      "ref": "u1l15.p21"
+    },
+    {
+      "id": "u1l15.e12",
+      "type": "explain",
+      "introduces": [
+        "boire"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e12.1",
+          "text": "And “to drink”. This one rhymes with the verb you know for “to see”. “I'd like to drink”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e12.2",
+          "text": "je voudrais boire",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l15.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l15.r04.t",
+        "text": "je voudrais boire de l'eau",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p30.q",
+        "text": "To a friend. How would you say “what do you want to drink?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p30.a",
+        "text": "Qu'est-ce que tu veux boire ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p31.q",
+        "text": "“I'd like to drink some coffee.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p31.a",
+        "text": "Je voudrais boire du café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p32.q",
+        "text": "To a friend. “You have to drink some water.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p32.a",
+        "text": "Tu dois boire de l'eau.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v09",
+      "type": "review",
+      "ref": "u1l15.p24"
+    },
+    {
+      "id": "u1l15.e13",
+      "type": "explain",
+      "introduces": [
+        "des tomates"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e13.1",
+          "text": "For things you can count, you already have the word for “some”. It's the one in “some photos”. “Some tomatoes”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e13.2",
+          "text": "des tomates",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p33.q",
+        "text": "How would you say “I'm looking for tomatoes”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p33.a",
+        "text": "Je cherche des tomates.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p34.q",
+        "text": "“There's bread, and there are tomatoes.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p34.a",
+        "text": "Il y a du pain, et il y a des tomates.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Il y a du pain et des tomates."
+      ]
+    },
+    {
+      "id": "u1l15.v10",
+      "type": "review",
+      "ref": "u1l15.p28"
+    },
+    {
+      "id": "u1l15.e14",
+      "type": "explain",
+      "introduces": [
+        "pas de pain",
+        "pas de salade"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e14.1",
+          "text": "Now, what you don't have. You know what happens after “not”. The word for “a” becomes one tiny word. All the words for “some” do the same. “I don't have any bread”, and “I don't have any salad”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e14.2",
+          "text": "je n'ai pas de pain",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e14.3",
+          "text": "je n'ai pas de salade",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e14.4",
+          "text": "Good news: now it doesn't matter which family the word belongs to.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l15.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l15.r05.t",
+        "text": "je n'ai pas de pain",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p35.q",
+        "text": "How would you say “there's no coffee”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p35.a",
+        "text": "Il n'y a pas de café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p36.q",
+        "text": "“We don't have any soup.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p36.a",
+        "text": "On n'a pas de soupe.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l15.p36.s",
+          "text": "On n'a pas de la soupe.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l15.p36.f1",
+            "text": "Careful. After “not”, only the first tiny word stays. The “the” goes away.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p37.q",
+        "text": "“They don't have any tomatoes.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p37.a",
+        "text": "Ils n'ont pas de tomates.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e15",
+      "type": "explain",
+      "introduces": [
+        "pas d'eau"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e15.1",
+          "text": "Before a vowel sound, it shrinks, as always. “There's no water”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e15.2",
+          "text": "il n'y a pas d'eau",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p38.q",
+        "text": "How would you say “I don't have any water”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p38.a",
+        "text": "Je n'ai pas d'eau.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v11",
+      "type": "review",
+      "ref": "u1l15.p33"
+    },
+    {
+      "id": "u1l15.e16",
+      "type": "explain",
+      "introduces": [
+        "je ne veux pas de vin",
+        "je ne mange pas de pain"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e16.1",
+          "text": "It isn't only for “have” and “there is”. It works with “want”, “eat” and many others. “I don't want any wine”, then “I don't eat bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e16.2",
+          "text": "je ne veux pas de vin",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l15.e16.3",
+          "text": "je ne mange pas de pain",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p39.q",
+        "text": "How would you say “I don't want any coffee”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p39.a",
+        "text": "Je ne veux pas de café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p40.q",
+        "text": "“He doesn't eat salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p40.a",
+        "text": "Il ne mange pas de salade.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l15.p40.s",
+          "text": "Il ne mange pas de salade.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l15.p40.f1",
+            "text": "Perfect. In English there's no extra word there, but you remembered it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l15.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p41.q",
+        "text": "To a friend. “Don't you want any water?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p41.a",
+        "text": "Tu ne veux pas d'eau ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v12",
+      "type": "review",
+      "ref": "u1l15.p36"
+    },
+    {
+      "id": "u1l15.e17",
+      "type": "explain",
+      "introduces": [
+        "je ne peux pas boire de vin"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e17.1",
+          "text": "With two verbs, wrap “not” around the first one, and keep the tiny word next to the drink. “I can't drink wine”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e17.2",
+          "text": "je ne peux pas boire de vin",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p42.q",
+        "text": "How would you say “I can't eat bread”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p42.a",
+        "text": "Je ne peux pas manger de pain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p43.q",
+        "text": "“I don't want to drink any coffee now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p43.a",
+        "text": "Je ne veux pas boire de café maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e18",
+      "type": "explain",
+      "introduces": [
+        "un café"
+      ],
+      "lines": [
+        {
+          "id": "u1l15.e18.1",
+          "text": "One more useful thing. When you order one cup, say “a coffee”, just as in English:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e18.2",
+          "text": "un café, s'il vous plaît",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p44.q",
+        "text": "To a stranger. How would you say “hello, I'd like a coffee and some water, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p44.a",
+        "text": "Bonjour, je voudrais un café et de l'eau, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v13",
+      "type": "review",
+      "ref": "u1l15.p39"
+    },
+    {
+      "id": "u1l15.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e19.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p45.q",
+        "text": "To a stranger. “Do you have any bread, please? We're very hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p45.a",
+        "text": "Vous avez du pain, s'il vous plaît ? On a très faim.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que vous avez du pain, s'il vous plaît ? On a très faim."
+      ]
+    },
+    {
+      "id": "u1l15.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p46.q",
+        "text": "“There's wine, but there's no water.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p46.a",
+        "text": "Il y a du vin, mais il n'y a pas d'eau.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v14",
+      "type": "review",
+      "ref": "u1l15.p32"
+    },
+    {
+      "id": "u1l15.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p47.q",
+        "text": "“She's eating salad, because she doesn't eat bread.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p47.a",
+        "text": "Elle mange de la salade, parce qu'elle ne mange pas de pain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p48.q",
+        "text": "To a friend. “I'm hungry. Do you want to eat some soup with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p48.a",
+        "text": "J'ai faim. Tu veux manger de la soupe avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'ai faim. Est-ce que tu veux manger de la soupe avec moi ?"
+      ]
+    },
+    {
+      "id": "u1l15.v15",
+      "type": "review",
+      "ref": "u1l15.p43"
+    },
+    {
+      "id": "u1l15.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p49.q",
+        "text": "“I'd like some bread, but I don't want any wine.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p49.a",
+        "text": "Je voudrais du pain, mais je ne veux pas de vin.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.v16",
+      "type": "review",
+      "ref": "u1l15.p23"
+    },
+    {
+      "id": "u1l15.e20",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e20.1",
+          "text": "Look at what you can do now. You can ask for food and drink, say what there is, and say no to what you don't want.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l15.e20.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l15.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l15.p50.q",
+        "text": "To a stranger. “Hello, I'd like some salad, some bread and some water, please. I don't want any wine, thank you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l15.p50.a",
+        "text": "Bonjour, je voudrais de la salade, du pain et de l'eau, s'il vous plaît. Je ne veux pas de vin, merci.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l15.e21",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l15.e21.1",
+          "text": "That's the end of lesson fifteen. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson sixteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
