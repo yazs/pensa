@@ -1,0 +1,1511 @@
+{
+  "id": "u1l16",
+  "title": "Likes and dislikes",
+  "steps": [
+    {
+      "id": "u1l16.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l16.e01.1",
+          "text": "Welcome back to lesson sixteen. Today is about taste: what you like, what you love, and what you'd rather not have at all.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p01.q",
+        "text": "How would you say “I'm eating soup, and she's eating salad”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p01.a",
+        "text": "Je mange de la soupe, et elle mange de la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v01",
+      "type": "review",
+      "ref": "u1l15.p39"
+    },
+    {
+      "id": "u1l16.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p02.q",
+        "text": "To a friend. “Do you want to drink some water?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p02.a",
+        "text": "Tu veux boire de l'eau ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux boire de l'eau ?"
+      ]
+    },
+    {
+      "id": "u1l16.v02",
+      "type": "review",
+      "ref": "u1l12.p40"
+    },
+    {
+      "id": "u1l16.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p03.q",
+        "text": "“Thank you, but I'm not very hungry.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p03.a",
+        "text": "Merci, mais je n'ai pas très faim.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v03",
+      "type": "review",
+      "ref": "u1l13.p39"
+    },
+    {
+      "id": "u1l16.e02",
+      "type": "explain",
+      "introduces": [
+        "j'aime"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e02.1",
+          "text": "Good. Now, “to like”. It's a cousin of “amateur”, someone who does a thing for the love of it. The verb starts with a vowel sound, so “I” shrinks and joins on. “I like Paris”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e02.2",
+          "text": "j'aime Paris",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e02.3",
+          "text": "Without the “I”, the verb sounds just like the English letter M.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l16.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l16.r01.t",
+        "text": "j'aime Paris",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p04.q",
+        "text": "How would you say “I like Lyon”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p04.a",
+        "text": "J'aime Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p05.q",
+        "text": "“I like Milan a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p05.a",
+        "text": "J'aime beaucoup Milan.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l16.p05.h",
+        "text": "“A lot” goes right after the verb.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l16.e03",
+      "type": "explain",
+      "introduces": [
+        "j'aime le café"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e03.1",
+          "text": "Now, “I like coffee”. You don't mean one cup. You mean coffee in general, all of it. For that, French says “the”. So it's “I like the coffee”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e03.2",
+          "text": "j'aime le café",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p06.q",
+        "text": "How would you say “I like bread”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p06.a",
+        "text": "J'aime le pain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l16.p06.s",
+          "text": "J'aime pain.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l16.p06.f1",
+            "text": "Nearly. English says just “bread”, but French needs “the” in front of it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l16.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p07.q",
+        "text": "“I like soup.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p07.a",
+        "text": "J'aime la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p08.q",
+        "text": "Here's one you haven't heard yet, but you know the family from “logical” and “practical”. It goes with “situation”. “I like music.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p08.a",
+        "text": "J'aime la musique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e04",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l16.e04.1",
+          "text": "So when is it “some”, and when is it “the”? If you eat it or want it, it's only some of it. If you like it, you like all of it, so it's “the”. Compare “I'm eating bread” with “I like bread”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e04.2",
+          "text": "je mange du pain",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e04.3",
+          "text": "j'aime le pain",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p09.q",
+        "text": "How would you say “I'm eating salad”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p09.a",
+        "text": "Je mange de la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p10.q",
+        "text": "“I like salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p10.a",
+        "text": "J'aime la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p11.q",
+        "text": "“I like coffee, and I'd like some coffee now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p11.a",
+        "text": "J'aime le café, et je voudrais du café maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v04",
+      "type": "review",
+      "ref": "u1l16.p05"
+    },
+    {
+      "id": "u1l16.e05",
+      "type": "explain",
+      "introduces": [
+        "le thé"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e05.1",
+          "text": "Here's another drink, “tea”. It goes with “document”, and it rhymes with the French word for “coffee”. There's an h in the spelling, but it's silent. “The tea”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e05.2",
+          "text": "le thé",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p12.q",
+        "text": "How would you say “the tea is very good”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p12.a",
+        "text": "Le thé est très bon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p13.q",
+        "text": "“I like tea a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p13.a",
+        "text": "J'aime beaucoup le thé.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p14.q",
+        "text": "To a stranger. “I'd like some tea, please.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p14.a",
+        "text": "Je voudrais du thé, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e06",
+      "type": "explain",
+      "introduces": [
+        "je n'aime pas"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e06.1",
+          "text": "And what you don't like? Wrap the two little words around the verb. Last time, “some” changed after “not”. But “the” never does. “I don't like tea”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e06.2",
+          "text": "je n'aime pas le thé",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l16.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l16.r02.t",
+        "text": "je n'aime pas le café",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p15.q",
+        "text": "How would you say “I don't like wine”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p15.a",
+        "text": "Je n'aime pas le vin.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l16.p15.s",
+          "text": "Je n'aime pas de vin.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l16.p15.f1",
+            "text": "Careful. That tiny word replaces “some”. Here you mean wine in general, so “the” stays.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l16.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p16.q",
+        "text": "“I don't like soup.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p16.a",
+        "text": "Je n'aime pas la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p17.q",
+        "text": "“I don't want any tea.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p17.a",
+        "text": "Je ne veux pas de thé.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l16.p17.h",
+        "text": "This is about wanting some, not about liking.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l16.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p18.q",
+        "text": "“I don't like coffee, and I don't want any coffee.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p18.a",
+        "text": "Je n'aime pas le café, et je ne veux pas de café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v05",
+      "type": "review",
+      "ref": "u1l16.p08"
+    },
+    {
+      "id": "u1l16.e07",
+      "type": "explain",
+      "introduces": [
+        "les tomates"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e07.1",
+          "text": "With things you can count, use “the” for more than one. “I like tomatoes”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e07.2",
+          "text": "j'aime les tomates",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p19.q",
+        "text": "How would you say “I like monuments”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p19.a",
+        "text": "J'aime les monuments.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p20.q",
+        "text": "“I don't like hotels.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p20.a",
+        "text": "Je n'aime pas les hôtels.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p21.q",
+        "text": "“I like salad, but I don't like tomatoes.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p21.a",
+        "text": "J'aime la salade, mais je n'aime pas les tomates.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v06",
+      "type": "review",
+      "ref": "u1l16.p14"
+    },
+    {
+      "id": "u1l16.e08",
+      "type": "explain",
+      "introduces": [
+        "elle aime",
+        "on aime"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e08.1",
+          "text": "Now for other people. The verb works like “to speak”, so it sounds the same after “she” and “we”. But listen for the n that wakes up after “we”. “She likes tea”, then “we like tea”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e08.2",
+          "text": "elle aime le thé",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e08.3",
+          "text": "on aime le thé",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p22.q",
+        "text": "How would you say “he likes wine”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p22.a",
+        "text": "Il aime le vin.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p23.q",
+        "text": "“She doesn't like salad.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p23.a",
+        "text": "Elle n'aime pas la salade.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p24.q",
+        "text": "“We like Paris a lot.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p24.a",
+        "text": "On aime beaucoup Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e09",
+      "type": "explain",
+      "introduces": [
+        "ils aiment"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e09.1",
+          "text": "After “they”, the silent s wakes up, and sounds like a z. “They like music”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e09.2",
+          "text": "ils aiment la musique",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p25.q",
+        "text": "How would you say “they like bread”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p25.a",
+        "text": "Ils aiment le pain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p26.q",
+        "text": "“They don't like coffee.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p26.a",
+        "text": "Ils n'aiment pas le café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e10",
+      "type": "explain",
+      "introduces": [
+        "tu aimes",
+        "vous aimez"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e10.1",
+          "text": "Now you can ask. First to a friend, then to a stranger, “do you like coffee?”",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e10.2",
+          "text": "tu aimes le café ?",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e10.3",
+          "text": "vous aimez le café ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p27.q",
+        "text": "To a friend. How would you say “do you like wine?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p27.a",
+        "text": "Tu aimes le vin ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu aimes le vin ?"
+      ]
+    },
+    {
+      "id": "u1l16.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p28.q",
+        "text": "To a stranger. “Do you like Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p28.a",
+        "text": "Vous aimez Paris ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que vous aimez Paris ?"
+      ]
+    },
+    {
+      "id": "u1l16.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p29.q",
+        "text": "To a friend. “Don't you like music?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p29.a",
+        "text": "Tu n'aimes pas la musique ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l16.p29.s",
+          "text": "Tu n'aimes pas la musique ?",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l16.p29.f1",
+            "text": "Lovely. You kept “the”, even after “not”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l16.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p30.q",
+        "text": "“Who likes tea?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p30.a",
+        "text": "Qui aime le thé ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v07",
+      "type": "review",
+      "ref": "u1l16.p21"
+    },
+    {
+      "id": "u1l16.e11",
+      "type": "explain",
+      "introduces": [
+        "j'aime travailler"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e11.1",
+          "text": "You can also like doing something. English says “I like working”. French uses the plain verb, as if you said “to work”. “I like working here”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e11.2",
+          "text": "j'aime travailler ici",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p31.q",
+        "text": "How would you say “I like speaking French”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p31.a",
+        "text": "J'aime parler français.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p32.q",
+        "text": "“I don't like taking the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p32.a",
+        "text": "Je n'aime pas prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p33.q",
+        "text": "To a friend. “Do you like living in Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p33.a",
+        "text": "Tu aimes habiter à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu aimes habiter à Paris ?"
+      ]
+    },
+    {
+      "id": "u1l16.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p34.q",
+        "text": "To a friend. “What do you like doing?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p34.a",
+        "text": "Qu'est-ce que tu aimes faire ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p35.q",
+        "text": "To a stranger. “What do you like eating?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p35.a",
+        "text": "Qu'est-ce que vous aimez manger ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v08",
+      "type": "review",
+      "ref": "u1l16.p26"
+    },
+    {
+      "id": "u1l16.e12",
+      "type": "explain",
+      "introduces": [
+        "j'adore"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e12.1",
+          "text": "What if you more than like it? The word is “adore”. In English that's rather strong, but the French say it all the time, even about bread. “I love coffee”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e12.2",
+          "text": "j'adore le café",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p36.q",
+        "text": "How would you say “I love music”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p36.a",
+        "text": "J'adore la musique.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p37.q",
+        "text": "“They love tomatoes.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p37.a",
+        "text": "Ils adorent les tomates.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p38.q",
+        "text": "“We love Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p38.a",
+        "text": "On adore Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p39.q",
+        "text": "“I love eating here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p39.a",
+        "text": "J'adore manger ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e13",
+      "type": "explain",
+      "introduces": [
+        "j'aime bien"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e13.1",
+          "text": "And if it's just quite nice? Add the word for “well”. You'd expect it to make the verb stronger, but it makes it softer. “I quite like tea”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e13.2",
+          "text": "j'aime bien le thé",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e13.3",
+          "text": "With people, that little word matters. This is “I like Marc”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e13.4",
+          "text": "j'aime bien Marc",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l16.e13.5",
+          "text": "Leave it out, and you're saying that you love him.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p40.q",
+        "text": "How would you say “I quite like soup”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p40.a",
+        "text": "J'aime bien la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p41.q",
+        "text": "Anna works with you, and she's nice. “I like Anna.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p41.a",
+        "text": "J'aime bien Anna.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p42.q",
+        "text": "“I quite like working with Marc.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p42.a",
+        "text": "J'aime bien travailler avec Marc.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p43.q",
+        "text": "“He quite likes tea, but he loves coffee.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p43.a",
+        "text": "Il aime bien le thé, mais il adore le café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v09",
+      "type": "review",
+      "ref": "u1l16.p34"
+    },
+    {
+      "id": "u1l16.e14",
+      "type": "explain",
+      "introduces": [
+        "je préfère"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e14.1",
+          "text": "Next, “to prefer”. You'll recognize it at once. The end sounds a lot like the English word “fair”. “I prefer tea”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e14.2",
+          "text": "je préfère le thé",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l16.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l16.r03.t",
+        "text": "je préfère le café",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p44.q",
+        "text": "How would you say “she prefers wine”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p44.a",
+        "text": "Elle préfère le vin.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p45.q",
+        "text": "To a friend. “What do you prefer?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p45.a",
+        "text": "Qu'est-ce que tu préfères ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p46.q",
+        "text": "“We prefer eating here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p46.a",
+        "text": "On préfère manger ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p47.q",
+        "text": "“He prefers taking the train.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p47.a",
+        "text": "Il préfère prendre le train.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e15",
+      "type": "explain",
+      "introduces": [
+        "ou"
+      ],
+      "lines": [
+        {
+          "id": "u1l16.e15.1",
+          "text": "To offer a choice, you need “or”. It sounds exactly like the word for “where”. “Tea or coffee”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e15.2",
+          "text": "le thé ou le café",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p48.q",
+        "text": "To a friend. How would you say “do you prefer tea or coffee?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p48.a",
+        "text": "Tu préfères le thé ou le café ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu préfères le thé ou le café ?"
+      ]
+    },
+    {
+      "id": "u1l16.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p49.q",
+        "text": "To a friend. “Do you want some tea or some coffee?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p49.a",
+        "text": "Tu veux du thé ou du café ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux du thé ou du café ?"
+      ]
+    },
+    {
+      "id": "u1l16.v10",
+      "type": "review",
+      "ref": "u1l16.p41"
+    },
+    {
+      "id": "u1l16.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l16.e16.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p50.q",
+        "text": "“I like coffee, but I don't want any coffee now.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p50.a",
+        "text": "J'aime le café, mais je ne veux pas de café maintenant.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p51.q",
+        "text": "To a stranger. “I don't like wine. Do you have any water, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p51.a",
+        "text": "Je n'aime pas le vin. Vous avez de l'eau, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je n'aime pas le vin. Est-ce que vous avez de l'eau, s'il vous plaît ?"
+      ]
+    },
+    {
+      "id": "u1l16.v11",
+      "type": "review",
+      "ref": "u1l16.p49"
+    },
+    {
+      "id": "u1l16.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p52.q",
+        "text": "“I think she likes working here, but she prefers living in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p52.a",
+        "text": "Je pense qu'elle aime travailler ici, mais elle préfère habiter à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je pense qu'elle aime bien travailler ici, mais elle préfère habiter à Lyon."
+      ]
+    },
+    {
+      "id": "u1l16.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p53.q",
+        "text": "To a friend. “I'm hungry. Do you like soup, or do you prefer salad?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p53.a",
+        "text": "J'ai faim. Tu aimes la soupe, ou tu préfères la salade ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'ai faim. Est-ce que tu aimes la soupe, ou est-ce que tu préfères la salade ?"
+      ]
+    },
+    {
+      "id": "u1l16.v12",
+      "type": "review",
+      "ref": "u1l16.p32"
+    },
+    {
+      "id": "u1l16.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p54.q",
+        "text": "“They love Paris, but they don't like the hotel, because it's very expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p54.a",
+        "text": "Ils adorent Paris, mais ils n'aiment pas l'hôtel, parce que c'est très cher.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p55.q",
+        "text": "“I love coffee, but I don't like tea.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p55.a",
+        "text": "J'adore le café, mais je n'aime pas le thé.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.v13",
+      "type": "review",
+      "ref": "u1l16.p46"
+    },
+    {
+      "id": "u1l16.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l16.e17.1",
+          "text": "Look at what you can do now. You can say what you like, love and prefer, and ask other people about their tastes. That's the start of many good conversations.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l16.e17.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l16.p56",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l16.p56.q",
+        "text": "To a friend. “I love speaking French with you. And you, what do you like doing in Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l16.p56.a",
+        "text": "J'adore parler français avec toi. Et toi, qu'est-ce que tu aimes faire à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l16.e18",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l16.e18.1",
+          "text": "That's the end of lesson sixteen. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson seventeen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

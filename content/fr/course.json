@@ -140,6 +140,13 @@
           "summary": "Ask for food and drink: bread, water, wine, coffee, soup and salad. Learn the little words for “some” that French never leaves out, add “to eat” and “to drink”, and say “I don't want any wine”.",
           "minutes": 21,
           "file": "u1l15.json"
+        },
+        {
+          "id": "u1l16",
+          "title": "Likes and dislikes",
+          "summary": "Say what you like, love and prefer, from coffee and music to speaking French. Learn why French says “the” when English says nothing, and ask a friend, “do you prefer tea or coffee?”.",
+          "minutes": 20,
+          "file": "u1l16.json"
         }
       ]
     }
