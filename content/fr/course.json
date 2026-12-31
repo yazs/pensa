@@ -147,6 +147,13 @@
           "summary": "Say what you like, love and prefer, from coffee and music to speaking French. Learn why French says “the” when English says nothing, and ask a friend, “do you prefer tea or coffee?”.",
           "minutes": 20,
           "file": "u1l16.json"
+        },
+        {
+          "id": "u1l17",
+          "title": "Going places, going to do",
+          "summary": "Say where you're going: to the restaurant, to the station, to a friend's place. Then use the same verb to talk about your plans, from “I'm going to call you” to “we're going to eat at the restaurant tonight”.",
+          "minutes": 22,
+          "file": "u1l17.json"
         }
       ]
     }

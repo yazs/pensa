@@ -1,0 +1,1663 @@
+{
+  "id": "u1l17",
+  "title": "Going places, going to do",
+  "steps": [
+    {
+      "id": "u1l17.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l17.e01.1",
+          "text": "Welcome back to lesson seventeen. Today you'll start moving. You'll go to the restaurant, to the station and to a friend's place, and you'll say what you're going to do tomorrow.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p01.q",
+        "text": "How would you say “I prefer tea, but she loves coffee”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p01.a",
+        "text": "Je préfère le thé, mais elle adore le café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v01",
+      "type": "review",
+      "ref": "u1l16.p46"
+    },
+    {
+      "id": "u1l17.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p02.q",
+        "text": "To a stranger. “Where is the train, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p02.a",
+        "text": "Où est le train, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v02",
+      "type": "review",
+      "ref": "u1l15.p42"
+    },
+    {
+      "id": "u1l17.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p03.q",
+        "text": "“I'd like to eat, but I have to work.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p03.a",
+        "text": "Je voudrais manger, mais je dois travailler.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v03",
+      "type": "review",
+      "ref": "u1l14.p26"
+    },
+    {
+      "id": "u1l17.e02",
+      "type": "explain",
+      "introduces": [
+        "je vais"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e02.1",
+          "text": "Good. Let's start with “to go”. It's one of the most useful verbs in French, and it changes more than most, so we'll take it one piece at a time. “I'm going to Paris”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e02.2",
+          "text": "je vais à Paris",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e02.3",
+          "text": "The word before the city is the one you know from “I live in Paris”. It means “to” as well as “in”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l17.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l17.r01.t",
+        "text": "je vais à Paris",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p04.q",
+        "text": "How would you say “I'm going to Lyon”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p04.a",
+        "text": "Je vais à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p05.q",
+        "text": "“I'm not going to Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p05.a",
+        "text": "Je ne vais pas à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.e03",
+      "type": "explain",
+      "introduces": [
+        "tu vas",
+        "elle va"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e03.1",
+          "text": "To a friend, the vowel changes. “You're going to Milan”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e03.2",
+          "text": "tu vas à Milan",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e03.3",
+          "text": "After “he”, “she” and “we”, the verb sounds just the same. “She's going to Milan”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e03.4",
+          "text": "elle va à Milan",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p06.q",
+        "text": "To a friend. How would you say “are you going to Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p06.a",
+        "text": "Tu vas à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu vas à Paris ?"
+      ]
+    },
+    {
+      "id": "u1l17.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p07.q",
+        "text": "“He's going to Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p07.a",
+        "text": "Il va à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p08.q",
+        "text": "“We're not going to Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p08.a",
+        "text": "On ne va pas à Milan.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p09.q",
+        "text": "“Who's going to Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p09.a",
+        "text": "Qui va à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p10.q",
+        "text": "To a friend. “Where are you going?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p10.a",
+        "text": "Où est-ce que tu vas ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Tu vas où ?"
+      ]
+    },
+    {
+      "id": "u1l17.v04",
+      "type": "review",
+      "ref": "u1l17.p05"
+    },
+    {
+      "id": "u1l17.e04",
+      "type": "explain",
+      "introduces": [
+        "demain"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e04.1",
+          "text": "When are you going? Here's “tomorrow”. It rhymes with the French word for “bread”, and it can go at the end, just as in English. “I'm going to Lyon tomorrow”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e04.2",
+          "text": "je vais à Lyon demain",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p11.q",
+        "text": "How would you say “she's going to Paris tomorrow”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p11.a",
+        "text": "Elle va à Paris demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, elle va à Paris."
+      ]
+    },
+    {
+      "id": "u1l17.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p12.q",
+        "text": "“I'm not working tomorrow.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p12.a",
+        "text": "Je ne travaille pas demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, je ne travaille pas."
+      ]
+    },
+    {
+      "id": "u1l17.e05",
+      "type": "explain",
+      "introduces": [
+        "vous allez"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e05.1",
+          "text": "To a stranger, the verb is completely different. It starts with a vowel sound, so listen for the z that links the two words. “You're going to Paris”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e05.2",
+          "text": "vous allez à Paris",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p13.q",
+        "text": "To a stranger. How would you say “are you going to Lyon?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p13.a",
+        "text": "Vous allez à Lyon ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que vous allez à Lyon ?"
+      ]
+    },
+    {
+      "id": "u1l17.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p14.q",
+        "text": "To a stranger. “When are you going to Paris?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p14.a",
+        "text": "Quand est-ce que vous allez à Paris ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Vous allez à Paris quand ?"
+      ]
+    },
+    {
+      "id": "u1l17.e06",
+      "type": "explain",
+      "introduces": [
+        "ils vont"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e06.1",
+          "text": "And “they”. This one rhymes with the verb in “they have” and “they are”. “They're going to Lyon”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e06.2",
+          "text": "ils vont à Lyon",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p15.q",
+        "text": "How would you say “they're going to Milan tomorrow”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p15.a",
+        "text": "Ils vont à Milan demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, ils vont à Milan."
+      ]
+    },
+    {
+      "id": "u1l17.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p16.q",
+        "text": "“They're not going to Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p16.a",
+        "text": "Ils ne vont pas à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v05",
+      "type": "review",
+      "ref": "u1l17.p10"
+    },
+    {
+      "id": "u1l17.e07",
+      "type": "explain",
+      "introduces": [
+        "aller"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e07.1",
+          "text": "Now “to go” itself. It sounds exactly like the form you use with a stranger. “I'd like to go to Paris”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e07.2",
+          "text": "je voudrais aller à Paris",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p17.q",
+        "text": "How would you say “I'd like to go to Lyon tomorrow”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p17.a",
+        "text": "Je voudrais aller à Lyon demain.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p18.q",
+        "text": "To a friend. “Do you want to go to Paris with me?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p18.a",
+        "text": "Tu veux aller à Paris avec moi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux aller à Paris avec moi ?"
+      ]
+    },
+    {
+      "id": "u1l17.v06",
+      "type": "review",
+      "ref": "u1l17.p14"
+    },
+    {
+      "id": "u1l17.e08",
+      "type": "explain",
+      "introduces": [
+        "le restaurant"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e08.1",
+          "text": "Cities are easy. Now, other places. This one goes with “document”. You'll recognize it, but the t at the end is silent. “The restaurant”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e08.2",
+          "text": "le restaurant",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p19.q",
+        "text": "How would you say “the restaurant is very expensive”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p19.a",
+        "text": "Le restaurant est très cher.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.e09",
+      "type": "explain",
+      "introduces": [
+        "au restaurant"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e09.1",
+          "text": "When “to” meets “the”, something happens. With words like “document”, the two melt together into one short word. It sounds like “oh”. “I'm going to the restaurant”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e09.2",
+          "text": "je vais au restaurant",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l17.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l17.r02.t",
+        "text": "je vais au restaurant",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p20.q",
+        "text": "How would you say “they're going to the restaurant”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p20.a",
+        "text": "Ils vont au restaurant.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l17.p20.s",
+          "text": "Ils vont à le restaurant.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l17.p20.f1",
+            "text": "Very logical, but French never says those two side by side here. They melt into one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l17.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p21.q",
+        "text": "The word for “coffee” is also the place where you drink it. “I'm going to the café.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p21.a",
+        "text": "Je vais au café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p22.q",
+        "text": "“Shall we go to the restaurant?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p22.a",
+        "text": "On va au restaurant ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l17.p22.h",
+        "text": "To suggest it, use “we”, and let your voice rise.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l17.e10",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l17.e10.1",
+          "text": "The same little word also means “at the”. So this is “I'm at the restaurant”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e10.2",
+          "text": "je suis au restaurant",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p23.q",
+        "text": "How would you say “she's at the café”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p23.a",
+        "text": "Elle est au café.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p24.q",
+        "text": "“I like eating at the restaurant.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p24.a",
+        "text": "J'aime manger au restaurant.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "J'aime bien manger au restaurant."
+      ]
+    },
+    {
+      "id": "u1l17.v07",
+      "type": "review",
+      "ref": "u1l17.p18"
+    },
+    {
+      "id": "u1l17.e11",
+      "type": "explain",
+      "introduces": [
+        "la gare",
+        "à la gare"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e11.1",
+          "text": "Next, the train station. The word is a cousin of “garage”, and it goes with “situation”. “The station”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e11.2",
+          "text": "la gare",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e11.3",
+          "text": "With this family, nothing melts. You simply say both words. “To the station”, or “at the station”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e11.4",
+          "text": "à la gare",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p25.q",
+        "text": "To a stranger. How would you say “where is the station, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p25.a",
+        "text": "Où est la gare, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p26.q",
+        "text": "“I'm going to the station.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p26.a",
+        "text": "Je vais à la gare.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l17.p26.s",
+          "text": "Je vais au gare.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l17.p26.f1",
+            "text": "Nearly. “Station” goes with “situation”, so the two words stay apart.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l17.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p27.q",
+        "text": "“They're at the station.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p27.a",
+        "text": "Ils sont à la gare.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.e12",
+      "type": "explain",
+      "introduces": [
+        "à l'hôtel"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e12.1",
+          "text": "Before a vowel sound, “the” shrinks and joins on, as always. “I'm going to the hotel”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e12.2",
+          "text": "je vais à l'hôtel",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p28.q",
+        "text": "How would you say “we're going to the hotel”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p28.a",
+        "text": "On va à l'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p29.q",
+        "text": "“He's at the hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p29.a",
+        "text": "Il est à l'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v08",
+      "type": "review",
+      "ref": "u1l17.p22"
+    },
+    {
+      "id": "u1l17.e13",
+      "type": "explain",
+      "introduces": [
+        "les toilettes",
+        "aux toilettes"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e13.1",
+          "text": "Here's a word every traveler needs. In French, it's always more than one, even if there's only one. “The toilets”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e13.2",
+          "text": "les toilettes",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e13.3",
+          "text": "And here, “to” and “the” melt again. The spelling is a little different, but the sound is the same “oh”. “I'm going to the toilet”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e13.4",
+          "text": "je vais aux toilettes",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p30.q",
+        "text": "To a stranger. How would you say “where are the toilets, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p30.a",
+        "text": "Où sont les toilettes, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p31.q",
+        "text": "“She's going to the toilet.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p31.a",
+        "text": "Elle va aux toilettes.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v09",
+      "type": "review",
+      "ref": "u1l17.p26"
+    },
+    {
+      "id": "u1l17.e14",
+      "type": "explain",
+      "introduces": [
+        "ce soir"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e14.1",
+          "text": "Now, “tonight”. French says “this evening”, and the end rhymes with the verb for “to see”. “I'm working tonight”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e14.2",
+          "text": "je travaille ce soir",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p32.q",
+        "text": "How would you say “we're going to the restaurant tonight”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p32.a",
+        "text": "On va au restaurant ce soir.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Ce soir, on va au restaurant."
+      ]
+    },
+    {
+      "id": "u1l17.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p33.q",
+        "text": "To a friend. “Are you working tonight?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p33.a",
+        "text": "Tu travailles ce soir ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu travailles ce soir ?"
+      ]
+    },
+    {
+      "id": "u1l17.e15",
+      "type": "explain",
+      "introduces": [
+        "chez Marc",
+        "chez moi"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e15.1",
+          "text": "What if you're going to a person's place? French has one little word for that. It sounds like “shay”, and it means “to someone's home”. “I'm going to Marc's place”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e15.2",
+          "text": "je vais chez Marc",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e15.3",
+          "text": "It works for being there too. “I'm at home” is “I'm at my place”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e15.4",
+          "text": "je suis chez moi",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l17.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l17.r03.t",
+        "text": "je vais chez Marc",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p34.q",
+        "text": "How would you say “I'm going to Anna's place”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p34.a",
+        "text": "Je vais chez Anna.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l17.p34.s",
+          "text": "Je vais à Anna.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l17.p34.f1",
+            "text": "Careful. That little word is for cities and places. For a person's home, use the new one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l17.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p35.q",
+        "text": "To a friend. “Are you at home?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p35.a",
+        "text": "Tu es chez toi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu es chez toi ?"
+      ],
+      "hint": {
+        "id": "u1l17.p35.h",
+        "text": "Say “at your place”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l17.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p36.q",
+        "text": "“We're eating at my place tonight.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p36.a",
+        "text": "On mange chez moi ce soir.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Ce soir, on mange chez moi."
+      ]
+    },
+    {
+      "id": "u1l17.v10",
+      "type": "review",
+      "ref": "u1l17.p30"
+    },
+    {
+      "id": "u1l17.e16",
+      "type": "explain",
+      "introduces": [
+        "je vais manger"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e16.1",
+          "text": "Now the best part. With this one verb, you can talk about the future. In English, you say “I'm going to eat”. French does the same, and you don't need any extra word for “to”. “I'm going to eat”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e16.2",
+          "text": "je vais manger",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l17.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l17.r04.t",
+        "text": "je vais manger ce soir",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p37.q",
+        "text": "How would you say “I'm going to work tomorrow”? You're talking about working, not about a place.",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p37.a",
+        "text": "Je vais travailler demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, je vais travailler."
+      ],
+      "student": {
+        "line": {
+          "id": "u1l17.p37.s",
+          "text": "Je vais à travailler demain.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l17.p37.f1",
+            "text": "Good try, but “to work” is already one word in French. Leave out the extra one.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l17.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p38.q",
+        "text": "“She's going to call Marc.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p38.a",
+        "text": "Elle va appeler Marc.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p39.q",
+        "text": "“They're going to visit the monuments.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p39.a",
+        "text": "Ils vont visiter les monuments.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p40.q",
+        "text": "To a stranger. “Are you going to take the train?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p40.a",
+        "text": "Vous allez prendre le train ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que vous allez prendre le train ?"
+      ]
+    },
+    {
+      "id": "u1l17.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p41.q",
+        "text": "To a friend. “What are you going to do tonight?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p41.a",
+        "text": "Qu'est-ce que tu vas faire ce soir ?",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v11",
+      "type": "review",
+      "ref": "u1l17.p35"
+    },
+    {
+      "id": "u1l17.e17",
+      "type": "explain",
+      "introduces": [
+        "je ne vais pas travailler"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e17.1",
+          "text": "To say what you're not going to do, wrap “not” around the first verb, as you've done since “I can't”. “I'm not going to work”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e17.2",
+          "text": "je ne vais pas travailler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p42.q",
+        "text": "How would you say “we're not going to eat here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p42.a",
+        "text": "On ne va pas manger ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p43.q",
+        "text": "“He's not going to accept.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p43.a",
+        "text": "Il ne va pas accepter.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p44.q",
+        "text": "“I'm not going to drink any wine tonight.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p44.a",
+        "text": "Je ne vais pas boire de vin ce soir.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l17.p44.s",
+          "text": "Je ne vais pas boire de vin ce soir.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l17.p44.f1",
+            "text": "Excellent. You even remembered the tiny word before “wine”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l17.v12",
+      "type": "review",
+      "ref": "u1l17.p38"
+    },
+    {
+      "id": "u1l17.e18",
+      "type": "explain",
+      "introduces": [
+        "je vais le faire",
+        "je vais t'appeler"
+      ],
+      "lines": [
+        {
+          "id": "u1l17.e18.1",
+          "text": "And small words like “it” and “you” stay where you know them, just before the second verb. “I'm going to do it”, and to a friend, “I'm going to call you”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e18.2",
+          "text": "je vais le faire",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l17.e18.3",
+          "text": "je vais t'appeler",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p45.q",
+        "text": "How would you say “I'm going to do it tomorrow”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p45.a",
+        "text": "Je vais le faire demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, je vais le faire."
+      ]
+    },
+    {
+      "id": "u1l17.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p46.q",
+        "text": "To a friend. “I'm going to help you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p46.a",
+        "text": "Je vais t'aider.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p47.q",
+        "text": "To a friend. “Are you going to call me tonight?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p47.a",
+        "text": "Tu vas m'appeler ce soir ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu vas m'appeler ce soir ?"
+      ]
+    },
+    {
+      "id": "u1l17.v13",
+      "type": "review",
+      "ref": "u1l17.p41"
+    },
+    {
+      "id": "u1l17.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l17.e19.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p48.q",
+        "text": "To a friend. “I'm going to the station now. Are you going to take the train too?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p48.a",
+        "text": "Je vais à la gare maintenant. Tu vas prendre le train aussi ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je vais à la gare maintenant. Est-ce que tu vas prendre le train aussi ?"
+      ]
+    },
+    {
+      "id": "u1l17.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p49.q",
+        "text": "“They're going to Paris tomorrow, but they don't have a hotel.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p49.a",
+        "text": "Ils vont à Paris demain, mais ils n'ont pas d'hôtel.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v14",
+      "type": "review",
+      "ref": "u1l17.p36"
+    },
+    {
+      "id": "u1l17.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p50.q",
+        "text": "“I'd like to go to the restaurant, but I have to go to the station.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p50.a",
+        "text": "Je voudrais aller au restaurant, mais je dois aller à la gare.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p51.q",
+        "text": "“We're going to Marc's place tonight, because he's going to prepare some soup.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p51.a",
+        "text": "On va chez Marc ce soir, parce qu'il va préparer de la soupe.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.v15",
+      "type": "review",
+      "ref": "u1l17.p42"
+    },
+    {
+      "id": "u1l17.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p52.q",
+        "text": "“I'm very tired. I'm not going to work tomorrow.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p52.a",
+        "text": "Je suis très fatigué. Je ne vais pas travailler demain.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Je suis très fatiguée. Je ne vais pas travailler demain."
+      ]
+    },
+    {
+      "id": "u1l17.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p53.q",
+        "text": "“We're going to eat at the restaurant tonight.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p53.a",
+        "text": "On va manger au restaurant ce soir.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Ce soir, on va manger au restaurant."
+      ]
+    },
+    {
+      "id": "u1l17.v16",
+      "type": "review",
+      "ref": "u1l17.p47"
+    },
+    {
+      "id": "u1l17.e20",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l17.e20.1",
+          "text": "Look at what you can do now. You can say where you're going, ask the way to the station, and make plans for tonight and tomorrow.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l17.e20.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l17.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l17.p54.q",
+        "text": "To a friend. “What are you going to do tomorrow? I'm going to visit Lyon, and I'd like to eat at the restaurant with you.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l17.p54.a",
+        "text": "Qu'est-ce que tu vas faire demain ? Je vais visiter Lyon, et je voudrais manger au restaurant avec toi.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l17.e21",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l17.e21.1",
+          "text": "That's the end of lesson seventeen. Well done. Anything you missed will come back next time, so there's nothing to worry about. See you in lesson eighteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}
