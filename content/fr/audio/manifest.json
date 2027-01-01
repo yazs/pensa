@@ -18650,6 +18650,1133 @@
    "text": "c8580b77",
    "hash": "be064223",
    "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p01.q": {
+   "file": "u1l18.p01.q.mp3",
+   "text": "59d2bcb8",
+   "hash": "096ff3ce",
+   "voice": "en-US-Chirp3-HD-Achernar",
+   "retaken": true,
+   "rate": 0.9
+  },
+  "u1l18.p01.a": {
+   "file": "u1l18.p01.a.mp3",
+   "text": "a0e80281",
+   "hash": "f77e2353",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e01.2": {
+   "file": "u1l18.e01.2.mp3",
+   "text": "39546869",
+   "hash": "155e54bd",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e01.1": {
+   "file": "u1l18.e01.1.mp3",
+   "text": "6a40267e",
+   "hash": "f6fba814",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p02.q": {
+   "file": "u1l18.p02.q.mp3",
+   "text": "aa3dca4c",
+   "hash": "7872bfa2",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p03.q": {
+   "file": "u1l18.p03.q.mp3",
+   "text": "9014343b",
+   "hash": "44cf8507",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p02.a": {
+   "file": "u1l18.p02.a.mp3",
+   "text": "6e018e1e",
+   "hash": "3a1d19e2",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p03.a": {
+   "file": "u1l18.p03.a.mp3",
+   "text": "accd5e3b",
+   "hash": "9da591fd",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e02.3": {
+   "file": "u1l18.e02.3.mp3",
+   "text": "04dcdf28",
+   "hash": "08c1b99e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e02.1": {
+   "file": "u1l18.e02.1.mp3",
+   "text": "47a194bb",
+   "hash": "137b7e87",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e02.2": {
+   "file": "u1l18.e02.2.mp3",
+   "text": "b218d155",
+   "hash": "ac694837",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r01.1": {
+   "file": "u1l18.r01.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p04.a": {
+   "file": "u1l18.p04.a.mp3",
+   "text": "4ecdf266",
+   "hash": "6c604e1a",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p05.q": {
+   "file": "u1l18.p05.q.mp3",
+   "text": "cdcc38af",
+   "hash": "6d0c535b",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r01.t": {
+   "file": "u1l18.r01.t.mp3",
+   "text": "b218d155",
+   "hash": "ac694837",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p04.q": {
+   "file": "u1l18.p04.q.mp3",
+   "text": "e7ecfd88",
+   "hash": "e3b5987e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p05.a": {
+   "file": "u1l18.p05.a.mp3",
+   "text": "456e16b9",
+   "hash": "cbd8dc5b",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p06.a": {
+   "file": "u1l18.p06.a.mp3",
+   "text": "4793007d",
+   "hash": "21862b0f",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p06.q": {
+   "file": "u1l18.p06.q.mp3",
+   "text": "e23483c3",
+   "hash": "8e11c0af",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e03.2": {
+   "file": "u1l18.e03.2.mp3",
+   "text": "8ddee277",
+   "hash": "1c7e4b99",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p07.a": {
+   "file": "u1l18.p07.a.mp3",
+   "text": "c54702c6",
+   "hash": "c5e2317a",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p07.q": {
+   "file": "u1l18.p07.q.mp3",
+   "text": "34816d94",
+   "hash": "59c8dfca",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e04.3": {
+   "file": "u1l18.e04.3.mp3",
+   "text": "355f1381",
+   "hash": "3f988e53",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e04.2": {
+   "file": "u1l18.e04.2.mp3",
+   "text": "dbb9d0af",
+   "hash": "fff269c1",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e03.1": {
+   "file": "u1l18.e03.1.mp3",
+   "text": "12b5507b",
+   "hash": "4d961bc7",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r02.t": {
+   "file": "u1l18.r02.t.mp3",
+   "text": "355f1381",
+   "hash": "3f988e53",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r02.1": {
+   "file": "u1l18.r02.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p08.q": {
+   "file": "u1l18.p08.q.mp3",
+   "text": "c57ec66d",
+   "hash": "3be28111",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p08.a": {
+   "file": "u1l18.p08.a.mp3",
+   "text": "ed493515",
+   "hash": "4057a077",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e04.1": {
+   "file": "u1l18.e04.1.mp3",
+   "text": "077a0c33",
+   "hash": "78fc63bf",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e05.2": {
+   "file": "u1l18.e05.2.mp3",
+   "text": "8e91ed03",
+   "hash": "c706fb55",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p09.q": {
+   "file": "u1l18.p09.q.mp3",
+   "text": "ac4a649d",
+   "hash": "b0219521",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p09.a": {
+   "file": "u1l18.p09.a.mp3",
+   "text": "5875dc36",
+   "hash": "883d52aa",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e05.1": {
+   "file": "u1l18.e05.1.mp3",
+   "text": "c9f1939b",
+   "hash": "013b2367",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p10.a": {
+   "file": "u1l18.p10.a.mp3",
+   "text": "14e2cb41",
+   "hash": "cb524b93",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p10.q": {
+   "file": "u1l18.p10.q.mp3",
+   "text": "4474ba54",
+   "hash": "756cf80a",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e06.2": {
+   "file": "u1l18.e06.2.mp3",
+   "text": "ffbdd25b",
+   "hash": "af83f61d",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p11.a": {
+   "file": "u1l18.p11.a.mp3",
+   "text": "e4043638",
+   "hash": "61ae347c",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e06.1": {
+   "file": "u1l18.e06.1.mp3",
+   "text": "7e11ea7c",
+   "hash": "d43b76f2",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p12.q": {
+   "file": "u1l18.p12.q.mp3",
+   "text": "64307844",
+   "hash": "0323961a",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p11.q": {
+   "file": "u1l18.p11.q.mp3",
+   "text": "f9df80a9",
+   "hash": "87dc417d",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p12.a": {
+   "file": "u1l18.p12.a.mp3",
+   "text": "76a51e4d",
+   "hash": "a8c8bf1f",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p12.h": {
+   "file": "u1l18.p12.h.mp3",
+   "text": "b8e1c5c1",
+   "hash": "07befab5",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e07.1": {
+   "file": "u1l18.e07.1.mp3",
+   "text": "aabf6773",
+   "hash": "c93c047f",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e07.2": {
+   "file": "u1l18.e07.2.mp3",
+   "text": "134921da",
+   "hash": "d0fd23ce",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r03.1": {
+   "file": "u1l18.r03.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e07.3": {
+   "file": "u1l18.e07.3.mp3",
+   "text": "cad4e568",
+   "hash": "f682175e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r03.t": {
+   "file": "u1l18.r03.t.mp3",
+   "text": "134921da",
+   "hash": "d0fd23ce",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p13.q": {
+   "file": "u1l18.p13.q.mp3",
+   "text": "4f053137",
+   "hash": "26fbd863",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p13.a": {
+   "file": "u1l18.p13.a.mp3",
+   "text": "c0f9fbbe",
+   "hash": "ec9b4502",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p14.q": {
+   "file": "u1l18.p14.q.mp3",
+   "text": "9fa63cc2",
+   "hash": "d89798a8",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p15.q": {
+   "file": "u1l18.p15.q.mp3",
+   "text": "365df0d9",
+   "hash": "5b29490d",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p14.a": {
+   "file": "u1l18.p14.a.mp3",
+   "text": "876b7dd1",
+   "hash": "3f7310a3",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p15.a": {
+   "file": "u1l18.p15.a.mp3",
+   "text": "a8392694",
+   "hash": "432b3e78",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p16.q": {
+   "file": "u1l18.p16.q.mp3",
+   "text": "59bfdc2a",
+   "hash": "1d77ac70",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p16.a": {
+   "file": "u1l18.p16.a.mp3",
+   "text": "f17ac10e",
+   "hash": "30f50552",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e08.2": {
+   "file": "u1l18.e08.2.mp3",
+   "text": "aa82e01d",
+   "hash": "48e2a02f",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e08.3": {
+   "file": "u1l18.e08.3.mp3",
+   "text": "de556b48",
+   "hash": "3b5308cc",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p17.a": {
+   "file": "u1l18.p17.a.mp3",
+   "text": "c79fa883",
+   "hash": "9b0271d5",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p17.q": {
+   "file": "u1l18.p17.q.mp3",
+   "text": "06bb4d05",
+   "hash": "6e507aa9",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p18.q": {
+   "file": "u1l18.p18.q.mp3",
+   "text": "d9c55022",
+   "hash": "ad320f08",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e08.1": {
+   "file": "u1l18.e08.1.mp3",
+   "text": "1acef5a7",
+   "hash": "194deff3",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p18.a": {
+   "file": "u1l18.p18.a.mp3",
+   "text": "066ccff0",
+   "hash": "b7f263e4",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e09.1": {
+   "file": "u1l18.e09.1.mp3",
+   "text": "076b8205",
+   "hash": "270489a9",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r04.1": {
+   "file": "u1l18.r04.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e09.2": {
+   "file": "u1l18.e09.2.mp3",
+   "text": "08829f1a",
+   "hash": "6071bc8e",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e09.3": {
+   "file": "u1l18.e09.3.mp3",
+   "text": "dbd80c05",
+   "hash": "7a4707a9",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r04.t": {
+   "file": "u1l18.r04.t.mp3",
+   "text": "08829f1a",
+   "hash": "6071bc8e",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p19.q": {
+   "file": "u1l18.p19.q.mp3",
+   "text": "68685eb0",
+   "hash": "7919c4a6",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p19.a": {
+   "file": "u1l18.p19.a.mp3",
+   "text": "e8ba7d79",
+   "hash": "7c0a479b",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p20.q": {
+   "file": "u1l18.p20.q.mp3",
+   "text": "72991900",
+   "hash": "03a9d196",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p20.a": {
+   "file": "u1l18.p20.a.mp3",
+   "text": "9487d71a",
+   "hash": "58f9a48e",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p21.q": {
+   "file": "u1l18.p21.q.mp3",
+   "text": "4b45d871",
+   "hash": "50047e05",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p21.a": {
+   "file": "u1l18.p21.a.mp3",
+   "text": "72a6ba37",
+   "hash": "a5e3c7d9",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p22.q": {
+   "file": "u1l18.p22.q.mp3",
+   "text": "80fe3868",
+   "hash": "5f80205e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p22.a": {
+   "file": "u1l18.p22.a.mp3",
+   "text": "39b37da4",
+   "hash": "70e1aa48",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p22.s": {
+   "file": "u1l18.p22.s.mp3",
+   "text": "39b37da4",
+   "hash": "4cdd823b",
+   "voice": "fr-FR-Chirp3-HD-Aoede"
+  },
+  "u1l18.p22.f1": {
+   "file": "u1l18.p22.f1.mp3",
+   "text": "d65ecfb7",
+   "hash": "d3712be3",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p23.q": {
+   "file": "u1l18.p23.q.mp3",
+   "text": "66bbc2ee",
+   "hash": "88cc8c64",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p23.a": {
+   "file": "u1l18.p23.a.mp3",
+   "text": "ecb1ef60",
+   "hash": "59433414",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p23.h": {
+   "file": "u1l18.p23.h.mp3",
+   "text": "addf74ca",
+   "hash": "6fa0d510",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p24.q": {
+   "file": "u1l18.p24.q.mp3",
+   "text": "416b70da",
+   "hash": "2ec31bc0",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p24.a": {
+   "file": "u1l18.p24.a.mp3",
+   "text": "ce0cc3ba",
+   "hash": "48c4d32e",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r05.1": {
+   "file": "u1l18.r05.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e10.2": {
+   "file": "u1l18.e10.2.mp3",
+   "text": "23fc2903",
+   "hash": "c59ccf55",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e10.1": {
+   "file": "u1l18.e10.1.mp3",
+   "text": "5ab1b956",
+   "hash": "9fe9964c",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p25.q": {
+   "file": "u1l18.p25.q.mp3",
+   "text": "265ee70e",
+   "hash": "127f6504",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r05.t": {
+   "file": "u1l18.r05.t.mp3",
+   "text": "23fc2903",
+   "hash": "c59ccf55",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e10.3": {
+   "file": "u1l18.e10.3.mp3",
+   "text": "d8e47f14",
+   "hash": "aa529c4a",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p25.a": {
+   "file": "u1l18.p25.a.mp3",
+   "text": "0560007c",
+   "hash": "8f8b78b0",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p26.a": {
+   "file": "u1l18.p26.a.mp3",
+   "text": "1b07fd1e",
+   "hash": "9e2f2ee2",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p26.q": {
+   "file": "u1l18.p26.q.mp3",
+   "text": "85660ac9",
+   "hash": "503f099d",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p27.a": {
+   "file": "u1l18.p27.a.mp3",
+   "text": "3f218968",
+   "hash": "9155696c",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p27.q": {
+   "file": "u1l18.p27.q.mp3",
+   "text": "51e77b86",
+   "hash": "38178c1c",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r06.1": {
+   "file": "u1l18.r06.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e11.2": {
+   "file": "u1l18.e11.2.mp3",
+   "text": "1c30a13c",
+   "hash": "c61628f0",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e11.3": {
+   "file": "u1l18.e11.3.mp3",
+   "text": "5120481f",
+   "hash": "be95172b",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e11.1": {
+   "file": "u1l18.e11.1.mp3",
+   "text": "0e567701",
+   "hash": "c819a475",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p28.q": {
+   "file": "u1l18.p28.q.mp3",
+   "text": "5c075584",
+   "hash": "34b847da",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r06.t": {
+   "file": "u1l18.r06.t.mp3",
+   "text": "1c30a13c",
+   "hash": "c61628f0",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p28.a": {
+   "file": "u1l18.p28.a.mp3",
+   "text": "dcac2975",
+   "hash": "75c52f57",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p28.s": {
+   "file": "u1l18.p28.s.mp3",
+   "text": "c0f9fbbe",
+   "hash": "c593173d",
+   "voice": "fr-FR-Chirp3-HD-Aoede"
+  },
+  "u1l18.p29.q": {
+   "file": "u1l18.p29.q.mp3",
+   "text": "838f59c4",
+   "hash": "c32fc29a",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p29.a": {
+   "file": "u1l18.p29.a.mp3",
+   "text": "3d73287b",
+   "hash": "b1e477bd",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p30.q": {
+   "file": "u1l18.p30.q.mp3",
+   "text": "31c6a06c",
+   "hash": "6fa94c42",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p28.f1": {
+   "file": "u1l18.p28.f1.mp3",
+   "text": "6dc5b715",
+   "hash": "815272d9",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p30.a": {
+   "file": "u1l18.p30.a.mp3",
+   "text": "4eba50f6",
+   "hash": "84501dea",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e12.2": {
+   "file": "u1l18.e12.2.mp3",
+   "text": "b2082da1",
+   "hash": "a12c4273",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p31.q": {
+   "file": "u1l18.p31.q.mp3",
+   "text": "3c348398",
+   "hash": "4701da2e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e12.3": {
+   "file": "u1l18.e12.3.mp3",
+   "text": "a87546de",
+   "hash": "010df374",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p31.a": {
+   "file": "u1l18.p31.a.mp3",
+   "text": "1eddf061",
+   "hash": "c1f709b3",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e12.1": {
+   "file": "u1l18.e12.1.mp3",
+   "text": "850df3c7",
+   "hash": "5bb31313",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p32.q": {
+   "file": "u1l18.p32.q.mp3",
+   "text": "fa4ed9a3",
+   "hash": "6894cd0f",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p32.a": {
+   "file": "u1l18.p32.a.mp3",
+   "text": "ebfc8cb7",
+   "hash": "d30f0b59",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p33.q": {
+   "file": "u1l18.p33.q.mp3",
+   "text": "32954f6a",
+   "hash": "e0329d30",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p33.a": {
+   "file": "u1l18.p33.a.mp3",
+   "text": "f3b86e27",
+   "hash": "407d2149",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e13.2": {
+   "file": "u1l18.e13.2.mp3",
+   "text": "4cb4573f",
+   "hash": "f2f0b651",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r07.1": {
+   "file": "u1l18.r07.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r07.t": {
+   "file": "u1l18.r07.t.mp3",
+   "text": "a3d961f1",
+   "hash": "46862c43",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p34.q": {
+   "file": "u1l18.p34.q.mp3",
+   "text": "a0fa1e98",
+   "hash": "1f1e3b2e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p34.a": {
+   "file": "u1l18.p34.a.mp3",
+   "text": "eef819bb",
+   "hash": "06d0087d",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e13.1": {
+   "file": "u1l18.e13.1.mp3",
+   "text": "25d2e54f",
+   "hash": "39febffb",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p35.q": {
+   "file": "u1l18.p35.q.mp3",
+   "text": "c8744241",
+   "hash": "a7d18835",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p35.a": {
+   "file": "u1l18.p35.a.mp3",
+   "text": "bdd3642e",
+   "hash": "334d7cf2",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e14.2": {
+   "file": "u1l18.e14.2.mp3",
+   "text": "afd9587a",
+   "hash": "bcb7be6e",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e14.4": {
+   "file": "u1l18.e14.4.mp3",
+   "text": "d65e158d",
+   "hash": "4616a5df",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e14.3": {
+   "file": "u1l18.e14.3.mp3",
+   "text": "6e4a4f74",
+   "hash": "2e6603aa",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p36.q": {
+   "file": "u1l18.p36.q.mp3",
+   "text": "12311ae1",
+   "hash": "c2c0ee55",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e14.1": {
+   "file": "u1l18.e14.1.mp3",
+   "text": "1c87b255",
+   "hash": "3f882999",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p36.a": {
+   "file": "u1l18.p36.a.mp3",
+   "text": "d4e7452d",
+   "hash": "53a9cd7f",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p37.q": {
+   "file": "u1l18.p37.q.mp3",
+   "text": "1e1e5b2b",
+   "hash": "4439ff57",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p37.a": {
+   "file": "u1l18.p37.a.mp3",
+   "text": "c73240ed",
+   "hash": "7e19b6bf",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p37.s": {
+   "file": "u1l18.p37.s.mp3",
+   "text": "90c7d15f",
+   "hash": "12112bbc",
+   "voice": "fr-FR-Chirp3-HD-Aoede"
+  },
+  "u1l18.p37.f1": {
+   "file": "u1l18.p37.f1.mp3",
+   "text": "0792b98e",
+   "hash": "38a31484",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p38.a": {
+   "file": "u1l18.p38.a.mp3",
+   "text": "f0631dc1",
+   "hash": "00090f13",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p38.q": {
+   "file": "u1l18.p38.q.mp3",
+   "text": "6dab8c76",
+   "hash": "b8ef9dec",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e15.1": {
+   "file": "u1l18.e15.1.mp3",
+   "text": "37de79b9",
+   "hash": "1d8e036d",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r08.1": {
+   "file": "u1l18.r08.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e15.2": {
+   "file": "u1l18.e15.2.mp3",
+   "text": "97d4f85e",
+   "hash": "a52a0ea2",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e15.3": {
+   "file": "u1l18.e15.3.mp3",
+   "text": "4d8ce2e2",
+   "hash": "828c0c48",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r08.t": {
+   "file": "u1l18.r08.t.mp3",
+   "text": "97d4f85e",
+   "hash": "a52a0ea2",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p39.a": {
+   "file": "u1l18.p39.a.mp3",
+   "text": "002e565f",
+   "hash": "a06e6af1",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p39.q": {
+   "file": "u1l18.p39.q.mp3",
+   "text": "44c9d637",
+   "hash": "544a3763",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p39.s": {
+   "file": "u1l18.p39.s.mp3",
+   "text": "9b38d176",
+   "hash": "69c92505",
+   "voice": "fr-FR-Chirp3-HD-Aoede"
+  },
+  "u1l18.p40.q": {
+   "file": "u1l18.p40.q.mp3",
+   "text": "716101ae",
+   "hash": "562fe3a4",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p40.a": {
+   "file": "u1l18.p40.a.mp3",
+   "text": "14e8d34b",
+   "hash": "a9cdc9cd",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p40.h": {
+   "file": "u1l18.p40.h.mp3",
+   "text": "a31d6a6c",
+   "hash": "51768a42",
+   "voice": "en-US-Chirp3-HD-Achernar",
+   "retaken": true
+  },
+  "u1l18.p39.f1": {
+   "file": "u1l18.p39.f1.mp3",
+   "text": "442954de",
+   "hash": "275dbd74",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p41.a": {
+   "file": "u1l18.p41.a.mp3",
+   "text": "b369f376",
+   "hash": "22e6516a",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p41.q": {
+   "file": "u1l18.p41.q.mp3",
+   "text": "1b16d62c",
+   "hash": "2e93b382",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p42.q": {
+   "file": "u1l18.p42.q.mp3",
+   "text": "8361525b",
+   "hash": "52b244a7",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p42.a": {
+   "file": "u1l18.p42.a.mp3",
+   "text": "39a5d92d",
+   "hash": "56b3e97f",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p43.q": {
+   "file": "u1l18.p43.q.mp3",
+   "text": "b4ec97b6",
+   "hash": "6e8ab5ac",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p43.a": {
+   "file": "u1l18.p43.a.mp3",
+   "text": "1f5c8bd5",
+   "hash": "1cc503b7",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e16.2": {
+   "file": "u1l18.e16.2.mp3",
+   "text": "4cbd244c",
+   "hash": "49f77a80",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.r09.1": {
+   "file": "u1l18.r09.1.mp3",
+   "text": "529f0590",
+   "hash": "4b15aa06",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e16.3": {
+   "file": "u1l18.e16.3.mp3",
+   "text": "c53445a9",
+   "hash": "6551007d",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.r09.t": {
+   "file": "u1l18.r09.t.mp3",
+   "text": "4cbd244c",
+   "hash": "49f77a80",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e16.1": {
+   "file": "u1l18.e16.1.mp3",
+   "text": "a5357d6f",
+   "hash": "da8c769b",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p44.q": {
+   "file": "u1l18.p44.q.mp3",
+   "text": "fc3b311a",
+   "hash": "0865e480",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p44.a": {
+   "file": "u1l18.p44.a.mp3",
+   "text": "37055500",
+   "hash": "da340b34",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p45.q": {
+   "file": "u1l18.p45.q.mp3",
+   "text": "5dbcdd30",
+   "hash": "7099b826",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p45.a": {
+   "file": "u1l18.p45.a.mp3",
+   "text": "bd06e005",
+   "hash": "e3b14be7",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p47.q": {
+   "file": "u1l18.p47.q.mp3",
+   "text": "53f72a8f",
+   "hash": "bb57debb",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p46.q": {
+   "file": "u1l18.p46.q.mp3",
+   "text": "7a7f79b3",
+   "hash": "9aa0743f",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p46.a": {
+   "file": "u1l18.p46.a.mp3",
+   "text": "91374c22",
+   "hash": "7c8551c6",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p47.a": {
+   "file": "u1l18.p47.a.mp3",
+   "text": "d1f10a29",
+   "hash": "3e08f94b",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p48.a": {
+   "file": "u1l18.p48.a.mp3",
+   "text": "9cc74ab1",
+   "hash": "7bfb5183",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p49.q": {
+   "file": "u1l18.p49.q.mp3",
+   "text": "90e69aa5",
+   "hash": "a1bb27c9",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p48.q": {
+   "file": "u1l18.p48.q.mp3",
+   "text": "670a2592",
+   "hash": "67806898",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p49.a": {
+   "file": "u1l18.p49.a.mp3",
+   "text": "d06541d3",
+   "hash": "5682a7e5",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p50.a": {
+   "file": "u1l18.p50.a.mp3",
+   "text": "bf08d9d5",
+   "hash": "06cffdb7",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e17.1": {
+   "file": "u1l18.e17.1.mp3",
+   "text": "22f4f881",
+   "hash": "be82b0f5",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p50.q": {
+   "file": "u1l18.p50.q.mp3",
+   "text": "6ea94f5f",
+   "hash": "5b8558eb",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p51.q": {
+   "file": "u1l18.p51.q.mp3",
+   "text": "893c2eb4",
+   "hash": "9671056a",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p51.a": {
+   "file": "u1l18.p51.a.mp3",
+   "text": "cf9ba989",
+   "hash": "c6a35a2b",
+   "voice": "fr-FR-Chirp3-HD-Achird",
+   "retaken": true,
+   "rate": 0.8
+  },
+  "u1l18.p52.q": {
+   "file": "u1l18.p52.q.mp3",
+   "text": "c21921be",
+   "hash": "d2f5bcd4",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p52.a": {
+   "file": "u1l18.p52.a.mp3",
+   "text": "88cb32a5",
+   "hash": "a4240c07",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p53.q": {
+   "file": "u1l18.p53.q.mp3",
+   "text": "c37b9412",
+   "hash": "590c2c18",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p54.q": {
+   "file": "u1l18.p54.q.mp3",
+   "text": "6458fbf8",
+   "hash": "5b86528e",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p54.a": {
+   "file": "u1l18.p54.a.mp3",
+   "text": "1bb02dc0",
+   "hash": "5f22ca74",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p53.a": {
+   "file": "u1l18.p53.a.mp3",
+   "text": "296558d9",
+   "hash": "a41351fb",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.e18.2": {
+   "file": "u1l18.e18.2.mp3",
+   "text": "2846e7a3",
+   "hash": "2070970f",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e18.1": {
+   "file": "u1l18.e18.1.mp3",
+   "text": "1dad9b0c",
+   "hash": "a6b5b0e2",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.p55.a": {
+   "file": "u1l18.p55.a.mp3",
+   "text": "45688ca0",
+   "hash": "4247bad4",
+   "voice": "fr-FR-Chirp3-HD-Achird"
+  },
+  "u1l18.p55.q": {
+   "file": "u1l18.p55.q.mp3",
+   "text": "2ef3da9a",
+   "hash": "7090e900",
+   "voice": "en-US-Chirp3-HD-Achernar"
+  },
+  "u1l18.e19.1": {
+   "file": "u1l18.e19.1.mp3",
+   "text": "a972e678",
+   "hash": "4ed4ca0e",
+   "voice": "en-US-Chirp3-HD-Achernar"
   }
  },
  "engine": "Google Cloud Text-to-Speech",

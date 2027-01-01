@@ -1,0 +1,1696 @@
+{
+  "id": "u1l18",
+  "title": "Numbers and prices",
+  "steps": [
+    {
+      "id": "u1l18.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l18.e01.1",
+          "text": "Welcome back to lesson eighteen. Today it's numbers. By the end, you'll count to sixty-nine, order two coffees, and ask what things cost and understand the answer.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p01.q",
+        "text": "How would you say “I'm going to the café, and I'd like some tea”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p01.a",
+        "text": "Je vais au café, et je voudrais du thé.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v01",
+      "type": "review",
+      "ref": "u1l13.p34"
+    },
+    {
+      "id": "u1l18.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p02.q",
+        "text": "“The hotel is very expensive.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p02.a",
+        "text": "L'hôtel est très cher.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v02",
+      "type": "review",
+      "ref": "u1l17.p53"
+    },
+    {
+      "id": "u1l18.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p03.q",
+        "text": "“I need a break.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p03.a",
+        "text": "J'ai besoin d'une pause.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v03",
+      "type": "review",
+      "ref": "u1l17.p18"
+    },
+    {
+      "id": "u1l18.e02",
+      "type": "explain",
+      "introduces": [
+        "zéro",
+        "deux",
+        "trois"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e02.1",
+          "text": "Good. Let's count. “Zero, one, two, three”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e02.2",
+          "text": "zéro, un, deux, trois",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e02.3",
+          "text": "You already know “one”. It's the same word as “a”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r01.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r01.t",
+        "text": "zéro, un, deux, trois",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p04.q",
+        "text": "You're ordering. To a stranger. How would you say “two coffees, please”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p04.a",
+        "text": "Deux cafés, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p05.q",
+        "text": "“I'd like three tomatoes.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p05.a",
+        "text": "Je voudrais trois tomates.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p06.q",
+        "text": "“There are two trains.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p06.a",
+        "text": "Il y a deux trains.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e03",
+      "type": "explain",
+      "introduces": [
+        "deux hôtels"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e03.1",
+          "text": "“Two” and “three” end in a silent letter. You know what happens before a vowel sound. It wakes up, and sounds like a z. “Two hotels”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e03.2",
+          "text": "deux hôtels",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p07.q",
+        "text": "How would you say “I have three friends here”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p07.a",
+        "text": "J'ai trois amis ici.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e04",
+      "type": "explain",
+      "introduces": [
+        "un euro",
+        "deux euros"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e04.1",
+          "text": "That matters for money, because “euro” starts with a vowel sound. Listen for the n in the first one, and the z in the second. “One euro”, “two euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e04.2",
+          "text": "un euro",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e04.3",
+          "text": "deux euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r02.t",
+        "text": "deux euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p08.q",
+        "text": "How would you say “I have three euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p08.a",
+        "text": "J'ai trois euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e05",
+      "type": "explain",
+      "introduces": [
+        "ça coûte"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e05.1",
+          "text": "Now, “it costs”. The verb is a cousin of the English one, but the s has gone. “It costs two euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e05.2",
+          "text": "ça coûte deux euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p09.q",
+        "text": "How would you say “it costs three euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p09.a",
+        "text": "Ça coûte trois euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p10.q",
+        "text": "“It costs one euro.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p10.a",
+        "text": "Ça coûte un euro.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e06",
+      "type": "explain",
+      "introduces": [
+        "ça coûte combien ?"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e06.1",
+          "text": "To ask the price, put “how much” at the end, just as you do in “how much is it?”. “How much does it cost?”",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e06.2",
+          "text": "ça coûte combien ?",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p11.q",
+        "text": "You're pointing at something in a shop. To a stranger. “How much does it cost, please?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p11.a",
+        "text": "Ça coûte combien, s'il vous plaît ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Combien est-ce que ça coûte, s'il vous plaît ?",
+        "Combien ça coûte, s'il vous plaît ?"
+      ]
+    },
+    {
+      "id": "u1l18.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p12.q",
+        "text": "“How much does the wine cost?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p12.a",
+        "text": "Le vin coûte combien ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Combien est-ce que le vin coûte ?",
+        "Combien coûte le vin ?"
+      ],
+      "hint": {
+        "id": "u1l18.p12.h",
+        "text": "Start with “the wine”, and keep “how much” for the end.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l18.v04",
+      "type": "review",
+      "ref": "u1l18.p04"
+    },
+    {
+      "id": "u1l18.e07",
+      "type": "explain",
+      "introduces": [
+        "quatre",
+        "cinq",
+        "six"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e07.1",
+          "text": "Next, “four, five, six”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e07.2",
+          "text": "quatre, cinq, six",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e07.3",
+          "text": "At the end, “six” finishes with an s sound, a little like the English word “cease”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r03.t",
+        "text": "quatre, cinq, six",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p13.q",
+        "text": "How would you say “it costs five euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p13.a",
+        "text": "Ça coûte cinq euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p14.q",
+        "text": "“I'd like to reserve a table for four.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p14.a",
+        "text": "Je voudrais réserver une table pour quatre.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p15.q",
+        "text": "“We have four reservations.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p15.a",
+        "text": "On a quatre réservations.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p16.q",
+        "text": "To a stranger. “A table for six, please.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p16.a",
+        "text": "Une table pour six, s'il vous plaît.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e08",
+      "type": "explain",
+      "introduces": [
+        "six euros",
+        "six tables"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e08.1",
+          "text": "“Six” changes with the word that follows. Before a vowel sound, it ends in a z. Before a consonant, the end is silent. “Six euros”, “six tables”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e08.2",
+          "text": "six euros",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e08.3",
+          "text": "six tables",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p17.q",
+        "text": "How would you say “it costs six euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p17.a",
+        "text": "Ça coûte six euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p18.q",
+        "text": "“There are six documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p18.a",
+        "text": "Il y a six documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v05",
+      "type": "review",
+      "ref": "u1l18.p12"
+    },
+    {
+      "id": "u1l18.e09",
+      "type": "explain",
+      "introduces": [
+        "sept",
+        "huit",
+        "neuf",
+        "dix"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e09.1",
+          "text": "Now “seven, eight, nine, ten”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e09.2",
+          "text": "sept, huit, neuf, dix",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e09.3",
+          "text": "“Seven” sounds like the English word “set”. And “ten” behaves just like “six”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r04.t",
+        "text": "sept, huit, neuf, dix",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p19.q",
+        "text": "How would you say “it costs seven euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p19.a",
+        "text": "Ça coûte sept euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p20.q",
+        "text": "“I have eight euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p20.a",
+        "text": "J'ai huit euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p21.q",
+        "text": "“She has nine friends in Paris.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p21.a",
+        "text": "Elle a neuf amis à Paris.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p22.q",
+        "text": "“It costs ten euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p22.a",
+        "text": "Ça coûte dix euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l18.p22.s",
+          "text": "Ça coûte dix euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l18.p22.f1",
+            "text": "Very good. You could hear the z before “euros”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l18.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p23.q",
+        "text": "“There are ten tables.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p23.a",
+        "text": "Il y a dix tables.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l18.p23.h",
+        "text": "Before a consonant, the end of “ten” is silent.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l18.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p24.q",
+        "text": "“The soup costs nine euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p24.a",
+        "text": "La soupe coûte neuf euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v06",
+      "type": "review",
+      "ref": "u1l18.p16"
+    },
+    {
+      "id": "u1l18.e10",
+      "type": "explain",
+      "introduces": [
+        "onze",
+        "douze",
+        "treize"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e10.1",
+          "text": "Well done. Those ten come back inside all the bigger numbers. “Eleven, twelve, thirteen”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e10.2",
+          "text": "onze, douze, treize",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e10.3",
+          "text": "They all end with the same z sound. You can hear “two” at the start of “twelve”, and “three” is hiding in “thirteen”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r05.t",
+        "text": "onze, douze, treize",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p25.q",
+        "text": "How would you say “it costs twelve euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p25.a",
+        "text": "Ça coûte douze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p26.q",
+        "text": "“The salad costs eleven euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p26.a",
+        "text": "La salade coûte onze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p27.q",
+        "text": "“There are thirteen hotels here.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p27.a",
+        "text": "Il y a treize hôtels ici.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Ici, il y a treize hôtels."
+      ]
+    },
+    {
+      "id": "u1l18.e11",
+      "type": "explain",
+      "introduces": [
+        "quatorze",
+        "quinze",
+        "seize"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e11.1",
+          "text": "“Fourteen, fifteen, sixteen”. The same ending again:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e11.2",
+          "text": "quatorze, quinze, seize",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e11.3",
+          "text": "The last one sounds a lot like the English word “says”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r06",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r06.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r06.t",
+        "text": "quatorze, quinze, seize",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p28.q",
+        "text": "How would you say “it costs fifteen euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p28.a",
+        "text": "Ça coûte quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l18.p28.s",
+          "text": "Ça coûte cinq euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l18.p28.f1",
+            "text": "Careful, that's only five. “Fifteen” has the z sound at the end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l18.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p29.q",
+        "text": "“I have sixteen photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p29.a",
+        "text": "J'ai seize photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p30.q",
+        "text": "“The wine costs fourteen euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p30.a",
+        "text": "Le vin coûte quatorze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v07",
+      "type": "review",
+      "ref": "u1l18.p24"
+    },
+    {
+      "id": "u1l18.e12",
+      "type": "explain",
+      "introduces": [
+        "dix-sept",
+        "dix-huit",
+        "dix-neuf"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e12.1",
+          "text": "After sixteen, French gets simple. You say “ten seven”, “ten eight”, “ten nine”. “Seventeen, eighteen, nineteen”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e12.2",
+          "text": "dix-sept, dix-huit, dix-neuf",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e12.3",
+          "text": "In the last two, listen for the little z after “ten”.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p31.q",
+        "text": "How would you say “it costs seventeen euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p31.a",
+        "text": "Ça coûte dix-sept euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p32.q",
+        "text": "“It costs nineteen euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p32.a",
+        "text": "Ça coûte dix-neuf euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p33.q",
+        "text": "“There are eighteen tables.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p33.a",
+        "text": "Il y a dix-huit tables.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v08",
+      "type": "review",
+      "ref": "u1l18.p28"
+    },
+    {
+      "id": "u1l18.e13",
+      "type": "explain",
+      "introduces": [
+        "vingt"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e13.1",
+          "text": "“Twenty” is an easy one. On its own, it sounds exactly like the word for “wine”. But before a vowel sound, a t wakes up. “Twenty euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e13.2",
+          "text": "vingt euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r07",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r07.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r07.t",
+        "text": "ça coûte vingt euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p34.q",
+        "text": "How would you say “I need twenty euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p34.a",
+        "text": "J'ai besoin de vingt euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p35.q",
+        "text": "“There are twenty documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p35.a",
+        "text": "Il y a vingt documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.e14",
+      "type": "explain",
+      "introduces": [
+        "vingt-deux",
+        "vingt et un"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e14.1",
+          "text": "From here, just add the small number, as in English. And listen, you can hear the t here too. “Twenty-two”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e14.2",
+          "text": "vingt-deux",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e14.3",
+          "text": "Only “twenty-one” is different. French says “twenty and one”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e14.4",
+          "text": "vingt et un",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p36.q",
+        "text": "How would you say “it costs twenty-five euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p36.a",
+        "text": "Ça coûte vingt-cinq euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p37.q",
+        "text": "“It costs twenty-one euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p37.a",
+        "text": "Ça coûte vingt et un euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l18.p37.s",
+          "text": "Ça coûte vingt-un euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l18.p37.f1",
+            "text": "So close. With “one”, French adds the word for “and”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l18.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p38.q",
+        "text": "“The train costs twenty-eight euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p38.a",
+        "text": "Le train coûte vingt-huit euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v09",
+      "type": "review",
+      "ref": "u1l18.p32"
+    },
+    {
+      "id": "u1l18.e15",
+      "type": "explain",
+      "introduces": [
+        "trente",
+        "quarante"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e15.1",
+          "text": "Now the tens. “Thirty”, then “forty”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e15.2",
+          "text": "trente, quarante",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e15.3",
+          "text": "“Forty” is a cousin of “quarantine”, which once meant forty days on a ship.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r08",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r08.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r08.t",
+        "text": "trente, quarante",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p39.q",
+        "text": "How would you say “it costs thirty euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p39.a",
+        "text": "Ça coûte trente euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l18.p39.s",
+          "text": "Ça coûte treize euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l18.p39.f1",
+            "text": "Listen closely. That's thirteen. “Thirty” ends with a t sound, not a z.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l18.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p40.q",
+        "text": "“It costs thirty-one euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p40.a",
+        "text": "Ça coûte trente et un euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l18.p40.h",
+        "text": "It works just like “twenty-one”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l18.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p41.q",
+        "text": "“I have forty-two euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p41.a",
+        "text": "J'ai quarante-deux euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p42.q",
+        "text": "“The photo costs thirty-seven euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p42.a",
+        "text": "La photo coûte trente-sept euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p43.q",
+        "text": "“It costs forty-six euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p43.a",
+        "text": "Ça coûte quarante-six euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v10",
+      "type": "review",
+      "ref": "u1l18.p36"
+    },
+    {
+      "id": "u1l18.e16",
+      "type": "explain",
+      "introduces": [
+        "cinquante",
+        "soixante"
+      ],
+      "lines": [
+        {
+          "id": "u1l18.e16.1",
+          "text": "Two more. “Fifty” starts like “five”, and “sixty” starts with an s sound, like “six”. “Fifty, sixty”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e16.2",
+          "text": "cinquante, soixante",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l18.e16.3",
+          "text": "“Sixty” has an x in the middle when you write it, but that sounds like an s too.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.r09",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l18.r09.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l18.r09.t",
+        "text": "cinquante, soixante",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p44.q",
+        "text": "How would you say “the hotel costs sixty euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p44.a",
+        "text": "L'hôtel coûte soixante euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p45.q",
+        "text": "“It costs fifty-three euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p45.a",
+        "text": "Ça coûte cinquante-trois euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p46.q",
+        "text": "“There are fifty-one hotels in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p46.a",
+        "text": "Il y a cinquante et un hôtels à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "À Lyon, il y a cinquante et un hôtels."
+      ]
+    },
+    {
+      "id": "u1l18.p47",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p47.q",
+        "text": "“I need fifty euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p47.a",
+        "text": "J'ai besoin de cinquante euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p48",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p48.q",
+        "text": "“I have sixty-four photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p48.a",
+        "text": "J'ai soixante-quatre photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.p49",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p49.q",
+        "text": "“It costs sixty-nine euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p49.a",
+        "text": "Ça coûte soixante-neuf euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v11",
+      "type": "review",
+      "ref": "u1l18.p40"
+    },
+    {
+      "id": "u1l18.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l18.e17.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p50",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p50.q",
+        "text": "To a stranger. “Two coffees and one tea, please. How much is it?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p50.a",
+        "text": "Deux cafés et un thé, s'il vous plaît. C'est combien ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Deux cafés et un thé, s'il vous plaît. Ça coûte combien ?"
+      ]
+    },
+    {
+      "id": "u1l18.p51",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p51.q",
+        "text": "“The train costs thirty-four euros, and the hotel costs fifty-eight euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p51.a",
+        "text": "Le train coûte trente-quatre euros, et l'hôtel coûte cinquante-huit euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v12",
+      "type": "review",
+      "ref": "u1l18.p43"
+    },
+    {
+      "id": "u1l18.p52",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p52.q",
+        "text": "“We're going to the restaurant tonight, and I need forty euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p52.a",
+        "text": "On va au restaurant ce soir, et j'ai besoin de quarante euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Ce soir, on va au restaurant, et j'ai besoin de quarante euros."
+      ]
+    },
+    {
+      "id": "u1l18.p53",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p53.q",
+        "text": "“I don't like the hotel. It's very expensive. It costs sixty-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p53.a",
+        "text": "Je n'aime pas l'hôtel. C'est très cher. Ça coûte soixante-cinq euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v13",
+      "type": "review",
+      "ref": "u1l18.p44"
+    },
+    {
+      "id": "u1l18.p54",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p54.q",
+        "text": "“It costs forty-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p54.a",
+        "text": "Ça coûte quarante-cinq euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l18.v14",
+      "type": "review",
+      "ref": "u1l18.p50"
+    },
+    {
+      "id": "u1l18.e18",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l18.e18.1",
+          "text": "Look at what you can do now. You can count to sixty-nine, order for your friends, ask for a price, and say how much something costs.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l18.e18.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l18.p55",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l18.p55.q",
+        "text": "To a stranger. “Hello. I'd like to reserve a table for five tonight, please. And how much does the wine cost?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l18.p55.a",
+        "text": "Bonjour. Je voudrais réserver une table pour cinq ce soir, s'il vous plaît. Et le vin coûte combien ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Bonjour. Je voudrais réserver une table pour cinq ce soir, s'il vous plaît. Et combien est-ce que le vin coûte ?"
+      ]
+    },
+    {
+      "id": "u1l18.e19",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l18.e19.1",
+          "text": "That's the end of lesson eighteen. Well done. Numbers take time, so try reading a few prices out loud this week. Anything you missed will come back next time. See you in lesson nineteen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

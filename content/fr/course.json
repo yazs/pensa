@@ -154,6 +154,13 @@
           "summary": "Say where you're going: to the restaurant, to the station, to a friend's place. Then use the same verb to talk about your plans, from “I'm going to call you” to “we're going to eat at the restaurant tonight”.",
           "minutes": 22,
           "file": "u1l17.json"
+        },
+        {
+          "id": "u1l18",
+          "title": "Numbers and prices",
+          "summary": "Count from zero to sixty-nine, order “two coffees, please”, and book a table for six. Then ask “how much does it cost?” and say any price up to sixty-nine euros.",
+          "minutes": 21,
+          "file": "u1l18.json"
         }
       ]
     }
