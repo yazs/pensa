@@ -1,0 +1,1438 @@
+{
+  "id": "u1l19",
+  "title": "Seventy, eighty, ninety and beyond",
+  "steps": [
+    {
+      "id": "u1l19.e01",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l19.e01.1",
+          "text": "Welcome back to lesson nineteen. Today we go past sixty-nine, all the way to the thousands. By the end, you'll be able to say any price under a hundred euros, and the year too.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e01.2",
+          "text": "First, a few from before. Work each one out, say it out loud, then listen.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p01",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p01.q",
+        "text": "How would you say “I have fifteen euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p01.a",
+        "text": "J'ai quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v01",
+      "type": "review",
+      "ref": "u1l18.p25"
+    },
+    {
+      "id": "u1l19.p02",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p02.q",
+        "text": "“There are sixteen hotels in Lyon.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p02.a",
+        "text": "Il y a seize hôtels à Lyon.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "À Lyon, il y a seize hôtels."
+      ]
+    },
+    {
+      "id": "u1l19.v02",
+      "type": "review",
+      "ref": "u1l18.p31"
+    },
+    {
+      "id": "u1l19.p03",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p03.q",
+        "text": "To a friend. “Do you want to eat at the restaurant tonight?”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p03.a",
+        "text": "Tu veux manger au restaurant ce soir ?",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Est-ce que tu veux manger au restaurant ce soir ?"
+      ]
+    },
+    {
+      "id": "u1l19.v03",
+      "type": "review",
+      "ref": "u1l18.p44"
+    },
+    {
+      "id": "u1l19.e02",
+      "type": "explain",
+      "introduces": [
+        "soixante-dix"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e02.1",
+          "text": "Good. You'll need those small numbers again in a minute, because after sixty-nine, French starts adding things up. There's no new word for “seventy”. You say “sixty ten”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e02.2",
+          "text": "soixante-dix",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.r01",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l19.r01.1",
+          "text": "The end of “ten” changes, as you know. Before “euros”, it's a z.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l19.r01.t",
+        "text": "soixante-dix euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p04",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p04.q",
+        "text": "How would you say “it costs seventy euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p04.a",
+        "text": "Ça coûte soixante-dix euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p05",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p05.q",
+        "text": "“There are seventy documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p05.a",
+        "text": "Il y a soixante-dix documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.e03",
+      "type": "explain",
+      "introduces": [
+        "soixante-douze",
+        "soixante-quinze"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e03.1",
+          "text": "Then you keep counting past ten. “Seventy-two” is “sixty twelve”, and “seventy-five” is “sixty fifteen”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e03.2",
+          "text": "soixante-douze",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e03.3",
+          "text": "soixante-quinze",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p06",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p06.q",
+        "text": "How would you say “I have seventy-two photos”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p06.a",
+        "text": "J'ai soixante-douze photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p07",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p07.q",
+        "text": "“The hotel costs seventy-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p07.a",
+        "text": "L'hôtel coûte soixante-quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p08",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p08.q",
+        "text": "“The train costs seventy-six euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p08.a",
+        "text": "Le train coûte soixante-seize euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l19.p08.s",
+          "text": "Le train coûte soixante-six euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l19.p08.f1",
+            "text": "Careful, that's only sixty-six. For “seventy-six”, you need “sixteen” at the end.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l19.p09",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p09.q",
+        "text": "“There are seventy-eight tables.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p09.a",
+        "text": "Il y a soixante-dix-huit tables.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l19.p09.h",
+        "text": "Say “sixty”, then “eighteen”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l19.v04",
+      "type": "review",
+      "ref": "u1l19.p04"
+    },
+    {
+      "id": "u1l19.e04",
+      "type": "explain",
+      "introduces": [
+        "soixante et onze"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e04.1",
+          "text": "Remember “sixty and one”? “Seventy-one” works the same way. It's “sixty and eleven”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e04.2",
+          "text": "soixante et onze",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p10",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p10.q",
+        "text": "How would you say “it costs seventy-one euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p10.a",
+        "text": "Ça coûte soixante et onze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p11",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p11.q",
+        "text": "“The photo costs seventy-three euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p11.a",
+        "text": "La photo coûte soixante-treize euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p12",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p12.q",
+        "text": "“I need seventy-nine euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p12.a",
+        "text": "J'ai besoin de soixante-dix-neuf euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v05",
+      "type": "review",
+      "ref": "u1l19.p07"
+    },
+    {
+      "id": "u1l19.e05",
+      "type": "explain",
+      "introduces": [
+        "quatre-vingts"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e05.1",
+          "text": "Now “eighty”. This one is famous. Long ago, people often counted in twenties, and French still does it here. “Eighty” is “four twenties”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e05.2",
+          "text": "quatre-vingts",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e05.3",
+          "text": "On its own, the end is silent. Before a vowel sound, you hear a z, because there's more than one twenty. “Eighty euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e05.4",
+          "text": "quatre-vingts euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.r02",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l19.r02.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l19.r02.t",
+        "text": "ça coûte quatre-vingts euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p13",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p13.q",
+        "text": "How would you say “the hotel costs eighty euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p13.a",
+        "text": "L'hôtel coûte quatre-vingts euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p14",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p14.q",
+        "text": "“I have eighty photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p14.a",
+        "text": "J'ai quatre-vingts photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.e06",
+      "type": "explain",
+      "introduces": [
+        "quatre-vingt-deux",
+        "quatre-vingt-un"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e06.1",
+          "text": "From there, just add the small number. In “twenty-two”, you could hear a t in the middle. Here, you can't. “Eighty-two”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e06.2",
+          "text": "quatre-vingt-deux",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e06.3",
+          "text": "And this time, there's no “and”, even with “one”. “Eighty-one”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e06.4",
+          "text": "quatre-vingt-un",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p15",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p15.q",
+        "text": "How would you say “it costs eighty-five euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p15.a",
+        "text": "Ça coûte quatre-vingt-cinq euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p16",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p16.q",
+        "text": "“It costs eighty-one euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p16.a",
+        "text": "Ça coûte quatre-vingt-un euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l19.p16.s",
+          "text": "Ça coûte quatre-vingt et un euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l19.p16.f1",
+            "text": "Good memory, but that's for the smaller numbers. In the eighties and nineties, leave out the “and”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l19.p17",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p17.q",
+        "text": "“There are eighty-three hotels in Milan.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p17.a",
+        "text": "Il y a quatre-vingt-trois hôtels à Milan.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "À Milan, il y a quatre-vingt-trois hôtels."
+      ]
+    },
+    {
+      "id": "u1l19.p18",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p18.q",
+        "text": "“The train costs eighty-six euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p18.a",
+        "text": "Le train coûte quatre-vingt-six euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v06",
+      "type": "review",
+      "ref": "u1l19.p08"
+    },
+    {
+      "id": "u1l19.e07",
+      "type": "explain",
+      "introduces": [
+        "quatre-vingt-dix",
+        "quatre-vingt-quinze"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e07.1",
+          "text": "Can you guess “ninety”? It's “four twenties, ten”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e07.2",
+          "text": "quatre-vingt-dix",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e07.3",
+          "text": "And again, you keep counting past ten. “Ninety-five” is “four twenties, fifteen”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e07.4",
+          "text": "quatre-vingt-quinze",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.r03",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l19.r03.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l19.r03.t",
+        "text": "quatre-vingt-dix euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p19",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p19.q",
+        "text": "How would you say “it costs ninety euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p19.a",
+        "text": "Ça coûte quatre-vingt-dix euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p20",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p20.q",
+        "text": "“The hotel costs ninety-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p20.a",
+        "text": "L'hôtel coûte quatre-vingt-quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p21",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p21.q",
+        "text": "“I need ninety-two euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p21.a",
+        "text": "J'ai besoin de quatre-vingt-douze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p22",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p22.q",
+        "text": "“It costs ninety-four euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p22.a",
+        "text": "Ça coûte quatre-vingt-quatorze euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l19.p22.s",
+          "text": "Ça coûte quatre-vingt-quatre euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l19.p22.f1",
+            "text": "That's eighty-four. In the nineties, the last part is always ten or more, so here it's “fourteen”.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l19.p23",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p23.q",
+        "text": "“It costs ninety-one euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p23.a",
+        "text": "Ça coûte quatre-vingt-onze euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "hint": {
+        "id": "u1l19.p23.h",
+        "text": "“Four twenties, eleven”, with no “and”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l19.p24",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p24.q",
+        "text": "“There are ninety-nine tables.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p24.a",
+        "text": "Il y a quatre-vingt-dix-neuf tables.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l19.p24.s",
+          "text": "Il y a quatre-vingt-dix-neuf tables.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": true,
+        "feedback": [
+          {
+            "id": "u1l19.p24.f1",
+            "text": "Perfect. “Four twenties, ten, nine”. That's the longest one under a hundred.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l19.v07",
+      "type": "review",
+      "ref": "u1l19.p16"
+    },
+    {
+      "id": "u1l19.e08",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l19.e08.1",
+          "text": "This helps with phone numbers, because French people usually read them two digits at a time. A number might start with “zero six, eighty-two”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e08.2",
+          "text": "zéro six, quatre-vingt-deux",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p25",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p25.q",
+        "text": "Here's the start of a phone number. “Zero six, seventy-five, ninety-two.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p25.a",
+        "text": "Zéro six, soixante-quinze, quatre-vingt-douze.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p26",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p26.q",
+        "text": "The start of another phone number. “Zero one, forty, ninety-six.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p26.a",
+        "text": "Zéro un, quarante, quatre-vingt-seize.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v08",
+      "type": "review",
+      "ref": "u1l19.p22"
+    },
+    {
+      "id": "u1l19.e09",
+      "type": "explain",
+      "introduces": [
+        "cent euros"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e09.1",
+          "text": "The hard part is over. “A hundred” is one short word, a cousin of “century”. French doesn't say “a” or “one” before it. At the end there's a t that wakes up before a vowel sound. “A hundred euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e09.2",
+          "text": "cent euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.r04",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l19.r04.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l19.r04.t",
+        "text": "ça coûte cent euros",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p27",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p27.q",
+        "text": "How would you say “I have a hundred euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p27.a",
+        "text": "J'ai cent euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "student": {
+        "line": {
+          "id": "u1l19.p27.s",
+          "text": "J'ai un cent euros.",
+          "lang": "fr",
+          "role": "student"
+        },
+        "correct": false,
+        "feedback": [
+          {
+            "id": "u1l19.p27.f1",
+            "text": "Almost. In French, “hundred” stands alone, with nothing before it.",
+            "lang": "en",
+            "role": "teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u1l19.p28",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p28.q",
+        "text": "“There are a hundred documents.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p28.a",
+        "text": "Il y a cent documents.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.e10",
+      "type": "explain",
+      "introduces": [
+        "cent vingt"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e10.1",
+          "text": "To go higher, add the next number straight after it, with no “and”. “A hundred and twenty euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e10.2",
+          "text": "cent vingt euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p29",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p29.q",
+        "text": "How would you say “it costs a hundred and fifty euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p29.a",
+        "text": "Ça coûte cent cinquante euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p30",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p30.q",
+        "text": "“The hotel costs a hundred and seventy-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p30.a",
+        "text": "L'hôtel coûte cent soixante-quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v09",
+      "type": "review",
+      "ref": "u1l19.p21"
+    },
+    {
+      "id": "u1l19.e11",
+      "type": "explain",
+      "introduces": [
+        "deux cents euros"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e11.1",
+          "text": "For “two hundred”, put “two” in front. Now there's more than one hundred, so before “euros” you hear a z instead of the t:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e11.2",
+          "text": "deux cents euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p31",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p31.q",
+        "text": "How would you say “it costs three hundred euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p31.a",
+        "text": "Ça coûte trois cents euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p32",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p32.q",
+        "text": "“I need two hundred and fifty euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p32.a",
+        "text": "J'ai besoin de deux cent cinquante euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p33",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p33.q",
+        "text": "“We have four hundred photos.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p33.a",
+        "text": "On a quatre cents photos.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v10",
+      "type": "review",
+      "ref": "u1l19.p27"
+    },
+    {
+      "id": "u1l19.e12",
+      "type": "explain",
+      "introduces": [
+        "mille euros",
+        "deux mille euros"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e12.1",
+          "text": "And “a thousand”. It's a cousin of “millennium”, and it sounds close to the English word “meal”. Again, there's no “a” before it. “A thousand euros”, “two thousand euros”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e12.2",
+          "text": "mille euros",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e12.3",
+          "text": "deux mille euros",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p34",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p34.q",
+        "text": "How would you say “it costs a thousand euros”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p34.a",
+        "text": "Ça coûte mille euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p35",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p35.q",
+        "text": "“I have three thousand euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p35.a",
+        "text": "J'ai trois mille euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p36",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p36.q",
+        "text": "“It costs one thousand two hundred euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p36.a",
+        "text": "Ça coûte mille deux cents euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v11",
+      "type": "review",
+      "ref": "u1l19.p30"
+    },
+    {
+      "id": "u1l19.e13",
+      "type": "explain",
+      "introduces": [
+        "en deux mille vingt-sept"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e13.1",
+          "text": "Now you can say a year. English often cuts a year in half, as in “twenty twenty-seven”. French says the whole number, “two thousand twenty-seven”. And there's a small word before it for “in”. “In twenty twenty-seven”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e13.2",
+          "text": "en deux mille vingt-sept",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.r05",
+      "type": "repeat",
+      "lines": [
+        {
+          "id": "u1l19.r05.1",
+          "text": "Say it after the French voice.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ],
+      "target": {
+        "id": "u1l19.r05.t",
+        "text": "en deux mille vingt-sept",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p37",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p37.q",
+        "text": "How would you say “I'm going to visit Paris in twenty twenty-eight”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p37.a",
+        "text": "Je vais visiter Paris en deux mille vingt-huit.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "En deux mille vingt-huit, je vais visiter Paris."
+      ]
+    },
+    {
+      "id": "u1l19.p38",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p38.q",
+        "text": "“She's going to live in Lyon in twenty thirty.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p38.a",
+        "text": "Elle va habiter à Lyon en deux mille trente.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "En deux mille trente, elle va habiter à Lyon.",
+        "Elle va habiter Lyon en deux mille trente."
+      ]
+    },
+    {
+      "id": "u1l19.e14",
+      "type": "explain",
+      "introduces": [
+        "mille neuf cent quatre-vingt-dix"
+      ],
+      "lines": [
+        {
+          "id": "u1l19.e14.1",
+          "text": "Years from the last century are longer, but you know every piece. “Nineteen ninety” is “a thousand, nine hundred, ninety”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e14.2",
+          "text": "mille neuf cent quatre-vingt-dix",
+          "lang": "fr",
+          "role": "native"
+        },
+        {
+          "id": "u1l19.e14.3",
+          "text": "To say what year a photo is from, use the same little word as in “I need”. “A photo from nineteen ninety”:",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e14.4",
+          "text": "une photo de mille neuf cent quatre-vingt-dix",
+          "lang": "fr",
+          "role": "native"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p39",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p39.q",
+        "text": "How would you say “it's a photo from nineteen seventy-five”?",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p39.a",
+        "text": "C'est une photo de mille neuf cent soixante-quinze.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "C'est une photo de dix-neuf cent soixante-quinze."
+      ]
+    },
+    {
+      "id": "u1l19.p40",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p40.q",
+        "text": "“It's a document from nineteen ninety-eight.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p40.a",
+        "text": "C'est un document de mille neuf cent quatre-vingt-dix-huit.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "C'est un document de dix-neuf cent quatre-vingt-dix-huit."
+      ],
+      "hint": {
+        "id": "u1l19.p40.h",
+        "text": "Take it in pieces. “A thousand”, “nine hundred”, then “ninety-eight”.",
+        "lang": "en",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": "u1l19.v12",
+      "type": "review",
+      "ref": "u1l19.p37"
+    },
+    {
+      "id": "u1l19.e15",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l19.e15.1",
+          "text": "Now let's put it all together. These are longer, so take them one piece at a time.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p41",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p41.q",
+        "text": "“The train costs seventy-four euros, and the hotel costs ninety-six euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p41.a",
+        "text": "Le train coûte soixante-quatorze euros, et l'hôtel coûte quatre-vingt-seize euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p42",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p42.q",
+        "text": "To a stranger. “How much does the hotel cost, please? I have two hundred euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p42.a",
+        "text": "L'hôtel coûte combien, s'il vous plaît ? J'ai deux cents euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Combien est-ce que l'hôtel coûte, s'il vous plaît ? J'ai deux cents euros.",
+        "Combien coûte l'hôtel, s'il vous plaît ? J'ai deux cents euros."
+      ]
+    },
+    {
+      "id": "u1l19.v13",
+      "type": "review",
+      "ref": "u1l19.p36"
+    },
+    {
+      "id": "u1l19.p43",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p43.q",
+        "text": "“I don't like the restaurant. It's very expensive. The wine costs eighty-seven euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p43.a",
+        "text": "Je n'aime pas le restaurant. C'est très cher. Le vin coûte quatre-vingt-sept euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.p44",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p44.q",
+        "text": "“We're going to Paris in twenty twenty-nine, and we need two thousand euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p44.a",
+        "text": "On va à Paris en deux mille vingt-neuf, et on a besoin de deux mille euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v14",
+      "type": "review",
+      "ref": "u1l19.p39"
+    },
+    {
+      "id": "u1l19.p45",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p45.q",
+        "text": "“It costs seventy-five euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p45.a",
+        "text": "Ça coûte soixante-quinze euros.",
+        "lang": "fr",
+        "role": "native"
+      }
+    },
+    {
+      "id": "u1l19.v15",
+      "type": "review",
+      "ref": "u1l19.p25"
+    },
+    {
+      "id": "u1l19.e16",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l19.e16.1",
+          "text": "Look at what you can do now. You can say the prices that most learners find hardest, count in hundreds and thousands, and talk about the years.",
+          "lang": "en",
+          "role": "teacher"
+        },
+        {
+          "id": "u1l19.e16.2",
+          "text": "Here's one last one.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "u1l19.p46",
+      "type": "prompt",
+      "ask": {
+        "id": "u1l19.p46.q",
+        "text": "“I'm going to Lyon tomorrow. The train costs ninety-eight euros, and the hotel costs a hundred and seventy euros.”",
+        "lang": "en",
+        "role": "teacher"
+      },
+      "answer": {
+        "id": "u1l19.p46.a",
+        "text": "Je vais à Lyon demain. Le train coûte quatre-vingt-dix-huit euros, et l'hôtel coûte cent soixante-dix euros.",
+        "lang": "fr",
+        "role": "native"
+      },
+      "accept": [
+        "Demain, je vais à Lyon. Le train coûte quatre-vingt-dix-huit euros, et l'hôtel coûte cent soixante-dix euros."
+      ]
+    },
+    {
+      "id": "u1l19.e17",
+      "type": "explain",
+      "introduces": [],
+      "lines": [
+        {
+          "id": "u1l19.e17.1",
+          "text": "That's the end of lesson nineteen. Well done. These numbers feel strange at first, and then one day they don't. Anything you missed will come back next time. See you in lesson twenty.",
+          "lang": "en",
+          "role": "teacher"
+        }
+      ]
+    }
+  ]
+}

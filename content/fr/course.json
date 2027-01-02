@@ -161,6 +161,13 @@
           "summary": "Count from zero to sixty-nine, order “two coffees, please”, and book a table for six. Then ask “how much does it cost?” and say any price up to sixty-nine euros.",
           "minutes": 21,
           "file": "u1l18.json"
+        },
+        {
+          "id": "u1l19",
+          "title": "Seventy, eighty, ninety and beyond",
+          "summary": "Learn why French says “sixty ten” for seventy and “four twenties” for eighty, then go on to hundreds and thousands. You'll say bigger prices, read a phone number, and say a year.",
+          "minutes": 20,
+          "file": "u1l19.json"
         }
       ]
     }
